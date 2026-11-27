@@ -4,7 +4,7 @@
   <a href="https://cat-clat-adaptive-engine-gzkqrxpowaogew7ptmabip.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/LLM-Gemini%20Flash-orange" alt="Gemini">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT">
+  <img src="https://img.shields.io/badge/code-MIT-green" alt="Code: MIT"> <img src="https://img.shields.io/badge/questions-all%20rights%20reserved-red" alt="Questions: all rights reserved">
 </p>
 
 <p align="center"><b>An AI practice engine that writes questions the way a CAT/CLAT faculty member does: every wrong option is a named trap.</b></p>

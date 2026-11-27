@@ -466,6 +466,7 @@ with st.sidebar:
                 except Exception as e:
                     st.error(f"Verification failed: {e}")
             st.caption("Payments are handled by Razorpay. We never see or store card/UPI details.")
+            st.caption("By paying, you agree to the terms and refund policy in the 🔒 Privacy, terms & my data tab.")
     st.divider()
     c1, c2 = st.columns(2)
     c1.metric("🔥 Streak", s.streak)
@@ -476,7 +477,7 @@ st.title(FAMILY["title"])
 st.caption(FAMILY["tagline"])
 
 tab_practice, tab_review, tab_analytics, tab_privacy = st.tabs(
-    ["📝 Practice", "🔁 Error log & review", "📊 Weakness heatmap", "🔒 Privacy & my data"])
+    ["📝 Practice", "🔁 Error log & review", "📊 Weakness heatmap", "🔒 Privacy, terms & my data"])
 
 with tab_practice:
     b1, b2, b3 = st.columns(3)
@@ -618,3 +619,8 @@ with tab_privacy:
                 st.logout()
             except Exception as e:
                 st.error(f"Deletion failed: {e}")
+
+with tab_privacy:
+    st.divider()
+    st.markdown((APP_DIR / "TERMS.md").read_text(encoding="utf-8") if (APP_DIR / "TERMS.md").exists()
+                else "Terms and refund policy: email Edumaths360@gmail.com.")
