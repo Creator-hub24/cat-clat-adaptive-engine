@@ -70,3 +70,14 @@ def test_reference_and_verify():
     assert payments.verify_paid("k", "s", ref, 99900, http=http)
     http.get.return_value.json.return_value = {"payment_links": [{"reference_id": ref, "status": "created"}]}
     assert not payments.verify_paid("k", "s", ref, 99900, http=http)
+
+
+def test_error_log_keeps_no_user_identifier():
+    m = store.MemoryStore("sarkari")
+    assert m.log_error("verify_payment", ValueError("boom " + "x" * 500))
+    row = m.errors[0]
+    assert row == {"exam_family": "sarkari", "where_in_app": "verify_payment",
+                   "error_type": "ValueError", "message": ("boom " + "x" * 500)[:300]}
+    assert "user_id" not in row
+    assert store.clean_error("mgmt_law", "w", "plain text")["error_type"] == "message"
+

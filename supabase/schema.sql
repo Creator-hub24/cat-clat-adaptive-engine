@@ -103,3 +103,15 @@ create table if not exists public.consumed_payments (
 create index if not exists consumed_payments_user_idx on public.consumed_payments (user_id);
 alter table public.consumed_payments enable row level security;
 revoke all on public.consumed_payments from anon, authenticated;
+
+-- v0.7: app error log, no user identifier (see supabase/migrations/2026-11-27_app_errors.sql)
+create table if not exists public.app_errors (
+  id            bigint generated always as identity primary key,
+  exam_family   text not null default 'mgmt_law',
+  where_in_app  text not null,
+  error_type    text not null,
+  message       text,
+  created_at    timestamptz not null default now()
+);
+create index if not exists app_errors_created_idx on public.app_errors (created_at desc);
+alter table public.app_errors enable row level security;

@@ -150,7 +150,18 @@ def persist():
         try:
             s.db.save_profile(s.uid, profile_from_state())
         except Exception as e:
+            log_app_error("save_progress", e)
             st.toast(f"Could not save progress: {e}")
+
+
+def log_app_error(where: str, err) -> None:
+    """Record an error for the owner in Supabase table app_errors (no user identifier). Never raises."""
+    try:
+        db = st.session_state.get("db") or get_store()
+        if db is not None and hasattr(db, "log_error"):
+            db.log_error(where, err)
+    except Exception:
+        pass
 
 
 def hydrate_from_store():
@@ -436,6 +447,7 @@ with st.sidebar:
                         s.pop("pay_url", None)
                         st.rerun()
                 except Exception as e:
+                    log_app_error("create_payment_link", e)
                     st.error(f"Could not create payment link: {e}")
             # the static fallback link has no reference/exam_family note, so only the default app may show it
             static_link = secret("RAZORPAY_PAYMENT_LINK") if FAMILY["key"] == families.DEFAULT_FAMILY else None
@@ -464,6 +476,7 @@ with st.sidebar:
                     else:
                         st.warning("Payment not found yet. If you just paid, wait a minute and retry.")
                 except Exception as e:
+                    log_app_error("verify_payment", e)
                     st.error(f"Verification failed: {e}")
             st.caption("Payments are handled by Razorpay. We never see or store card/UPI details.")
             st.caption("By paying, you agree to the terms and refund policy in the 🔒 Privacy, terms & my data tab.")
@@ -556,6 +569,7 @@ with tab_practice:
                         report_question(q, reason)
                         st.success("Thanks! Reported anonymously (topic, question reference and reason only).")
                     except Exception as e:
+                        log_app_error("save_report", e)
                         st.error(f"Could not save report: {e}")
 
 with tab_review:
@@ -618,6 +632,7 @@ with tab_privacy:
                 st.success("All your data has been deleted.")
                 st.logout()
             except Exception as e:
+                log_app_error("delete_my_data", e)
                 st.error(f"Deletion failed: {e}")
 
 with tab_privacy:

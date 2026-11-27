@@ -28,6 +28,14 @@ PAYMENTS_TABLE = "consumed_payments"  # one row per Razorpay payment ref: Pro is
 USER_TABLES = ("attempts", ENTITLEMENT_TABLE, "usage_guard", "abuse_events", PAYMENTS_TABLE)  # rows keyed by user_id
 GUARD_TABLE = "usage_guard"      # per (user_id, exam_family): session token, IST-day AI count, cooldown
 ABUSE_TABLE = "abuse_events"     # append-only log of speed-check triggers (for manual review only)
+ERROR_TABLE = "app_errors"       # app errors for the owner to review; holds NO user identifier
+
+
+def clean_error(family, where, err):
+    """An error row with no user identifier: where it happened, the error type and a short message."""
+    return {"exam_family": family, "where_in_app": str(where)[:60],
+            "error_type": type(err).__name__ if isinstance(err, BaseException) else "message",
+            "message": str(err)[:300]}
 GUARD_FIELDS = ("session_token", "session_started_at", "ai_day", "ai_used", "cooldown_until")
 
 
@@ -122,6 +130,7 @@ class MemoryStore:
         self.guards: dict[tuple[str, str], dict] = {}
         self.consumed: dict[str, dict] = {}  # shared across families, like the DB table
         self.abuse: list[dict] = []
+        self.errors: list[dict] = []
 
     def consume_payment(self, ref, uid, plan=None):
         """True = first use of this payment ref (extend Pro); False = already used (do not extend)."""
@@ -144,6 +153,10 @@ class MemoryStore:
 
     def log_abuse(self, uid, kind, detail=""):
         self.abuse.append({"user_id": uid, "exam_family": self.family, "kind": kind, "detail": str(detail)[:200]})
+        return True
+
+    def log_error(self, where, err):
+        self.errors.append(clean_error(self.family, where, err))
         return True
 
     def add_report(self, report):
@@ -296,6 +309,14 @@ class SupabaseStore:
         try:
             self.db.table(ABUSE_TABLE).insert({"user_id": uid, "exam_family": self.family, "kind": kind,
                                                  "detail": str(detail)[:200]}).execute()
+            return True
+        except Exception:
+            return False
+
+    def log_error(self, where, err):
+        # Never let logging an error cause a second error.
+        try:
+            self.db.table(ERROR_TABLE).insert(clean_error(self.family, where, err)).execute()
             return True
         except Exception:
             return False
