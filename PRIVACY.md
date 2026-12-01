@@ -1,6 +1,6 @@
 # 🔒 Privacy
 
-**Short version:** you can use the app without signing in, and then nothing is saved on our servers. If you sign in, we save only your practice progress under a scrambled ID. We never store your email, name or photo, we show no ads, and we never sell data.
+**Short version:** without signing in you can try the daily micro-challenge, and nothing is saved on our servers. Practice needs sign-in (it's free). When you sign in, we save only your practice progress under a scrambled ID. We never store your email, name or photo, we show no ads, and we never sell data.
 
 ### What we store (only if you sign in)
 - A **pseudonymous user ID**: an HMAC-SHA256 hash of your lowercased email, made with a secret key ("pepper") that only the server knows. It can't be reversed back into your email.
@@ -17,7 +17,7 @@
 - Your IP address or device fingerprint (the app keeps no such logs).
 
 ### Guest mode
-Without signing in, everything lives in your browser session and disappears when you close the tab.
+Without signing in you can try the daily micro-challenge. Everything lives in your browser session and disappears when you close the tab. Regular practice needs sign-in, so the free daily limit is counted on your account.
 
 ### Third parties
 - **Google** (sign-in only): verifies who you are. Governed by Google's privacy policy.
@@ -28,7 +28,7 @@ Without signing in, everything lives in your browser session and disappears when
 
 ### Your controls
 - **Download my data:** a JSON export of everything we hold about you (Privacy tab).
-- **Delete my data:** permanently deletes all your rows, immediately (Privacy tab, with a confirmation). This also removes Pro status.
+- **Delete my data:** permanently deletes your progress, attempts, error log, levels and Pro status, immediately (Privacy tab, with a confirmation). We keep only the **record of each completed payment** (payment reference, your pseudonymous ID, which app and which plan; no card, UPI or bank details). We need it for accounts and refunds, to stop one payment being applied twice, and so the one-time first-month offer can't be claimed again.
 
 ### No ads, no selling
 We don't show ads, don't sell or share data, and don't use your data to train models.

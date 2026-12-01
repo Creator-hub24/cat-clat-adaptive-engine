@@ -110,9 +110,11 @@ def test_no_live_ai_at_runtime():
     assert not os.path.exists("prefetch.py")
 
 
-def test_pro_exhausted_level_message_and_gate_only_for_pro():
+def test_pro_exhausted_level_message_and_gate_for_everyone():
     src = open("app.py").read()
-    pro_branch = src[src.index("        if pro:\n            gate_msg = serve_gate()"):src.index("q, s.ai_used, note = guard.serve_free(")]
+    block = src[src.index("        if needs_sign_in():"):src.index("q, s.ai_used, note = guard.serve_free(")]
+    assert block.index("serve_gate()") < block.index("elif pro:")  # speed check + one session before any tier
+    pro_branch = block[block.index("elif pro:"):block.index("        else:")]
     assert "guard.PRO_LEVEL_DONE_MESSAGE" in pro_branch and "seed_question(" in pro_branch
     assert "ai_used" not in pro_branch  # Pro never touches the free counter
     assert guard.PRO_LEVEL_DONE_MESSAGE.startswith("You've done every question at this level.")

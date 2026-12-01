@@ -29,8 +29,9 @@ def test_supabase_delete_all_covers_all_user_tables():
     db, deleted = _fake_db()
     store.SupabaseStore("u", "k", client=db, family="sarkari").delete_all("uid1")
     tables = {t for t, col, v in deleted if col == "user_id" and v == "uid1"}
-    assert tables >= {"attempts", "pro_entitlements", "usage_guard", "abuse_events", "consumed_payments", "profiles"}
+    assert tables >= {"attempts", "pro_entitlements", "usage_guard", "abuse_events", "profiles"}
     assert "question_reports" not in tables  # holds no user identifier
+    assert "consumed_payments" not in tables  # payment records are kept (no double use, launch offer once)
     assert deleted[-1][0] == "profiles"
 
 
@@ -40,11 +41,11 @@ def test_supabase_delete_all_tolerates_missing_tables():
     assert {t for t, *_ in deleted} == {"attempts", "profiles"}
 
 
-def test_memory_delete_all_clears_payments():
+def test_memory_delete_all_keeps_payment_records():
     m = store.MemoryStore()
     m.consume_payment("plink_1", "u")
     m.delete_all("u")
-    assert m.consume_payment("plink_1", "u2") is True
+    assert m.consume_payment("plink_1", "u2") is False  # a paid ref can never be applied twice
 
 
 # ---------- 2. a payment ref extends Pro only once
@@ -90,7 +91,7 @@ def test_supabase_consume_payment_outcomes():
 
 def test_app_inserts_before_extending():
     src = (ROOT / "app.py").read_text()
-    i, j = src.index("apply_verified_payment(s.pending_ref, plan)"), src.index("prof = payments.extend_pro(")
+    i, j = src.index("apply_verified_payment(ref, plan)"), src.index("prof = payments.extend_pro(")
     assert i < j
 
 
