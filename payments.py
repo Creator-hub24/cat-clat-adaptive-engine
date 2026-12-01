@@ -24,10 +24,35 @@ def make_reference(uid: str) -> str:
     return f"{uid[:24]}-{int(time.time())}"
 
 
-def is_first_purchase(profile: dict) -> bool:
+# ---- pending payment refs
+# Every "Buy" click makes a new Razorpay link. We remember the last few unpaid refs (comma-separated in the
+# existing pending_payment_ref text column, so no migration is needed) and check all of them at "I've paid,
+# verify". Before this, a second click overwrote the first ref, so a user who paid the first link was told
+# "Payment not found".
+MAX_PENDING_REFS = 5
+
+
+def pending_refs(value) -> list[str]:
+    """Refs stored in pending_payment_ref, oldest first. Accepts None, one ref, or 'ref1,ref2,...'."""
+    return [r.strip() for r in str(value or "").split(",") if r.strip()]
+
+
+def add_pending_ref(value, ref: str) -> str:
+    refs = [r for r in pending_refs(value) if r != ref] + [ref]
+    return ",".join(refs[-MAX_PENDING_REFS:])
+
+
+def drop_pending_ref(value, ref: str) -> str | None:
+    refs = [r for r in pending_refs(value) if r != ref]
+    return ",".join(refs) or None
+
+
+def is_first_purchase(profile: dict, paid_before: bool = False) -> bool:
     """True only if this user has never had Pro. Uses the explicit pro_purchases counter, and also
-    treats any pro_until ever set as a past purchase (covers DBs without the pro_purchases column)."""
-    return not (int(profile.get("pro_purchases") or 0) > 0 or profile.get("pro_until"))
+    treats any pro_until ever set as a past purchase (covers DBs without the pro_purchases column).
+    paid_before: the consumed_payments table has a payment from this user in this app. That table is kept
+    when a user deletes their data, so deleting and signing in again does not reopen the launch offer."""
+    return not (paid_before or int(profile.get("pro_purchases") or 0) > 0 or profile.get("pro_until"))
 
 
 def launch_open(claims: int | None) -> bool:
@@ -36,22 +61,22 @@ def launch_open(claims: int | None) -> bool:
     return claims is not None and claims < LAUNCH_SEATS
 
 
-def plans_for(profile: dict, launch_claims: int | None = None) -> list[str]:
+def plans_for(profile: dict, launch_claims: int | None = None, paid_before: bool = False) -> list[str]:
     """Plans this user can buy now: a first-time buyer gets the Rs 199 first month while seats last
     (instead of monthly); everyone can pick the 3-month plan."""
-    first = "launch" if is_first_purchase(profile) and launch_open(launch_claims) else "monthly"
+    first = "launch" if is_first_purchase(profile, paid_before) and launch_open(launch_claims) else "monthly"
     return [first, "quarterly"]
 
 
-def plans_payable(profile: dict) -> list[str]:
+def plans_payable(profile: dict, paid_before: bool = False) -> list[str]:
     """Plans whose paid link we accept at verification. Launch needs a first purchase but not an open
     seat: the link was only created while a seat was open."""
-    return (["launch"] if is_first_purchase(profile) else []) + ["monthly", "quarterly"]
+    return (["launch"] if is_first_purchase(profile, paid_before) else []) + ["monthly", "quarterly"]
 
 
-def price_for(profile: dict, launch_claims: int | None = None) -> int:
+def price_for(profile: dict, launch_claims: int | None = None, paid_before: bool = False) -> int:
     """Amount in paise of this user's default (first-listed) plan."""
-    return PLANS[plans_for(profile, launch_claims)[0]][0]
+    return PLANS[plans_for(profile, launch_claims, paid_before)[0]][0]
 
 
 DEFAULT_APP_NAME = "CAT/CLAT Adaptive Engine"
@@ -111,6 +136,17 @@ def paid_plan(key_id, key_secret, reference_id, allowed_plans, http=requests,
     return None
 
 
+def paid_refs(key_id, key_secret, refs, allowed_plans, http=requests,
+              exam_family: str | None = None) -> list[tuple[str, str]]:
+    """(ref, plan) for every pending ref whose link is paid for one of allowed_plans, newest first."""
+    found = []
+    for ref in reversed(list(refs)):
+        plan = paid_plan(key_id, key_secret, ref, allowed_plans, http=http, exam_family=exam_family)
+        if plan:
+            found.append((ref, plan))
+    return found
+
+
 def _family_ok(link: dict, exam_family: str | None) -> bool:
     """A link created by another app can't unlock this one. Old links without the note count as mgmt_law."""
     if exam_family is None:
@@ -118,12 +154,14 @@ def _family_ok(link: dict, exam_family: str | None) -> bool:
     return ((link.get("notes") or {}).get("exam_family") or "mgmt_law") == exam_family
 
 
-def extend_pro(profile: dict, today: dt.date | None = None, days: int = PRO_DAYS) -> dict:
+def extend_pro(profile: dict, today: dt.date | None = None, days: int = PRO_DAYS, ref: str | None = None) -> dict:
+    """ref: the payment ref just applied. Only that ref leaves the pending list, so another link the user
+    also paid can still be verified. Without ref, the whole pending list is cleared (old behaviour)."""
     today = today or dt.date.today()
     cur = profile.get("pro_until")
     base = max(today, dt.date.fromisoformat(str(cur)[:10])) if cur else today
     profile["plan"] = "pro"
     profile["pro_until"] = (base + dt.timedelta(days=days)).isoformat()
-    profile["pending_payment_ref"] = None
+    profile["pending_payment_ref"] = drop_pending_ref(profile.get("pending_payment_ref"), ref) if ref else None
     profile["pro_purchases"] = int(profile.get("pro_purchases") or 0) + 1  # first-purchase (launch) offer now used
     return profile

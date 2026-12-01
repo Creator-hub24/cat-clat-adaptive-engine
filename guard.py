@@ -2,12 +2,16 @@
 
 There is no live AI at runtime for anyone: every question comes from the verified bank, which the
 scheduled routine (scripts/build_bank.py) tops up with fresh verified AI questions every day.
-- Free: FREE_DAILY_QUESTION_CAP questions per IST day in total.
+- Practice needs sign-in whenever sign-in and storage are set up: a guest's count lived only in the browser
+  session, so reloading the page gave 10 more questions, and a script could copy the whole bank that way.
+  Guests can still try the daily micro-challenge.
+- Free: FREE_DAILY_QUESTION_CAP questions per IST day in total, counted on the account (re-read from the DB
+  before each question, so a second tab or a sign-out/sign-in does not reset it).
 - Pro: unlimited bank questions.
-- Speed check (Pro, the only unlimited tier): requests faster than a human could read a question trigger
-  a temporary cooldown (never a permanent ban); each trigger is logged as an abuse event. This protects
-  the bank from scripted scraping.
-- One active session per (user, exam_family): a newer sign-in takes over; older sessions stop serving.
+- Speed check (every tier): requests faster than a human could read a question trigger a temporary
+  cooldown (never a permanent ban); each trigger is logged as an abuse event. This protects the bank from
+  scripted scraping.
+- One active session per (user, exam_family), every tier: a newer sign-in takes over; older sessions stop serving.
 """
 from __future__ import annotations
 
@@ -32,6 +36,9 @@ PRO_LEVEL_DONE_MESSAGE = ("You've done every question at this level. New questio
                           "try another level or topic meanwhile.")
 COOLDOWN_MESSAGE = ("Whoa, that's faster than anyone can read a question! New questions are paused for a few "
                     "minutes.")
+SIGN_IN_TO_PRACTISE_MESSAGE = ("Sign in with Google to practise. It's free (10 questions a day) and saves your "
+                               "progress. We store only a scrambled ID, never your email. Meanwhile, try the "
+                               "Daily micro-challenge.")
 OTHER_DEVICE_MESSAGE = ("Signed in on another device. This session no longer gets new questions. "
                         "Sign out and sign in again here to continue on this device.")
 

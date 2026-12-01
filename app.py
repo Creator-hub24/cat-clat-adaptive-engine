@@ -187,6 +187,12 @@ def hydrate_from_store():
     s.plan, s.pro_until = profile["plan"], profile["pro_until"]
     s.pending_ref = profile.get("pending_payment_ref")
     s.pro_purchases = int(profile.get("pro_purchases") or 0)
+    # A payment recorded for this account in this app (kept even after "Delete my data") means not a
+    # first-time buyer, so the Rs 199 launch offer can't be claimed again by deleting and signing back in.
+    try:
+        s.paid_before = bool(db.paid_before(uid)) if hasattr(db, "paid_before") else False
+    except Exception:
+        s.paid_before = False
     today = guard.ist_today()
     # Free daily counter (profiles.usage_day / ai_used, IST day). Keep any guest-session count from today.
     session_used = s.ai_used if s.get("day") == today else 0
@@ -201,8 +207,26 @@ def hydrate_from_store():
                         "session_started_at": dt.datetime.now(dt.timezone.utc).isoformat()})
 
 
+def needs_sign_in() -> bool:
+    """Practice needs an account whenever sign-in and storage are both set up. A guest's free count lived
+    only in the browser session, so every reload gave 10 more questions. Local runs without auth/storage
+    (and the tests) keep guest practice. A signed-in user whose profile failed to load is not blocked."""
+    return auth_configured() and get_store() is not None and not logged_in()
+
+
+def sync_free_usage() -> None:
+    """Take the larger of this session's count and the stored one, so a second tab (or signing out and
+    back in) can't start again from an old count."""
+    s = st.session_state
+    if not (s.get("uid") and s.get("db") and hasattr(s.db, "load_free_usage")):
+        return
+    stored = s.db.load_free_usage(s.uid)
+    if stored:
+        s.ai_used = max(s.ai_used, guard.free_used_today(*stored))
+
+
 def serve_gate() -> str | None:
-    """Pro (unlimited) only: None if a question may be served now, else the friendly message to show.
+    """Every tier: None if a question may be served now, else the friendly message to show.
     Guards the bank against scripted scraping. Degrades gracefully if usage_guard is missing."""
     s = st.session_state
     now = time.time()
@@ -232,6 +256,42 @@ def apply_verified_payment(ref: str, plan: str | None = None):
     if not db or not hasattr(db, "consume_payment"):
         return None
     return db.consume_payment(ref, s.get("uid"), plan)
+
+
+def verify_pending_payments(rz_id: str, rz_secret: str) -> None:
+    """Check every pending link (not only the newest), apply each paid one exactly once, then rerun."""
+    s = st.session_state
+    paid_before = s.get("paid_before", False)
+    found = payments.paid_refs(rz_id, rz_secret, payments.pending_refs(s.get("pending_ref")),
+                               payments.plans_payable(profile_from_state(), paid_before), exam_family=FAMILY["key"])
+    if not found:
+        st.warning("Payment not found yet. If you just paid, wait a minute and retry.")
+        return
+    applied = already = 0
+    for ref, plan in found:
+        # re-check per ref: after one launch payment is applied, a second launch link is no longer payable
+        # (TERMS: a duplicate payment is refunded); it stays pending for the owner to see and refund
+        if plan not in payments.plans_payable(profile_from_state(), paid_before):
+            continue
+        if apply_verified_payment(ref, plan) is False:  # replay, or another session already applied it
+            s.pending_ref = payments.drop_pending_ref(s.get("pending_ref"), ref)
+            already += 1
+            continue
+        prof = payments.extend_pro(profile_from_state(), days=payments.PLANS[plan][1], ref=ref)
+        s.plan, s.pro_until, s.pending_ref = prof["plan"], prof["pro_until"], prof["pending_payment_ref"]
+        s.pro_purchases = prof["pro_purchases"]
+        applied += 1
+    if not (applied or already):
+        st.warning("We found your payment but couldn't apply it automatically. Email Edumaths360@gmail.com "
+                   "with your Razorpay payment ID and we'll sort it out (see refund policy).")
+        return
+    s.pop("pay_url", None)
+    persist()
+    if applied:
+        st.success("Payment verified. Welcome to Pro!")
+    else:
+        st.info("This payment was already applied to your Pro plan.")
+    st.rerun()
 
 
 def launch_claims():
@@ -395,7 +455,7 @@ with st.sidebar:
     if not auth_configured():
         st.caption("Guest mode: progress lasts for this browser session only.")
     elif not logged_in():
-        st.caption("Guest mode. Sign in to save progress (we store only a hashed ID, never your email).")
+        st.caption("Guest mode. Sign in to practise and save progress (we store only a hashed ID, never your email).")
         if st.button("Sign in with Google", width="stretch"):
             st.login()
     else:
@@ -412,7 +472,7 @@ with st.sidebar:
     # ---- Pro upgrade
     if not pro:
         claims = launch_claims()
-        offer = payments.plans_for(profile_from_state(), claims)
+        offer = payments.plans_for(profile_from_state(), claims, s.get("paid_before", False))
         launch = offer[0] == "launch"
         st.subheader("Go Pro · ₹499/month or ₹999 for 3 months")
         if launch:
@@ -435,15 +495,18 @@ with st.sidebar:
             clicked = [plan for plan in offer if st.button(labels[plan], width="stretch", key=f"buy_{plan}")]
             chosen = clicked[0] if clicked else None
             if chosen:
+                prev_refs = s.get("pending_ref")
                 try:
                     link = payments.create_link(rz_id, rz_secret, s.uid, chosen, secret("APP_URL"),
                                                 app_name=FAMILY["name"], exam_family=FAMILY["key"])
-                    s.pending_ref, s.pay_url, s.pay_amount = link["reference_id"], link["short_url"], link["amount"]
+                    # keep earlier unpaid refs too: the user may still pay an older link
+                    s.pending_ref = payments.add_pending_ref(prev_refs, link["reference_id"])
+                    s.pay_url, s.pay_amount = link["short_url"], link["amount"]
                     persist()
                     if not getattr(s.db, "entitlements_ok", True) and FAMILY["key"] != families.DEFAULT_FAMILY:
                         # the payment ref could not be stored (e.g. pro_entitlements not migrated for this app):
                         # never show a pay button whose payment this app could not record
-                        s.pending_ref = None
+                        s.pending_ref = prev_refs
                         s.pop("pay_url", None)
                         st.rerun()
                 except Exception as e:
@@ -457,24 +520,7 @@ with st.sidebar:
                                else "Pay securely on Razorpay ↗", pay_url, width="stretch")
             if s.get("pending_ref") and st.button("I've paid, verify", width="stretch"):
                 try:
-                    plan = payments.paid_plan(rz_id, rz_secret, s.pending_ref,
-                                              payments.plans_payable(profile_from_state()), exam_family=FAMILY["key"])
-                    if plan:
-                        if apply_verified_payment(s.pending_ref, plan) is False:
-                            s.pending_ref = None
-                            s.pop("pay_url", None)
-                            persist()
-                            st.info("This payment was already applied to your Pro plan.")
-                            st.rerun()
-                        prof = payments.extend_pro(profile_from_state(), days=payments.PLANS[plan][1])
-                        s.plan, s.pro_until, s.pending_ref = prof["plan"], prof["pro_until"], None
-                        s.pro_purchases = prof["pro_purchases"]
-                        s.pop("pay_url", None)
-                        persist()
-                        st.success("Payment verified. Welcome to Pro!")
-                        st.rerun()
-                    else:
-                        st.warning("Payment not found yet. If you just paid, wait a minute and retry.")
+                    verify_pending_payments(rz_id, rz_secret)
                 except Exception as e:
                     log_app_error("verify_payment", e)
                     st.error(f"Verification failed: {e}")
@@ -497,18 +543,20 @@ with tab_practice:
     if b1.button("Next question", type="primary", width="stretch"):
         # No live AI at runtime for anyone: every question comes from the verified bank, freshest
         # scheduled AI questions first, then the rest of the bank (no repeats, rejected items excluded).
-        # Free: 10 questions per IST day in total. Pro: unlimited (speed check + one session apply).
+        # Practice needs sign-in (when auth + storage are set up). Free: 10 questions per IST day, counted on
+        # the account. Pro: unlimited. Speed check + one session apply to everyone.
         level_msg = "You've done every bank question at this level, so here is one from another level of this topic."
-        if pro:
-            gate_msg = serve_gate()
-            if gate_msg:
-                st.info(gate_msg)
-            else:
-                q = bank_question(topic, difficulty, s.seen)
-                if q is None:
-                    st.info(guard.PRO_LEVEL_DONE_MESSAGE)
-                set_current(q or seed_question(topic, difficulty, s.seen))
+        if needs_sign_in():
+            st.warning(guard.SIGN_IN_TO_PRACTISE_MESSAGE)
+        elif gate_msg := serve_gate():  # speed check + one session, for free and Pro alike
+            st.info(gate_msg)
+        elif pro:
+            q = bank_question(topic, difficulty, s.seen)
+            if q is None:
+                st.info(guard.PRO_LEVEL_DONE_MESSAGE)
+            set_current(q or seed_question(topic, difficulty, s.seen))
         else:
+            sync_free_usage()
             q, s.ai_used, note = guard.serve_free(
                 s.ai_used, bank=lambda: bank_question(topic, difficulty, s.seen),
                 fallback=lambda: seed_question(topic, difficulty, s.seen))

@@ -25,7 +25,11 @@ DEFAULT_FAMILY = "mgmt_law"
 ENTITLEMENT_FIELDS = ("pro_until", "pro_purchases", "pending_payment_ref")
 ENTITLEMENT_TABLE = "pro_entitlements"
 PAYMENTS_TABLE = "consumed_payments"  # one row per Razorpay payment ref: Pro is extended once per payment
-USER_TABLES = ("attempts", ENTITLEMENT_TABLE, "usage_guard", "abuse_events", PAYMENTS_TABLE)  # rows keyed by user_id
+# Rows keyed by user_id that "Delete my data" removes. consumed_payments is deliberately NOT here: a payment
+# record (ref, hashed ID, app, plan; no card/UPI data) is kept so that (1) a paid ref can never be applied
+# twice, (2) the Founding-500 seat count stays right, and (3) deleting your data and signing in again does
+# not make you a first-time buyer for the Rs 199 offer again. PRIVACY.md says so.
+USER_TABLES = ("attempts", ENTITLEMENT_TABLE, "usage_guard", "abuse_events")
 GUARD_TABLE = "usage_guard"      # per (user_id, exam_family): session token, IST-day AI count, cooldown
 ABUSE_TABLE = "abuse_events"     # append-only log of speed-check triggers (for manual review only)
 ERROR_TABLE = "app_errors"       # app errors for the owner to review; holds NO user identifier
@@ -143,6 +147,15 @@ class MemoryStore:
         """How many Founding-500 (launch) payments this app has recorded."""
         return sum(1 for v in self.consumed.values() if v["exam_family"] == self.family and v.get("plan") == "launch")
 
+    def paid_before(self, uid):
+        """True if this user has any recorded payment in this app (survives Delete my data)."""
+        return any(v["user_id"] == uid and v["exam_family"] == self.family for v in self.consumed.values())
+
+    def load_free_usage(self, uid):
+        """(usage_day, ai_used) straight from the stored profile, or None if there is no profile."""
+        p = self.profiles.get(uid)
+        return (p.get("usage_day"), p.get("ai_used")) if p else None
+
     def load_guard(self, uid):
         return copy.deepcopy(self.guards.get((uid, self.family)))
 
@@ -181,8 +194,8 @@ class MemoryStore:
         self.entitlements = {k: v for k, v in self.entitlements.items() if k[0] != uid}
         self.attempts = [a for a in self.attempts if a["user_id"] != uid]
         self.guards = {k: v for k, v in self.guards.items() if k[0] != uid}
-        self.consumed = {k: v for k, v in self.consumed.items() if v["user_id"] != uid}
         self.abuse = [a for a in self.abuse if a["user_id"] != uid]
+        # self.consumed is kept on purpose (see USER_TABLES)
 
 
 class SupabaseStore:
@@ -283,6 +296,25 @@ class SupabaseStore:
             res = (self.db.table(PAYMENTS_TABLE).select("payment_ref", count="exact")
                    .eq("exam_family", self.family).eq("plan", "launch").execute())
             return int(res.count) if res.count is not None else None
+        except Exception:
+            return None
+
+    def paid_before(self, uid):
+        """True if this user has any recorded payment in this app. False if the table is unavailable
+        (then only the profile decides, as before)."""
+        try:
+            rows = (self.db.table(PAYMENTS_TABLE).select("payment_ref").eq("user_id", uid)
+                    .eq("exam_family", self.family).limit(1).execute().data)
+            return bool(rows)
+        except Exception:
+            return False
+
+    def load_free_usage(self, uid):
+        """(usage_day, ai_used) fresh from the profiles row, so a second tab can't start from a stale count.
+        None if unavailable (the caller keeps its session count)."""
+        try:
+            rows = self.db.table("profiles").select("usage_day,ai_used").eq("user_id", uid).execute().data
+            return (rows[0].get("usage_day"), rows[0].get("ai_used")) if rows else None
         except Exception:
             return None
 
