@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-10-28T06:27:08.843492+00:00"
+    "updated_at": "2026-12-09T17:11:10.222979+00:00"
   },
   "questions": [
     {
@@ -1629,6 +1629,10 @@
         "computed",
         "independent solve"
       ],
+      "excluded": {
+        "category": "under_fix",
+        "reason": "explanation does not match key, under fix"
+      },
       "text_hash": "69ca2341e5f1a6d249efc9a17a86027eb977ea4e57c67a6b80d65a5750b20602"
     },
     {
@@ -1929,6 +1933,10 @@
         "computed",
         "independent solve"
       ],
+      "excluded": {
+        "category": "under_fix",
+        "reason": "explanation does not match key, under fix"
+      },
       "text_hash": "01ed803fc621a8ec637778e23c10f0eba20db45b9abdbdbac0b011eb89d16075"
     },
     {
@@ -2279,6 +2287,10 @@
         "computed",
         "independent solve"
       ],
+      "excluded": {
+        "category": "under_fix",
+        "reason": "explanation does not match key, under fix"
+      },
       "text_hash": "d141e8c477f6e5f87b2c531f536a4422ea8e65ed9fe7231a4c5b964623ebccca"
     },
     {
