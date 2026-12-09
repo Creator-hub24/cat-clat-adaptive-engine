@@ -857,8 +857,8 @@ AS-VR-PR3-01,"A fisherman who began work forty years ago will often say that the
 B) proving that industrial fishing has destroyed all fish populations
 C) recommending a return to pre-industrial fishing methods
 D) arguing that historical sources are more reliable than scientific data","A) explaining how reference points for ecological health drift across generations and why this matters for setting recovery targets
-B) proving that industrial fishing has destroyed all fish populations, leaving seas empty in every region of the world
-C) recommending a return to pre-industrial fishing methods as the only way to restore fish stocks to natural levels
+B) proving that industrial fishing has destroyed all fish populations across the world's seas
+C) recommending a return to pre-industrial fishing methods to restore fish stocks to natural levels
 D) arguing that historical sources such as market records, tax ledgers and ships' logs are more reliable than modern scientific data on fish",A) explaining how reference points for ecological health drift across generations and why this matters for setting recovery targets,"B) [overstatement] The passage describes depletion and shifting reference points, not the destruction of all populations.
 C) [not proposed] No return to old methods is proposed; pre-industrial levels may even be impossible to restore.
 D) [contradiction] Historical sources are 'fragmentary' and 'must be interpreted with care'.",pending
@@ -866,10 +866,10 @@ AS-VR-PR3-02,"A fisherman who began work forty years ago will often say that the
 B) they are always contradicted by scientific data
 C) they were deliberately falsified by merchants
 D) changes in recorded fish sizes could reflect factors other than changes in fish populations","A) restaurants exaggerated the size of the fish they served in order to attract customers
-B) they are always contradicted by the scientific surveys that began in the twentieth century
+B) they are contradicted by the scientific surveys that began in the twentieth century
 C) they were deliberately falsified by merchants who wanted to avoid paying tax on their catches
 D) changes in recorded fish sizes could reflect factors other than changes in fish populations",D) changes in recorded fish sizes could reflect factors other than changes in fish populations,"A) [not stated] Menus are listed as a source, but no exaggeration by restaurants is alleged.
-B) [contradiction] Independent sources 'often' point the same way; no constant contradiction is claimed.
+B) [contradiction] Independent sources 'often' point the same way as one another; the caution is about other factors behind recorded sizes.
 C) [not stated] The caution is about other factors such as taste, regulation and gear, not falsification.",pending
 AS-VR-PR3-03,"A fisherman who began work forty years ago will often say that the sea was richer when he was young. His son, who began twenty years later, says the same of his own youth, though the catches he remembers as abundant were already smaller ... || Q: Which of the following situations best illustrates the ""shifting baseline"" phenomenon?","A) A government sets a target based on a neighbouring country's policies.
 B) A forest agency measures tree growth with improved instruments.
@@ -884,17 +884,17 @@ AS-VR-PR3-04,"A fisherman who began work forty years ago will often say that the
 B) be abandoned as hopelessly unambitious
 C) be presented as a full return to natural conditions
 D) be replaced by a target of pre-industrial abundance in every case","A) be stated openly as a choice of one historical reference point among others, with its limitations acknowledged
-B) be abandoned as hopelessly unambitious, since the 1970s seas were already badly depleted
-C) be presented as a full return to natural conditions, so that the public supports the effort
-D) be replaced in every case by a target of pre-industrial abundance, whatever its cost or its chance of ever succeeding","A) be stated openly as a choice of one historical reference point among others, with its limitations acknowledged","B) [one-sided] The author says modest targets may be achievable; the issue is presenting them honestly, not abandoning them.
+B) be abandoned as unambitious, given how depleted the seas of the 1970s already were
+C) be presented as a full return to natural conditions to win public support
+D) be replaced in every case by a target of pre-industrial abundance and a full return to the natural state of the seas","A) be stated openly as a choice of one historical reference point among others, with its limitations acknowledged","B) [one-sided] The author says modest targets may be achievable; the issue is presenting them honestly, not abandoning them.
 C) [contradiction] Such a target 'should not be presented as a return to nature'.
 D) [extreme] Ambitious targets risk goals 'no policy can meet', which may discredit the effort.",pending
 AS-VR-PR3-05,"Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by ... || Q: The author's main argument is that video review:","A) is resented mainly because it is expensive
 B) has eliminated errors in refereeing
 C) should be abandoned in all sports
 D) has in some sports increased disputes by changing the standard of correctness and applying rules designed for real-time judgement with excessive precision","A) is resented mainly because it is expensive to install and slows down matches, frustrating spectators who want continuous play
-B) has eliminated refereeing errors altogether, so that remaining disputes reflect only fans' dislike of correct decisions
-C) should be abandoned in all sports at once, since in practice it has eroded the referee's authority and multiplied arguments over decisions instead of reducing them
+B) has eliminated refereeing errors, leaving fans to dispute decisions that are correct
+C) should be abandoned by the sports that use it, having eroded the referee's authority and multiplied arguments over decisions instead of reducing them
 D) has in some sports increased disputes by changing the standard of correctness and applying rules designed for real-time judgement with excessive precision",D) has in some sports increased disputes by changing the standard of correctness and applying rules designed for real-time judgement with excessive precision,"A) [not stated] Cost and delays are never mentioned; the passage blames shifted standards and over-precise rules.
 B) [contradiction] A replay 'can reduce error without eliminating judgement', and many incidents stay ambiguous.
 C) [contradiction] 'None of this means that video review should be abandoned.'",pending
@@ -903,53 +903,53 @@ B) commentators deliberately mislead viewers
 C) replays always show the correct answer
 D) referees refuse to watch replays","A) it implies that a determinate right answer exists, so an unwelcome outcome looks like a missed one
 B) commentators deliberately mislead viewers about what the replay shows in order to stir controversy
-C) replays always reveal the correct answer, so any decision that differs from the replay must simply be wrong
-D) referees refuse to watch replays, so obvious errors visible to everyone else are left uncorrected","A) it implies that a determinate right answer exists, so an unwelcome outcome looks like a missed one","B) [not stated] Commentators analyse errors, but no deliberate misleading is alleged.
+C) replays reveal the correct answer, and a decision that differs from the replay is simply wrong
+D) referees refuse to watch replays and leave obvious errors uncorrected","A) it implies that a determinate right answer exists, so an unwelcome outcome looks like a missed one","B) [not stated] Commentators analyse errors, but no deliberate misleading is alleged.
 C) [contradiction] 'Many incidents remain ambiguous even on replay'; the replay only implies a right answer exists.
 D) [not stated] Nothing says referees refuse replays; officials in a remote room review them.",pending
 AS-VR-PR3-07,"Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by ... || Q: The examples of the defender's arm and the attacker found offside ""by a few centimetres"" are used to show that:","A) players frequently cheat
 B) the offside rule should be abolished
 C) frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd
-D) software for drawing lines is inaccurate","A) players frequently cheat by exaggerating contact, which only slow-motion footage is able to expose
-B) the offside rule should be abolished, since it cannot be applied fairly by any human official
+D) software for drawing lines is inaccurate","A) players frequently cheat by exaggerating contact in ways that slow-motion replays are able to expose
+B) the offside rule should be abolished as unfit for any human official to apply
 C) frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd
-D) the software used for drawing offside lines is inaccurate and routinely misplaces the positions of the players",C) frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd,"A) [not stated] The examples concern honest play looking different when frozen, not cheating.
+D) the software used for drawing offside lines places players' positions inaccurately",C) frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd,"A) [not stated] The examples concern honest play looking different when frozen, not cheating.
 B) [extreme] The author suggests revising rules for the precision review offers, not abolishing them.
 D) [reversal] The problem is too much precision, not inaccuracy.",pending
 AS-VR-PR3-08,"Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by ... || Q: The author's claim that the old tolerance for error ""helped sustain the authority of the referee"" assumes that:","A) spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view
 B) players never disagreed with referees before video review
 C) remote officials are less competent than on-field referees
 D) referees made fewer errors before video review","A) spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view
-B) players never disagreed with referees before video review, since everyone accepted decisions made in real time
-C) remote officials are less competent than on-field referees, so their decisions deserve less respect from players and fans alike
-D) referees made fewer errors before video review, when they relied only on what they saw at full speed",A) spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view,"B) [contradiction] Para 1: players have always argued with referees; spectators 'might disagree'.
+B) players seldom disagreed with referees before video review introduced replays
+C) remote officials are less competent than on-field referees and deserve less respect from players and fans
+D) referees made fewer errors before video review, when they relied on what they saw at full speed",A) spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view,"B) [contradiction] Para 1: players have always argued with referees; spectators 'might disagree'.
 C) [unsupported] The asymmetry is about what officials can see, not their competence.
 D) [not needed] The claim concerns tolerance of error, not how many errors were made.",pending
 AS-VR-PR3-09,"Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For ... || Q: The passage is primarily concerned with:","A) arguing that group selection is the only valid explanation
 B) surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary
 C) describing experiments on the effect of images of eyes
-D) proving that humans are naturally selfish","A) arguing that group selection is the only valid explanation, since reputation and punishment cannot explain cooperation
+D) proving that humans are naturally selfish","A) arguing that group selection is the one valid explanation and that reputation and punishment fall short
 B) surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary
-C) describing experiments on how images of eyes and paid punishment affect generosity among strangers
-D) proving that humans are naturally selfish and cooperate only when they are watched or threatened",B) surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary,"A) [contradiction] Group selection faces critics, and the author says the accounts 'need not be' rivals.
+C) describing experiments on how images of eyes and paid punishment affect people's generosity towards strangers
+D) proving that humans are naturally selfish and cooperate when they are watched or threatened",B) surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary,"A) [contradiction] Group selection faces critics, and the author says the accounts 'need not be' rivals.
 C) [detail] The experiments are evidence within two accounts, not the passage's main concern.
 D) [reversal] The passage starts from humans' unusual cooperation with strangers and explains it.",pending
 AS-VR-PR3-10,"Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For ... || Q: The statement that ""the puzzle then shifts from cooperation to punishment"" means that:","A) explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit
 B) punishment is always more costly than cooperation
 C) punishment has been shown not to exist
 D) norms cannot be enforced","A) explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit
-B) punishment is always more costly than cooperation itself, so a rational individual should always prefer to cooperate rather than punish others
-C) punishment has been shown not to exist in experiments, so cooperation must be explained by reputation or group competition
-D) norms cannot be enforced at all, because no individual will ever pay to reduce the earnings of those who behave unfairly",A) explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit,"B) [not claimed] The passage never compares the costs of punishing and cooperating; the puzzle is why anyone pays to punish.
+B) punishment is more costly than cooperation itself, and a rational individual should prefer to cooperate rather than to punish other people
+C) punishment has been shown not to occur in experiments, leaving reputation or group competition to explain cooperation
+D) individuals decline to pay to reduce the earnings of those who behave unfairly, leaving norms unenforced",A) explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit,"B) [not claimed] The passage never compares the costs of punishing and cooperating; the puzzle is why anyone pays to punish.
 C) [contradiction] Experiments find 'many are willing' to pay to punish unfair behaviour.
-D) [contradiction] Groups 'punish those who violate them', and norms can become self-sustaining.",pending
+D) [contradiction] Experiments find 'many are willing' to pay to punish unfairness, and norms can become self-sustaining.",pending
 AS-VR-PR3-11,"Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For ... || Q: Which of the following, if true, would most weaken the reputation-based explanation described in the second paragraph?","A) Many societies have elaborate rules about fairness.
 B) In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.
 C) Groups with cooperative norms tend to grow faster.
 D) People are more generous when they know their actions are recorded.","A) Many societies have elaborate rules about fairness and punish those who break them, sometimes at considerable cost to the people who do the punishing.
 B) In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.
-C) Groups with cooperative norms tend to grow faster and outcompete their neighbours, so that their practices spread through culture rather than through genes.
-D) People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen only by strangers they will never meet again in their lives.","B) In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.","A) [other account] This bears on the norms-and-punishment account, not on reputation.
+C) Groups with cooperative norms tend to grow faster and outcompete their neighbours, their practices spreading through culture rather than genes.
+D) People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen just by strangers they will not meet again in their lives.","B) In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.","A) [other account] This bears on the norms-and-punishment account, not on reputation.
 C) [other account] This concerns group competition, not whether generosity depends on being observed.
 D) [supports instead] Generosity rising under observation strengthens the reputation account.",pending
 AS-VR-PR3-12,"Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For ... || Q: The reference to language in the last sentence serves to:","A) suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale
@@ -957,23 +957,23 @@ B) argue that language evolved for punishment
 C) explain why animals cannot cooperate
 D) prove that group selection occurred","A) suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale
 B) argue that language evolved mainly so that groups could punish those who violated their fairness norms
-C) explain why other animals cannot cooperate at all, since they lack the language needed to share reputations
-D) prove that group selection occurred, since only groups with language could have competed successfully",A) suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale,"B) [unsupported] The sentence links language to the spread of reputations, not to the origin of punishment.
+C) explain why other animals, lacking language to share reputations, do not cooperate
+D) prove that group selection occurred among groups that had language",A) suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale,"B) [unsupported] The sentence links language to the spread of reputations, not to the origin of punishment.
 C) [overstatement] The passage says only that human cooperation with strangers is unusually large in scale; animals do cooperate with relatives.
 D) [unsupported] Group selection remains disputed; the language remark proves nothing about it.",pending
 AS-VR-PR3-13,"A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, ... || Q: The passage argues mainly that:","A) scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors
 B) alphabetic scripts are superior to other kinds of script
 C) digital technology will inevitably destroy minority scripts
 D) governments should never change official scripts","A) scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors
-B) alphabetic scripts are superior to other kinds of script, since a small number of letters lets learners begin reading sooner
-C) digital technology will inevitably destroy minority scripts, since scripts poorly supported by computers are abandoned for Latin letters
-D) governments should never change official scripts, because doing so cuts citizens off from the writings of their past within a single generation","A) scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors","B) [qualified view] Para 3 says this is true only 'in a narrow sense'; efficiency depends on purpose and users.
+B) alphabetic scripts are superior to other kinds of script, letting learners begin reading sooner
+C) digital technology will inevitably push minority scripts aside in favour of Latin letters
+D) governments should keep official scripts unchanged to preserve citizens' access to the older books, documents and inscriptions of their past","A) scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors","B) [qualified view] Para 3 says this is true only 'in a narrow sense'; efficiency depends on purpose and users.
 C) [contradiction] Technology 'can also revive' a script by making materials cheap.
 D) [not prescribed] The author describes the costs of script changes but never says they must not happen.",pending
 AS-VR-PR3-14,"A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, ... || Q: The author suggests that a script that represents meaning directly may be more efficient in some respects because:","A) it is quicker to learn
 B) it requires fewer characters
 C) it may allow speakers of mutually unintelligible varieties to read the same texts
-D) it is better supported by computers","A) it is quicker to learn, since learners can begin reading after mastering only a few signs
+D) it is better supported by computers","A) it is quicker to learn, letting learners begin reading after mastering a few signs
 B) it requires fewer characters than an alphabet does to write down the same words
 C) it may allow speakers of mutually unintelligible varieties to read the same texts
 D) it is better supported by computers, fonts and keyboards than most alphabetic scripts",C) it may allow speakers of mutually unintelligible varieties to read the same texts,"A) [wrong script] Quick learning is the advantage claimed for alphabets with few letters.
@@ -982,8 +982,8 @@ D) [unsupported] Digital support is discussed separately and is not given as thi
 AS-VR-PR3-15,"A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, ... || Q: According to the passage, a change of official script can cut citizens off from their past because:","A) new scripts cannot represent old words
 B) old texts are destroyed when a script changes
 C) within a generation, older writings become legible mainly to specialists who decide what to transcribe
-D) governments ban the reading of older books","A) new scripts cannot represent old words, so much of the earlier vocabulary of the language is lost
-B) old texts are physically destroyed when a script changes, leaving nothing at all behind for later readers to study
+D) governments ban the reading of older books","A) new scripts are unable to represent old words, and earlier vocabulary is lost
+B) old texts are physically destroyed when a script changes, leaving later readers with no documents to study
 C) within a generation, older writings become legible mainly to specialists who decide what to transcribe
 D) governments ban the reading of older books in order to make a clean break with the past they reject","C) within a generation, older writings become legible mainly to specialists who decide what to transcribe","A) [unsupported] The problem is that old writings become illegible, not that words cannot be represented.
 B) [not claimed] The texts survive but are readable only by specialists.
@@ -991,18 +991,18 @@ D) [not claimed] Some reformers wanted a break, but the mechanism is illegibilit
 AS-VR-PR3-16,"A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, ... || Q: The fourth paragraph primarily serves to:","A) argue that Latin letters should replace all other scripts
 B) show that technology has had only beneficial effects on scripts
 C) explain the history of encoding standards in detail
-D) introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps","A) argue that Latin letters should replace all other scripts, since they are the most widely supported on screens
-B) show that technology has had only beneficial effects on scripts, making fonts and learning tools cheap for every community
+D) introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps","A) argue that Latin letters should replace other scripts as the best supported on screens
+B) show that early computing helped minority scripts by making fonts and keyboards easy to obtain
 C) explain the history of encoding standards in detail, from the early decades of computing to the much improved support of the present day
 D) introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps","D) introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps","A) [unsupported] Latin letters are described as an improvised workaround, not recommended.
-B) [contradiction] The paragraph describes poorly supported scripts being put at a disadvantage.
+B) [contradiction] The paragraph says scripts poorly supported in the early decades of computing were put at a disadvantage.
 C) [overstatement] Encoding is mentioned in passing; the paragraph adds digital support as a factor, not a detailed history.",pending
 AS-VR-S1-04,"Historians are trained to distrust their sources, but the distrust is usually directed at what the sources say. A chronicle may flatter its patron; a court record may reflect the assumptions of the clerk who wrote it down; a memoir may ... || Q: The author's attitude towards the two responses described in the fourth paragraph is best described as:","A) neutral, since the author does not evaluate them
 B) dismissive, because both introduce worse biases than official archives
 C) enthusiastic, because together they solve the problem of the archive's silences
-D) qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations","A) neutral, since the author merely reports the two responses without weighing their merits or limits
-B) dismissive, because both responses introduce biases that are worse than those of the official archives
-C) enthusiastic, because together the two responses fully solve the problem of the archive's silences about the lives of marginal groups
+D) qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations","A) neutral, merely reporting the two responses without weighing their merits or limits
+B) dismissive, judging that both responses introduce worse biases than the official archives
+C) enthusiastic, seeing the two responses together as solving the problem of the archive's silences
 D) qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations","D) qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations","A) [ignores evaluation] The author does evaluate them: both accept silence as evidence, but neither can recover what was unwritten.
 B) [too harsh] The author notes their biases but never says they are worse than the archives'.
 C) [contradiction] 'Neither can recover what was never written down.'",pending
@@ -1011,14 +1011,14 @@ B) residents of such neighbourhoods oppose new buildings
 C) the approval process remains lengthy even after the limit is removed
 D) prices there may be too low to cover the higher per-square-metre cost of building beyond a certain height","A) developers prefer to build in the suburbs, where land is cheaper and approvals are quicker
 B) residents of such neighbourhoods oppose new buildings and block them through local objections
-C) the approval process remains lengthy even after the limit is removed, deterring most developers from even applying
+C) the approval process stays lengthy after the limit is removed and continues to deter developers from applying
 D) prices there may be too low to cover the higher per-square-metre cost of building beyond a certain height",D) prices there may be too low to cover the higher per-square-metre cost of building beyond a certain height,"A) [not stated] Suburbs are never discussed; the reason given is the cost threshold of building higher.
 B) [not stated] Resident opposition is not given as a reason in the passage.
 C) [wrong constraint] The passage's point is that a non-regulatory cost constraint remains, not lingering approval delays.",pending
 AS-VR-S1-06,"It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying ... || Q: The author would most likely agree that critics who cite luxury towers as evidence against deregulation:","A) are right that deregulation never benefits those on lower incomes
 B) have been proved wrong by the expansion of mid-rise housing
 C) misunderstand the costs of building tall structures
-D) correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences","A) are right that deregulation never benefits households on lower incomes, even in the long run after towers are built
+D) correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences","A) are right that deregulation brings no benefit to households on lower incomes, even in the long run after towers rise
 B) have been proved wrong by the expansion of mid-rise housing once building codes were relaxed
 C) misunderstand the costs of building tall structures, which in fact fall as buildings rise higher
 D) correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences",D) correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences,"A) [contradiction] The author says such critics 'are mistaken about the long-run effects'.
@@ -1027,8 +1027,8 @@ C) [reversal] Costs per square metre rise with height; and the critics' error is
 AS-VR-S1-07,"It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying ... || Q: Which of the following, if true, would most strengthen the author's explanation of the ""low buildings punctuated by isolated towers"" pattern?","A) Towers in such cities are mostly occupied by offices rather than housing.
 B) Height limits in such cities are set separately for each neighbourhood.
 C) After a country permitted single-staircase designs for six-to-eight-storey buildings, applications for buildings of that height rose sharply while applications for towers were unchanged.
-D) In a city with such a pattern, survey data show that most residents prefer to live in detached houses.","A) Towers in such cities are mostly occupied by offices rather than housing, since commercial rents are higher than residential prices in most central districts.
-B) Height limits in such cities are set separately for each neighbourhood, so that towers appear only where local rules happen to allow them and nowhere else.
+D) In a city with such a pattern, survey data show that most residents prefer to live in detached houses.","A) Towers in such cities are mostly occupied by offices rather than housing, with commercial rents higher than residential prices in central districts.
+B) Height limits in such cities are set separately for each neighbourhood, and towers appear where local rules happen to allow them.
 C) After a country permitted single-staircase designs for six-to-eight-storey buildings, applications for buildings of that height rose sharply while applications for towers were unchanged.
 D) In a city with such a pattern, survey data show that most residents prefer to live in detached houses with gardens, and that few would choose an apartment in a mid-rise block even at a lower price.","C) After a country permitted single-staircase designs for six-to-eight-storey buildings, applications for buildings of that height rose sharply while applications for towers were unchanged.","A) [irrelevant] Who occupies the towers does not bear on the mid-rise cost threshold.
 B) [rival explanation] This points back to regulation rather than the step-like cost of height.
@@ -1036,27 +1036,27 @@ D) [rival explanation] A demand-side preference competes with, rather than suppo
 AS-VR-S1-08,"It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying ... || Q: Which of the following best captures the author's overall position?","A) Mid-rise housing is always the most efficient form of urban development.
 B) Building regulations are the only significant obstacle to housing supply.
 C) Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.
-D) Deregulation benefits only the wealthy and should be resisted.","A) Mid-rise housing is always the most efficient form of urban development, and planners should require it in every walkable neighbourhood.
-B) Building regulations are the only significant obstacle to housing supply, so removing them will produce new housing evenly across every part of the city.
+D) Deregulation benefits only the wealthy and should be resisted.","A) Mid-rise housing is always the most efficient form of urban development and should be required in walkable neighbourhoods.
+B) Building regulations are the main obstacle to housing supply, and removing them will produce new housing evenly across the city.
 C) Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.
-D) Deregulation benefits only the wealthy, since it produces luxury towers in expensive districts, and so it should be resisted by reformers.","C) Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.","A) [overstatement] Mid-rise is described as the most expensive range relative to value, not always the most efficient.
-B) [contradiction] Regulation is 'one constraint among several', and supply may not 'respond evenly'.
+D) Deregulation benefits the wealthy at the expense of others, producing luxury towers in expensive districts, and reformers should resist it.","C) Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.","A) [overstatement] Mid-rise is described as the most expensive range relative to value, not always the most efficient.
+B) [contradiction] Regulation is 'one constraint among several', and supply may not 'respond evenly' when rules are removed.
 D) [contradiction] 'None of this is an argument for keeping restrictive rules.'",pending
 AS-VR-S1-09,"Moral philosophers have long been divided over whether it is ever permissible to lie. A strict tradition holds that a deliberate falsehood wrongs the person deceived, whatever its motive, because it treats that person's reason as an ... || Q: The passage is primarily concerned with:","A) arguing that lying to a murderer is morally required
 B) examining whether everyday tact can be reconciled with views about the wrongness of lying
 C) showing that politeness conventions are universally shared
-D) defending the strict view that lying is always wrong","A) arguing that lying to a murderer at the door is morally required whatever the strict view says
+D) defending the strict view that lying is always wrong","A) arguing that lying to a murderer at the door is morally required
 B) examining whether everyday tact can be reconciled with views about the wrongness of lying
-C) showing that politeness conventions are universally shared by both parties to every exchange
-D) defending the strict view that a deliberate lie is always wrong, whatever its motive may be",B) examining whether everyday tact can be reconciled with views about the wrongness of lying,"A) [side example] The murderer case is an extreme the passage sets aside to focus on tact.
+C) showing that politeness conventions are reliably shared by both parties to a polite exchange
+D) defending the strict view that deliberate lies wrong the people they deceive",B) examining whether everyday tact can be reconciled with views about the wrongness of lying,"A) [side example] The murderer case is an extreme the passage sets aside to focus on tact.
 C) [contradiction] The author notes that 'conventions are not always shared'.
 D) [not the stance] Para 3 challenges the strict view's defence of tact rather than defending it.",pending
 AS-VR-S1-10,"Moral philosophers have long been divided over whether it is ever permissible to lie. A strict tradition holds that a deliberate falsehood wrongs the person deceived, whatever its motive, because it treats that person's reason as an ... || Q: The author's objection to the defence that tact is permissible because it avoids literal falsehood rests on the claim that:","A) tactful speakers always intend to cause harm
 B) the strict view has no principled basis
 C) literal truth is impossible to achieve in ordinary conversation
-D) if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection","A) tactful speakers always intend to cause harm to the people whose dinners and presentations they praise
-B) the strict view has no principled basis at all and rests only on appeals to extreme and unusual cases
-C) literal truth is impossible to achieve in ordinary conversation, so every utterance must be judged by its effect on the listener instead
+D) if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection","A) tactful speakers intend to cause harm to the people whose dinners and presentations they praise
+B) the strict view has no principled basis and rests on appeals to extreme and unusual cases
+C) literal truth is beyond reach in ordinary conversation, and utterances should be judged by the effect they have on the listener instead of their content
 D) if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection","D) if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection","A) [unsupported] Tact aims at a kinder impression, not harm.
 B) [overstatement] The author poses a dilemma for the strict view; it is defended 'by appeal to principle'.
 C) [unsupported] The objection is about manipulation by chosen truths, not the impossibility of literal truth.",pending

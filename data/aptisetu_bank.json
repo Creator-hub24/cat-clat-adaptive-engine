@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:37:52.105066+00:00"
+    "updated_at": "2026-12-09T18:39:35.506619+00:00"
   },
   "questions": [
     {
@@ -11381,8 +11381,8 @@
       "question_text": "Passage: A fisherman who began work forty years ago will often say that the sea was richer when he was young. His son, who began twenty years later, says the same of his own youth, though the catches he remembers as abundant were already smaller than his father's. Each generation takes as normal the state of the ecosystem it first encountered and measures decline from there. Over several generations the reference point drifts downwards, and a depleted sea comes to look natural to those who have never known anything else.\nEcologists call this the shifting baseline, and it affects scientists as much as fishermen. Systematic records of fish populations in many regions began only after industrial fishing had already reduced them substantially. A stock assessed as healthy because it has returned to its level of the 1970s may be a fraction of what it was a century earlier. Targets for recovery are set by reference to the data available, and the data available begin, inconveniently, at a point when much of the damage had already been done.\nHistorical sources can sometimes push the baseline back. Market records, tax ledgers, ships' logs and even restaurant menus have been used to estimate catches and the sizes of fish landed in earlier centuries. Such sources are fragmentary and were not collected for scientific purposes, so their numbers must be interpreted with care. A decline in the average size of fish recorded in market sales may reflect changes in taste, regulation or the gear used, rather than changes in the population. Yet when many independent sources point in the same direction, as they often do, the cumulative picture can be persuasive: many seas once held far larger and more numerous fish than any living person has seen.\nThe implications are not only scientific. Policies that aim to restore fish stocks must choose a target, and the choice of baseline determines how ambitious the target is. A recovery to the levels of a few decades ago may be achievable within a generation; a recovery to pre-industrial levels may be impossible, since the ecosystem may have changed in ways that cannot be reversed. Choosing the more modest target risks accepting a degraded state as success. Choosing the more ambitious one risks setting goals that no policy can meet, which may discredit the effort altogether.\nThere is no formula for resolving this choice, but the concept of the shifting baseline at least makes it visible. A target that would have been called modest by an earlier generation of fishermen should not be presented as a return to nature. Being explicit about which past one is trying to restore, and why, is a precondition for honest debate about what restoration can mean.\n\nThe passage is mainly concerned with:",
       "options": {
         "A": "explaining how reference points for ecological health drift across generations and why this matters for setting recovery targets",
-        "B": "proving that industrial fishing has destroyed all fish populations, leaving seas empty in every region of the world",
-        "C": "recommending a return to pre-industrial fishing methods as the only way to restore fish stocks to natural levels",
+        "B": "proving that industrial fishing has destroyed all fish populations across the world's seas",
+        "C": "recommending a return to pre-industrial fishing methods to restore fish stocks to natural levels",
         "D": "arguing that historical sources such as market records, tax ledgers and ships' logs are more reliable than modern scientific data on fish"
       },
       "correct_answer": "A",
@@ -11398,7 +11398,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "aba72c464571b56cc4a741f7b2482109422b0de7bf37e21c91d9fa2591a33729"
+      "text_hash": "8fbad1e90a1e8f2d9423a4e3d59672a9423c9c58552a80c569405e0ae9943312"
     },
     {
       "id": "AS-VR-PR3-02",
@@ -11409,7 +11409,7 @@
       "question_text": "Passage: A fisherman who began work forty years ago will often say that the sea was richer when he was young. His son, who began twenty years later, says the same of his own youth, though the catches he remembers as abundant were already smaller than his father's. Each generation takes as normal the state of the ecosystem it first encountered and measures decline from there. Over several generations the reference point drifts downwards, and a depleted sea comes to look natural to those who have never known anything else.\nEcologists call this the shifting baseline, and it affects scientists as much as fishermen. Systematic records of fish populations in many regions began only after industrial fishing had already reduced them substantially. A stock assessed as healthy because it has returned to its level of the 1970s may be a fraction of what it was a century earlier. Targets for recovery are set by reference to the data available, and the data available begin, inconveniently, at a point when much of the damage had already been done.\nHistorical sources can sometimes push the baseline back. Market records, tax ledgers, ships' logs and even restaurant menus have been used to estimate catches and the sizes of fish landed in earlier centuries. Such sources are fragmentary and were not collected for scientific purposes, so their numbers must be interpreted with care. A decline in the average size of fish recorded in market sales may reflect changes in taste, regulation or the gear used, rather than changes in the population. Yet when many independent sources point in the same direction, as they often do, the cumulative picture can be persuasive: many seas once held far larger and more numerous fish than any living person has seen.\nThe implications are not only scientific. Policies that aim to restore fish stocks must choose a target, and the choice of baseline determines how ambitious the target is. A recovery to the levels of a few decades ago may be achievable within a generation; a recovery to pre-industrial levels may be impossible, since the ecosystem may have changed in ways that cannot be reversed. Choosing the more modest target risks accepting a degraded state as success. Choosing the more ambitious one risks setting goals that no policy can meet, which may discredit the effort altogether.\nThere is no formula for resolving this choice, but the concept of the shifting baseline at least makes it visible. A target that would have been called modest by an earlier generation of fishermen should not be presented as a return to nature. Being explicit about which past one is trying to restore, and why, is a precondition for honest debate about what restoration can mean.\n\nThe author cautions about historical market records because:",
       "options": {
         "A": "restaurants exaggerated the size of the fish they served in order to attract customers",
-        "B": "they are always contradicted by the scientific surveys that began in the twentieth century",
+        "B": "they are contradicted by the scientific surveys that began in the twentieth century",
         "C": "they were deliberately falsified by merchants who wanted to avoid paying tax on their catches",
         "D": "changes in recorded fish sizes could reflect factors other than changes in fish populations"
       },
@@ -11426,7 +11426,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c916f931d96323f17e5a9b8647dda3fb783e1329b3eec6148e8990d4ecca80a9"
+      "text_hash": "336366ec9297d7521286fbb01c1852f28ec3094a04e7a41028cfe28cd75e2266"
     },
     {
       "id": "AS-VR-PR3-03",
@@ -11465,9 +11465,9 @@
       "question_text": "Passage: A fisherman who began work forty years ago will often say that the sea was richer when he was young. His son, who began twenty years later, says the same of his own youth, though the catches he remembers as abundant were already smaller than his father's. Each generation takes as normal the state of the ecosystem it first encountered and measures decline from there. Over several generations the reference point drifts downwards, and a depleted sea comes to look natural to those who have never known anything else.\nEcologists call this the shifting baseline, and it affects scientists as much as fishermen. Systematic records of fish populations in many regions began only after industrial fishing had already reduced them substantially. A stock assessed as healthy because it has returned to its level of the 1970s may be a fraction of what it was a century earlier. Targets for recovery are set by reference to the data available, and the data available begin, inconveniently, at a point when much of the damage had already been done.\nHistorical sources can sometimes push the baseline back. Market records, tax ledgers, ships' logs and even restaurant menus have been used to estimate catches and the sizes of fish landed in earlier centuries. Such sources are fragmentary and were not collected for scientific purposes, so their numbers must be interpreted with care. A decline in the average size of fish recorded in market sales may reflect changes in taste, regulation or the gear used, rather than changes in the population. Yet when many independent sources point in the same direction, as they often do, the cumulative picture can be persuasive: many seas once held far larger and more numerous fish than any living person has seen.\nThe implications are not only scientific. Policies that aim to restore fish stocks must choose a target, and the choice of baseline determines how ambitious the target is. A recovery to the levels of a few decades ago may be achievable within a generation; a recovery to pre-industrial levels may be impossible, since the ecosystem may have changed in ways that cannot be reversed. Choosing the more modest target risks accepting a degraded state as success. Choosing the more ambitious one risks setting goals that no policy can meet, which may discredit the effort altogether.\nThere is no formula for resolving this choice, but the concept of the shifting baseline at least makes it visible. A target that would have been called modest by an earlier generation of fishermen should not be presented as a return to nature. Being explicit about which past one is trying to restore, and why, is a precondition for honest debate about what restoration can mean.\n\nThe author would most likely agree that a policy aiming to restore fish stocks to their 1970s levels should:",
       "options": {
         "A": "be stated openly as a choice of one historical reference point among others, with its limitations acknowledged",
-        "B": "be abandoned as hopelessly unambitious, since the 1970s seas were already badly depleted",
-        "C": "be presented as a full return to natural conditions, so that the public supports the effort",
-        "D": "be replaced in every case by a target of pre-industrial abundance, whatever its cost or its chance of ever succeeding"
+        "B": "be abandoned as unambitious, given how depleted the seas of the 1970s already were",
+        "C": "be presented as a full return to natural conditions to win public support",
+        "D": "be replaced in every case by a target of pre-industrial abundance and a full return to the natural state of the seas"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11482,7 +11482,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8a1e3fab92b5a1aaf4a3c9784aa53e1ff15aea4f17fe33b2da7d42293b1e267d"
+      "text_hash": "0444a1e0927f7e1b2aaa653849853fa70e2c8a86621abb41b850f55efc86fa97"
     },
     {
       "id": "AS-VR-PR3-05",
@@ -11493,8 +11493,8 @@
       "question_text": "Passage: Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by correcting the most glaring mistakes. In several sports it has done the opposite: arguments over decisions have multiplied, and the referee's authority, far from being restored, has been further eroded.\nPart of the explanation is that video review changes the question being asked. Before it, a referee's decision was final because nothing better was available; spectators might disagree, but they accepted that a judgement had to be made in real time by someone who saw the play once. Once a slower, more detailed view is possible, every decision becomes provisional, and the standard of correctness shifts from what a competent official could see to what a camera can reveal. Many incidents remain ambiguous even on replay, but the existence of the replay implies that a right answer exists, and those who dislike the outcome conclude that it has been missed.\nThere is also the matter of rules written for the naked eye. Many rules depend on concepts such as intent, control or clear advantage that were designed to be applied quickly by a person watching the play. Examined frame by frame, these concepts become harder rather than easier to apply. A defender's arm that seemed natural at full speed may look deliberate when frozen, and an attacker who was level with the last defender to any human observer may be found offside by a few centimetres on a line drawn by software. The technology provides precision that the rules were never meant to bear, and decisions that are precise in this sense may strike fans as absurd.\nDefenders of review reply that the errors it corrects are real and that fairness requires correcting them. This is true, but fairness in sport has always included a tolerance for a certain kind of error, the kind made in good faith by an official in a position no better than the players'. That tolerance helped sustain the authority of the referee, since everyone understood that he was doing a difficult job under the same conditions as everyone else. Review replaces this shared limitation with an asymmetry: the officials in a remote room see what no one on the pitch could, and they are judged by a standard that the players themselves never met.\nNone of this means that video review should be abandoned. It means that its effects depend on how it is used: on whether it is confined to clear and consequential errors, whether the rules it applies are revised for the precision it offers, and whether those who watch understand that a replay can reduce error without eliminating judgement.\n\nThe author's main argument is that video review:",
       "options": {
         "A": "is resented mainly because it is expensive to install and slows down matches, frustrating spectators who want continuous play",
-        "B": "has eliminated refereeing errors altogether, so that remaining disputes reflect only fans' dislike of correct decisions",
-        "C": "should be abandoned in all sports at once, since in practice it has eroded the referee's authority and multiplied arguments over decisions instead of reducing them",
+        "B": "has eliminated refereeing errors, leaving fans to dispute decisions that are correct",
+        "C": "should be abandoned by the sports that use it, having eroded the referee's authority and multiplied arguments over decisions instead of reducing them",
         "D": "has in some sports increased disputes by changing the standard of correctness and applying rules designed for real-time judgement with excessive precision"
       },
       "correct_answer": "D",
@@ -11510,7 +11510,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c2a0f8fc248264f93aa777c67a68e2c0ad6b938f49724d0ff9c25862ada7dd5d"
+      "text_hash": "672a3a24ec5d564ae3e7641ff608a2c84a7461164e5ec83ee4c8cad466f70c30"
     },
     {
       "id": "AS-VR-PR3-06",
@@ -11522,8 +11522,8 @@
       "options": {
         "A": "it implies that a determinate right answer exists, so an unwelcome outcome looks like a missed one",
         "B": "commentators deliberately mislead viewers about what the replay shows in order to stir controversy",
-        "C": "replays always reveal the correct answer, so any decision that differs from the replay must simply be wrong",
-        "D": "referees refuse to watch replays, so obvious errors visible to everyone else are left uncorrected"
+        "C": "replays reveal the correct answer, and a decision that differs from the replay is simply wrong",
+        "D": "referees refuse to watch replays and leave obvious errors uncorrected"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11538,7 +11538,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a8d28aaf86e7da3c40a4e847fc0571ea21d289e359e2281885eeee7ddbb50de2"
+      "text_hash": "f30d570768b31a95d5ee6f202214b5179e548449d5b8de78622739e2d69cfb36"
     },
     {
       "id": "AS-VR-PR3-07",
@@ -11548,10 +11548,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by correcting the most glaring mistakes. In several sports it has done the opposite: arguments over decisions have multiplied, and the referee's authority, far from being restored, has been further eroded.\nPart of the explanation is that video review changes the question being asked. Before it, a referee's decision was final because nothing better was available; spectators might disagree, but they accepted that a judgement had to be made in real time by someone who saw the play once. Once a slower, more detailed view is possible, every decision becomes provisional, and the standard of correctness shifts from what a competent official could see to what a camera can reveal. Many incidents remain ambiguous even on replay, but the existence of the replay implies that a right answer exists, and those who dislike the outcome conclude that it has been missed.\nThere is also the matter of rules written for the naked eye. Many rules depend on concepts such as intent, control or clear advantage that were designed to be applied quickly by a person watching the play. Examined frame by frame, these concepts become harder rather than easier to apply. A defender's arm that seemed natural at full speed may look deliberate when frozen, and an attacker who was level with the last defender to any human observer may be found offside by a few centimetres on a line drawn by software. The technology provides precision that the rules were never meant to bear, and decisions that are precise in this sense may strike fans as absurd.\nDefenders of review reply that the errors it corrects are real and that fairness requires correcting them. This is true, but fairness in sport has always included a tolerance for a certain kind of error, the kind made in good faith by an official in a position no better than the players'. That tolerance helped sustain the authority of the referee, since everyone understood that he was doing a difficult job under the same conditions as everyone else. Review replaces this shared limitation with an asymmetry: the officials in a remote room see what no one on the pitch could, and they are judged by a standard that the players themselves never met.\nNone of this means that video review should be abandoned. It means that its effects depend on how it is used: on whether it is confined to clear and consequential errors, whether the rules it applies are revised for the precision it offers, and whether those who watch understand that a replay can reduce error without eliminating judgement.\n\nThe examples of the defender's arm and the attacker found offside \"by a few centimetres\" are used to show that:",
       "options": {
-        "A": "players frequently cheat by exaggerating contact, which only slow-motion footage is able to expose",
-        "B": "the offside rule should be abolished, since it cannot be applied fairly by any human official",
+        "A": "players frequently cheat by exaggerating contact in ways that slow-motion replays are able to expose",
+        "B": "the offside rule should be abolished as unfit for any human official to apply",
         "C": "frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd",
-        "D": "the software used for drawing offside lines is inaccurate and routinely misplaces the positions of the players"
+        "D": "the software used for drawing offside lines places players' positions inaccurately"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -11566,7 +11566,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "58081c00f5e246a9c5c449e25f929648c343b5a2b88ace381c7900e73e57836d"
+      "text_hash": "b784fe088887dd49cd85154edd29c6b41e380fe45e94101627c3255d35fbbc87"
     },
     {
       "id": "AS-VR-PR3-08",
@@ -11577,9 +11577,9 @@
       "question_text": "Passage: Few figures in public life are as reliably unpopular as the sports referee. Players argue with him, spectators abuse him, and commentators analyse his errors in slow motion. Introducing video review was meant to reduce this hostility by correcting the most glaring mistakes. In several sports it has done the opposite: arguments over decisions have multiplied, and the referee's authority, far from being restored, has been further eroded.\nPart of the explanation is that video review changes the question being asked. Before it, a referee's decision was final because nothing better was available; spectators might disagree, but they accepted that a judgement had to be made in real time by someone who saw the play once. Once a slower, more detailed view is possible, every decision becomes provisional, and the standard of correctness shifts from what a competent official could see to what a camera can reveal. Many incidents remain ambiguous even on replay, but the existence of the replay implies that a right answer exists, and those who dislike the outcome conclude that it has been missed.\nThere is also the matter of rules written for the naked eye. Many rules depend on concepts such as intent, control or clear advantage that were designed to be applied quickly by a person watching the play. Examined frame by frame, these concepts become harder rather than easier to apply. A defender's arm that seemed natural at full speed may look deliberate when frozen, and an attacker who was level with the last defender to any human observer may be found offside by a few centimetres on a line drawn by software. The technology provides precision that the rules were never meant to bear, and decisions that are precise in this sense may strike fans as absurd.\nDefenders of review reply that the errors it corrects are real and that fairness requires correcting them. This is true, but fairness in sport has always included a tolerance for a certain kind of error, the kind made in good faith by an official in a position no better than the players'. That tolerance helped sustain the authority of the referee, since everyone understood that he was doing a difficult job under the same conditions as everyone else. Review replaces this shared limitation with an asymmetry: the officials in a remote room see what no one on the pitch could, and they are judged by a standard that the players themselves never met.\nNone of this means that video review should be abandoned. It means that its effects depend on how it is used: on whether it is confined to clear and consequential errors, whether the rules it applies are revised for the precision it offers, and whether those who watch understand that a replay can reduce error without eliminating judgement.\n\nThe author's claim that the old tolerance for error \"helped sustain the authority of the referee\" assumes that:",
       "options": {
         "A": "spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view",
-        "B": "players never disagreed with referees before video review, since everyone accepted decisions made in real time",
-        "C": "remote officials are less competent than on-field referees, so their decisions deserve less respect from players and fans alike",
-        "D": "referees made fewer errors before video review, when they relied only on what they saw at full speed"
+        "B": "players seldom disagreed with referees before video review introduced replays",
+        "C": "remote officials are less competent than on-field referees and deserve less respect from players and fans",
+        "D": "referees made fewer errors before video review, when they relied on what they saw at full speed"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11594,7 +11594,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a9417aa5f382ca677838a20ce97e36ba1d0b245e78384e3d216b9ca3bbc0ddbf"
+      "text_hash": "6a6a688fae4e228b59097d3cf1eacda5ac00ffef0d68faf1aa58f4e2ca50fc16"
     },
     {
       "id": "AS-VR-PR3-09",
@@ -11604,10 +11604,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For evolutionary biologists this is a puzzle, because natural selection is usually expected to favour individuals who take the benefits of cooperation without paying its costs. Explanations for cooperation among relatives, or among individuals who interact repeatedly and can return favours, are well established. Cooperation among strangers who will not meet again is harder to explain.\nOne family of explanations emphasises reputation. Even if I will never meet a particular stranger again, others may observe how I treat him, and my reputation for fairness may bring me partners and benefits in the future. Experiments show that people behave more generously when they believe they are being watched, and even an image of eyes on a wall can increase contributions to an honesty box. On this view cooperation among strangers is an extension of reciprocity: the return comes not from the person helped but from the wider community that observed the help.\nA second family emphasises norms and their enforcement. Human groups develop rules about fair behaviour and punish those who violate them, sometimes at a cost to the punisher. Experiments in which participants can pay to reduce the earnings of those who behave unfairly find that many are willing to do so, even when they gain nothing. If enough people punish violators, cooperation becomes the safer strategy, and the norms become self-sustaining. The puzzle then shifts from cooperation to punishment, since the punisher bears a cost for a benefit shared by all.\nA third account appeals to competition between groups. Groups whose members cooperate may outcompete groups whose members do not, and if the differences between groups persist, through culture rather than genes, cooperative practices may spread even if they are costly to individuals within each group. Critics argue that the conditions required for such group-level selection are restrictive and that the evidence for them is disputed. Groups must differ consistently in their practices, those differences must outlast migration and intermarriage, and competition between groups must be intense enough to outweigh the advantage that free riders enjoy within each one.\nThe three accounts are often presented as rivals, but they need not be. Reputation makes punishment cheaper, since a person known to punish cheats may be cheated less often; norms specify what counts as a good reputation; and competition between groups may favour those whose norms and reputational systems work best. The more interesting question may be not which mechanism explains human cooperation, but how they came to reinforce one another in a species whose capacity for language allowed reputations to travel far beyond the people who witnessed an act.\n\nThe passage is primarily concerned with:",
       "options": {
-        "A": "arguing that group selection is the only valid explanation, since reputation and punishment cannot explain cooperation",
+        "A": "arguing that group selection is the one valid explanation and that reputation and punishment fall short",
         "B": "surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary",
-        "C": "describing experiments on how images of eyes and paid punishment affect generosity among strangers",
-        "D": "proving that humans are naturally selfish and cooperate only when they are watched or threatened"
+        "C": "describing experiments on how images of eyes and paid punishment affect people's generosity towards strangers",
+        "D": "proving that humans are naturally selfish and cooperate when they are watched or threatened"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -11622,7 +11622,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4b4ac2c293083ee5dd873a155410ef432a856310e029c9b2d8709dd9d6217143"
+      "text_hash": "23ac1f2168cc48ed024b79801ae33f26ef1b1d3cde526616d15e3c09626c495c"
     },
     {
       "id": "AS-VR-PR3-10",
@@ -11633,9 +11633,9 @@
       "question_text": "Passage: Human beings cooperate with unrelated strangers on a scale unknown in other animals. We pay taxes that support people we will never meet, follow rules when no one is watching, and contribute to causes whose benefits we will not share. For evolutionary biologists this is a puzzle, because natural selection is usually expected to favour individuals who take the benefits of cooperation without paying its costs. Explanations for cooperation among relatives, or among individuals who interact repeatedly and can return favours, are well established. Cooperation among strangers who will not meet again is harder to explain.\nOne family of explanations emphasises reputation. Even if I will never meet a particular stranger again, others may observe how I treat him, and my reputation for fairness may bring me partners and benefits in the future. Experiments show that people behave more generously when they believe they are being watched, and even an image of eyes on a wall can increase contributions to an honesty box. On this view cooperation among strangers is an extension of reciprocity: the return comes not from the person helped but from the wider community that observed the help.\nA second family emphasises norms and their enforcement. Human groups develop rules about fair behaviour and punish those who violate them, sometimes at a cost to the punisher. Experiments in which participants can pay to reduce the earnings of those who behave unfairly find that many are willing to do so, even when they gain nothing. If enough people punish violators, cooperation becomes the safer strategy, and the norms become self-sustaining. The puzzle then shifts from cooperation to punishment, since the punisher bears a cost for a benefit shared by all.\nA third account appeals to competition between groups. Groups whose members cooperate may outcompete groups whose members do not, and if the differences between groups persist, through culture rather than genes, cooperative practices may spread even if they are costly to individuals within each group. Critics argue that the conditions required for such group-level selection are restrictive and that the evidence for them is disputed. Groups must differ consistently in their practices, those differences must outlast migration and intermarriage, and competition between groups must be intense enough to outweigh the advantage that free riders enjoy within each one.\nThe three accounts are often presented as rivals, but they need not be. Reputation makes punishment cheaper, since a person known to punish cheats may be cheated less often; norms specify what counts as a good reputation; and competition between groups may favour those whose norms and reputational systems work best. The more interesting question may be not which mechanism explains human cooperation, but how they came to reinforce one another in a species whose capacity for language allowed reputations to travel far beyond the people who witnessed an act.\n\nThe statement that \"the puzzle then shifts from cooperation to punishment\" means that:",
       "options": {
         "A": "explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit",
-        "B": "punishment is always more costly than cooperation itself, so a rational individual should always prefer to cooperate rather than punish others",
-        "C": "punishment has been shown not to exist in experiments, so cooperation must be explained by reputation or group competition",
-        "D": "norms cannot be enforced at all, because no individual will ever pay to reduce the earnings of those who behave unfairly"
+        "B": "punishment is more costly than cooperation itself, and a rational individual should prefer to cooperate rather than to punish other people",
+        "C": "punishment has been shown not to occur in experiments, leaving reputation or group competition to explain cooperation",
+        "D": "individuals decline to pay to reduce the earnings of those who behave unfairly, leaving norms unenforced"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11650,7 +11650,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c3909d7c0a97aeb1a23653d82d1fd90d1249bc159590c834bdac36475dd7ef0a"
+      "text_hash": "719c3b95ad032dec3e5f2aab92ddc9b88da1708b95b51be764264d060c582604"
     },
     {
       "id": "AS-VR-PR3-11",
@@ -11662,8 +11662,8 @@
       "options": {
         "A": "Many societies have elaborate rules about fairness and punish those who break them, sometimes at considerable cost to the people who do the punishing.",
         "B": "In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.",
-        "C": "Groups with cooperative norms tend to grow faster and outcompete their neighbours, so that their practices spread through culture rather than through genes.",
-        "D": "People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen only by strangers they will never meet again in their lives."
+        "C": "Groups with cooperative norms tend to grow faster and outcompete their neighbours, their practices spreading through culture rather than genes.",
+        "D": "People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen just by strangers they will not meet again in their lives."
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -11678,7 +11678,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "7164cf1ca1d4c5c31d8dbebb680cf7c48d6ccf47307efbc0a68758fa003c9b2f"
+      "text_hash": "2a756e85431fe3cbc401e5b0c6ae4f53b3a75605f679a87da58044d91aa28ec7"
     },
     {
       "id": "AS-VR-PR3-12",
@@ -11690,8 +11690,8 @@
       "options": {
         "A": "suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale",
         "B": "argue that language evolved mainly so that groups could punish those who violated their fairness norms",
-        "C": "explain why other animals cannot cooperate at all, since they lack the language needed to share reputations",
-        "D": "prove that group selection occurred, since only groups with language could have competed successfully"
+        "C": "explain why other animals, lacking language to share reputations, do not cooperate",
+        "D": "prove that group selection occurred among groups that had language"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11706,7 +11706,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "b11618a2c46ad7bd85b17a238bd6cdad51ed597fa61fdd029191f4196deafb8e"
+      "text_hash": "c49f52d1c13b2a0c870ddb95b04b74d5bdcc52a879b170721442e5f1b1db4af6"
     },
     {
       "id": "AS-VR-PR3-13",
@@ -11717,9 +11717,9 @@
       "question_text": "Passage: A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, and changes of script have frequently been occasions of intense conflict. A single language may be written in different scripts by communities that wish to mark themselves as distinct, and two closely related languages may be kept apart, in their speakers' minds, largely by the fact that they are written differently.\nThe connection between script and identity has practical consequences. A government that changes the official script of a language cuts its citizens off, within a generation, from much of what was written before. Older books, documents and inscriptions become legible only to specialists, and the past is mediated by those who choose what to transcribe. Reformers who have made such changes have sometimes intended exactly this effect, presenting a new script as a break with a past they wished to leave behind. Others have pursued efficiency or literacy and discovered the cultural costs only later.\nArguments about efficiency are themselves less straightforward than they appear. An alphabetic script with a small number of letters is often said to be easier to learn than a script with thousands of characters. In a narrow sense this is true, since a learner can begin reading sooner. But a script that represents meaning more directly may allow speakers of mutually unintelligible varieties to read the same texts, and a script that fits the sound structure of one dialect may serve others poorly. What counts as efficient depends on what the script is expected to do and for whom.\nDigital technology has added a new layer to these questions. A script that is not supported by the standard encoding systems, or for which fonts and keyboards are scarce, is at a disadvantage in a world where much writing happens on screens. Communities whose scripts were poorly supported in the early decades of computing often adopted another script for digital use, or wrote their language in Latin letters in ways that varied from person to person. Support has since improved for many scripts, but habits formed in the interim have proved durable. A generation that learned to send messages in improvised spellings does not easily return to a script it seldom used on a screen.\nThese pressures do not all point in the same direction. Technology can marginalise a script, but it can also revive one, by making it cheap to produce printed materials, fonts and learning tools for communities that could never have supported a traditional publishing industry. Whether a script flourishes may depend less on its intrinsic merits than on the institutions willing to sustain it, and on whether its users regard it as worth the effort of keeping.\n\nThe passage argues mainly that:",
       "options": {
         "A": "scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors",
-        "B": "alphabetic scripts are superior to other kinds of script, since a small number of letters lets learners begin reading sooner",
-        "C": "digital technology will inevitably destroy minority scripts, since scripts poorly supported by computers are abandoned for Latin letters",
-        "D": "governments should never change official scripts, because doing so cuts citizens off from the writings of their past within a single generation"
+        "B": "alphabetic scripts are superior to other kinds of script, letting learners begin reading sooner",
+        "C": "digital technology will inevitably push minority scripts aside in favour of Latin letters",
+        "D": "governments should keep official scripts unchanged to preserve citizens' access to the older books, documents and inscriptions of their past"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -11734,7 +11734,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "1696976d23b8d471be9d2fe04488e84349c64c32c7cd02bfc902bcd9a1f7f618"
+      "text_hash": "b5940217593c6690cfec40fb0f39536bb1516cea04d86c65b26ba47e2b89caca"
     },
     {
       "id": "AS-VR-PR3-14",
@@ -11744,7 +11744,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, and changes of script have frequently been occasions of intense conflict. A single language may be written in different scripts by communities that wish to mark themselves as distinct, and two closely related languages may be kept apart, in their speakers' minds, largely by the fact that they are written differently.\nThe connection between script and identity has practical consequences. A government that changes the official script of a language cuts its citizens off, within a generation, from much of what was written before. Older books, documents and inscriptions become legible only to specialists, and the past is mediated by those who choose what to transcribe. Reformers who have made such changes have sometimes intended exactly this effect, presenting a new script as a break with a past they wished to leave behind. Others have pursued efficiency or literacy and discovered the cultural costs only later.\nArguments about efficiency are themselves less straightforward than they appear. An alphabetic script with a small number of letters is often said to be easier to learn than a script with thousands of characters. In a narrow sense this is true, since a learner can begin reading sooner. But a script that represents meaning more directly may allow speakers of mutually unintelligible varieties to read the same texts, and a script that fits the sound structure of one dialect may serve others poorly. What counts as efficient depends on what the script is expected to do and for whom.\nDigital technology has added a new layer to these questions. A script that is not supported by the standard encoding systems, or for which fonts and keyboards are scarce, is at a disadvantage in a world where much writing happens on screens. Communities whose scripts were poorly supported in the early decades of computing often adopted another script for digital use, or wrote their language in Latin letters in ways that varied from person to person. Support has since improved for many scripts, but habits formed in the interim have proved durable. A generation that learned to send messages in improvised spellings does not easily return to a script it seldom used on a screen.\nThese pressures do not all point in the same direction. Technology can marginalise a script, but it can also revive one, by making it cheap to produce printed materials, fonts and learning tools for communities that could never have supported a traditional publishing industry. Whether a script flourishes may depend less on its intrinsic merits than on the institutions willing to sustain it, and on whether its users regard it as worth the effort of keeping.\n\nThe author suggests that a script that represents meaning directly may be more efficient in some respects because:",
       "options": {
-        "A": "it is quicker to learn, since learners can begin reading after mastering only a few signs",
+        "A": "it is quicker to learn, letting learners begin reading after mastering a few signs",
         "B": "it requires fewer characters than an alphabet does to write down the same words",
         "C": "it may allow speakers of mutually unintelligible varieties to read the same texts",
         "D": "it is better supported by computers, fonts and keyboards than most alphabetic scripts"
@@ -11762,7 +11762,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "bf00899ab719394fd0c84ddf860dc6f4b3314337aa8b16b88f55f2642b66ed80"
+      "text_hash": "5a9dd065b723e40f2936cc59cdd63f0ad44055228eff2ad1279afc2312003796"
     },
     {
       "id": "AS-VR-PR3-15",
@@ -11772,8 +11772,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, and changes of script have frequently been occasions of intense conflict. A single language may be written in different scripts by communities that wish to mark themselves as distinct, and two closely related languages may be kept apart, in their speakers' minds, largely by the fact that they are written differently.\nThe connection between script and identity has practical consequences. A government that changes the official script of a language cuts its citizens off, within a generation, from much of what was written before. Older books, documents and inscriptions become legible only to specialists, and the past is mediated by those who choose what to transcribe. Reformers who have made such changes have sometimes intended exactly this effect, presenting a new script as a break with a past they wished to leave behind. Others have pursued efficiency or literacy and discovered the cultural costs only later.\nArguments about efficiency are themselves less straightforward than they appear. An alphabetic script with a small number of letters is often said to be easier to learn than a script with thousands of characters. In a narrow sense this is true, since a learner can begin reading sooner. But a script that represents meaning more directly may allow speakers of mutually unintelligible varieties to read the same texts, and a script that fits the sound structure of one dialect may serve others poorly. What counts as efficient depends on what the script is expected to do and for whom.\nDigital technology has added a new layer to these questions. A script that is not supported by the standard encoding systems, or for which fonts and keyboards are scarce, is at a disadvantage in a world where much writing happens on screens. Communities whose scripts were poorly supported in the early decades of computing often adopted another script for digital use, or wrote their language in Latin letters in ways that varied from person to person. Support has since improved for many scripts, but habits formed in the interim have proved durable. A generation that learned to send messages in improvised spellings does not easily return to a script it seldom used on a screen.\nThese pressures do not all point in the same direction. Technology can marginalise a script, but it can also revive one, by making it cheap to produce printed materials, fonts and learning tools for communities that could never have supported a traditional publishing industry. Whether a script flourishes may depend less on its intrinsic merits than on the institutions willing to sustain it, and on whether its users regard it as worth the effort of keeping.\n\nAccording to the passage, a change of official script can cut citizens off from their past because:",
       "options": {
-        "A": "new scripts cannot represent old words, so much of the earlier vocabulary of the language is lost",
-        "B": "old texts are physically destroyed when a script changes, leaving nothing at all behind for later readers to study",
+        "A": "new scripts are unable to represent old words, and earlier vocabulary is lost",
+        "B": "old texts are physically destroyed when a script changes, leaving later readers with no documents to study",
         "C": "within a generation, older writings become legible mainly to specialists who decide what to transcribe",
         "D": "governments ban the reading of older books in order to make a clean break with the past they reject"
       },
@@ -11790,7 +11790,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c1aa1a220d4205926ac6b23b674a73030854515da89f9d643b74c86207e5867b"
+      "text_hash": "98eee4d3ddfaea0efdeef3ec36dbee99bc2b0189c68f4752cb562f0b254ea41e"
     },
     {
       "id": "AS-VR-PR3-16",
@@ -11800,8 +11800,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, and changes of script have frequently been occasions of intense conflict. A single language may be written in different scripts by communities that wish to mark themselves as distinct, and two closely related languages may be kept apart, in their speakers' minds, largely by the fact that they are written differently.\nThe connection between script and identity has practical consequences. A government that changes the official script of a language cuts its citizens off, within a generation, from much of what was written before. Older books, documents and inscriptions become legible only to specialists, and the past is mediated by those who choose what to transcribe. Reformers who have made such changes have sometimes intended exactly this effect, presenting a new script as a break with a past they wished to leave behind. Others have pursued efficiency or literacy and discovered the cultural costs only later.\nArguments about efficiency are themselves less straightforward than they appear. An alphabetic script with a small number of letters is often said to be easier to learn than a script with thousands of characters. In a narrow sense this is true, since a learner can begin reading sooner. But a script that represents meaning more directly may allow speakers of mutually unintelligible varieties to read the same texts, and a script that fits the sound structure of one dialect may serve others poorly. What counts as efficient depends on what the script is expected to do and for whom.\nDigital technology has added a new layer to these questions. A script that is not supported by the standard encoding systems, or for which fonts and keyboards are scarce, is at a disadvantage in a world where much writing happens on screens. Communities whose scripts were poorly supported in the early decades of computing often adopted another script for digital use, or wrote their language in Latin letters in ways that varied from person to person. Support has since improved for many scripts, but habits formed in the interim have proved durable. A generation that learned to send messages in improvised spellings does not easily return to a script it seldom used on a screen.\nThese pressures do not all point in the same direction. Technology can marginalise a script, but it can also revive one, by making it cheap to produce printed materials, fonts and learning tools for communities that could never have supported a traditional publishing industry. Whether a script flourishes may depend less on its intrinsic merits than on the institutions willing to sustain it, and on whether its users regard it as worth the effort of keeping.\n\nThe fourth paragraph primarily serves to:",
       "options": {
-        "A": "argue that Latin letters should replace all other scripts, since they are the most widely supported on screens",
-        "B": "show that technology has had only beneficial effects on scripts, making fonts and learning tools cheap for every community",
+        "A": "argue that Latin letters should replace other scripts as the best supported on screens",
+        "B": "show that early computing helped minority scripts by making fonts and keyboards easy to obtain",
         "C": "explain the history of encoding standards in detail, from the early decades of computing to the much improved support of the present day",
         "D": "introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps"
       },
@@ -11818,7 +11818,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "5d752b78ae086259d235e267dee5ce13044bbbfbf9da587712f555966052d52a"
+      "text_hash": "94bcbcfd1ccf3cbb4da71532bb73bd96bcef7ebde5098f58e12a59d9b96712af"
     },
     {
       "id": "AS-VR-S1-01",
@@ -11900,9 +11900,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Historians are trained to distrust their sources, but the distrust is usually directed at what the sources say. A chronicle may flatter its patron; a court record may reflect the assumptions of the clerk who wrote it down; a memoir may rearrange events to suit its author. These are problems of testimony, and the discipline has developed elaborate methods for dealing with them: comparison with other sources, attention to the circumstances of composition, the reading of documents against the grain of their authors' intentions. Less attention has traditionally been paid to a prior question, which is why a given document exists at all.\nArchives are not random samples of the past. They are the residue of decisions taken by institutions about what was worth recording and what was worth keeping, and those decisions followed the interests of the institutions rather than the curiosity of later scholars. A tax authority recorded those who owned taxable property; a church recorded baptisms, marriages and burials among its own members; a colonial administration recorded the activities it wished to regulate. People who owned nothing, belonged to no recognised congregation or lived beyond the reach of administration appear in such records only when they came into conflict with the institutions that kept them, as defendants, debtors or petitioners. The archive therefore does not merely underrepresent certain lives. It represents them, when it represents them at all, at the moments when they were most constrained.\nThe consequence is subtle. A historian who reads the surviving records of a marginal group carefully and sympathetically may still reproduce the archive's distortion, because the records available to her are disproportionately records of trouble. A community that appears in the documents mainly through court cases will seem more litigious, more disorderly or more desperate than it was, not because the documents are false but because peaceful lives generated no paperwork. No amount of critical reading of individual documents can correct this, since the problem lies in the composition of the collection rather than in the content of any item within it.\nSome historians have responded by turning to sources that were not produced for administrative purposes: songs, oral traditions, the archaeology of households, the marginal notes in account books. These sources have their own biases, and they are often harder to date and interpret than official records. Others have tried to reason explicitly about the gaps, estimating what the archive omits from what it includes, in the way an ecologist estimates the size of a population from the animals that happen to be caught. Both responses accept that silence is itself a kind of evidence, but neither can recover what was never written down.\nWhat the debate has changed is less the methods of research than the confidence with which conclusions are stated. A historian who knows that her sources were shaped by the interests of those who kept them is less likely to mistake the absence of evidence for the absence of a phenomenon, and more likely to ask, of any confident generalisation about the past, whose records it rests on and whose it could not have consulted.\n\nThe author's attitude towards the two responses described in the fourth paragraph is best described as:",
       "options": {
-        "A": "neutral, since the author merely reports the two responses without weighing their merits or limits",
-        "B": "dismissive, because both responses introduce biases that are worse than those of the official archives",
-        "C": "enthusiastic, because together the two responses fully solve the problem of the archive's silences about the lives of marginal groups",
+        "A": "neutral, merely reporting the two responses without weighing their merits or limits",
+        "B": "dismissive, judging that both responses introduce worse biases than the official archives",
+        "C": "enthusiastic, seeing the two responses together as solving the problem of the archive's silences",
         "D": "qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations"
       },
       "correct_answer": "D",
@@ -11918,7 +11918,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "22896e14f07d875e0789394bfbf7308724b736fc7b85f1f78619c8866e1c4944"
+      "text_hash": "d501735c8f3c3b6108ee70c3f11267749d1f45ea24038532a1bca52e91d86bd7"
     },
     {
       "id": "AS-VR-S1-05",
@@ -11930,7 +11930,7 @@
       "options": {
         "A": "developers prefer to build in the suburbs, where land is cheaper and approvals are quicker",
         "B": "residents of such neighbourhoods oppose new buildings and block them through local objections",
-        "C": "the approval process remains lengthy even after the limit is removed, deterring most developers from even applying",
+        "C": "the approval process stays lengthy after the limit is removed and continues to deter developers from applying",
         "D": "prices there may be too low to cover the higher per-square-metre cost of building beyond a certain height"
       },
       "correct_answer": "D",
@@ -11946,7 +11946,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "41d836b90b8bf6ac3d20b6d2592828a833c4743383399e8af2ef998ea51bd84b"
+      "text_hash": "52a80c00abbd84daedf2583f6985758459f948cdf8889f1d310e041aaefde94c"
     },
     {
       "id": "AS-VR-S1-06",
@@ -11956,7 +11956,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying what the market demands, so that prices in desirable neighbourhoods rise far above the cost of construction. There is good evidence for this view. In many cities the price of an apartment exceeds the cost of building it by a margin that is hard to explain except by restrictions on supply, and places that have loosened their rules have usually seen more construction.\nYet the regulatory account explains less than its advocates sometimes suggest, because the economics of height are not linear. A building of four or five storeys can be built with relatively simple methods. Beyond a certain height, construction requires steel or reinforced concrete frames, deeper foundations, lifts, more elaborate fire protection and more space given over to structure and circulation. The cost per square metre rises in steps, and a developer will build taller only where prices are high enough to cover the next step. In neighbourhoods where prices sit just below such a threshold, removing a height limit may produce little new construction, because the additional floors would cost more than they could be sold for.\nThis has a counter-intuitive consequence. Relaxing restrictions in a city will tend to produce tall buildings in the most expensive districts, where prices already justify the cost, and comparatively little in the moderately priced areas that many reformers hope to see densified. The new supply may slow the rise of prices at the top of the market, and through a chain of moves it may eventually ease pressure elsewhere, but the visible change will be concentrated where housing was already least affordable. Critics who point to luxury towers as evidence that deregulation helps only the rich are mistaken about the long-run effects, but they are describing accurately what deregulation first produces.\nThe step-like cost of height also helps explain a pattern that puzzles visitors to many cities: a landscape of low buildings punctuated by isolated towers, with little in between. Mid-rise construction, often regarded by planners as the ideal form for a walkable neighbourhood, falls in the range where building is most expensive relative to the value it creates. In some countries, changes to building codes that allow timber frames or single staircases in buildings of moderate height have made such construction cheaper, and mid-rise housing has expanded accordingly.\nNone of this is an argument for keeping restrictive rules. It is an argument that regulation is one constraint among several, and that a reform which removes it may disappoint those who expected supply to respond evenly. Where the aim is more housing in particular kinds of neighbourhood, attention to the technical and financial thresholds of construction may matter as much as attention to what the rules permit.\n\nThe author would most likely agree that critics who cite luxury towers as evidence against deregulation:",
       "options": {
-        "A": "are right that deregulation never benefits households on lower incomes, even in the long run after towers are built",
+        "A": "are right that deregulation brings no benefit to households on lower incomes, even in the long run after towers rise",
         "B": "have been proved wrong by the expansion of mid-rise housing once building codes were relaxed",
         "C": "misunderstand the costs of building tall structures, which in fact fall as buildings rise higher",
         "D": "correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences"
@@ -11974,7 +11974,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "39497717c6b790e53e8de3a5eb1081e356a6b489e2335b0800ba099243f5b4ad"
+      "text_hash": "b0f77946d707ace3da6e80db183145cf0a58186455cead51f474a30b303558d9"
     },
     {
       "id": "AS-VR-S1-07",
@@ -11984,8 +11984,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying what the market demands, so that prices in desirable neighbourhoods rise far above the cost of construction. There is good evidence for this view. In many cities the price of an apartment exceeds the cost of building it by a margin that is hard to explain except by restrictions on supply, and places that have loosened their rules have usually seen more construction.\nYet the regulatory account explains less than its advocates sometimes suggest, because the economics of height are not linear. A building of four or five storeys can be built with relatively simple methods. Beyond a certain height, construction requires steel or reinforced concrete frames, deeper foundations, lifts, more elaborate fire protection and more space given over to structure and circulation. The cost per square metre rises in steps, and a developer will build taller only where prices are high enough to cover the next step. In neighbourhoods where prices sit just below such a threshold, removing a height limit may produce little new construction, because the additional floors would cost more than they could be sold for.\nThis has a counter-intuitive consequence. Relaxing restrictions in a city will tend to produce tall buildings in the most expensive districts, where prices already justify the cost, and comparatively little in the moderately priced areas that many reformers hope to see densified. The new supply may slow the rise of prices at the top of the market, and through a chain of moves it may eventually ease pressure elsewhere, but the visible change will be concentrated where housing was already least affordable. Critics who point to luxury towers as evidence that deregulation helps only the rich are mistaken about the long-run effects, but they are describing accurately what deregulation first produces.\nThe step-like cost of height also helps explain a pattern that puzzles visitors to many cities: a landscape of low buildings punctuated by isolated towers, with little in between. Mid-rise construction, often regarded by planners as the ideal form for a walkable neighbourhood, falls in the range where building is most expensive relative to the value it creates. In some countries, changes to building codes that allow timber frames or single staircases in buildings of moderate height have made such construction cheaper, and mid-rise housing has expanded accordingly.\nNone of this is an argument for keeping restrictive rules. It is an argument that regulation is one constraint among several, and that a reform which removes it may disappoint those who expected supply to respond evenly. Where the aim is more housing in particular kinds of neighbourhood, attention to the technical and financial thresholds of construction may matter as much as attention to what the rules permit.\n\nWhich of the following, if true, would most strengthen the author's explanation of the \"low buildings punctuated by isolated towers\" pattern?",
       "options": {
-        "A": "Towers in such cities are mostly occupied by offices rather than housing, since commercial rents are higher than residential prices in most central districts.",
-        "B": "Height limits in such cities are set separately for each neighbourhood, so that towers appear only where local rules happen to allow them and nowhere else.",
+        "A": "Towers in such cities are mostly occupied by offices rather than housing, with commercial rents higher than residential prices in central districts.",
+        "B": "Height limits in such cities are set separately for each neighbourhood, and towers appear where local rules happen to allow them.",
         "C": "After a country permitted single-staircase designs for six-to-eight-storey buildings, applications for buildings of that height rose sharply while applications for towers were unchanged.",
         "D": "In a city with such a pattern, survey data show that most residents prefer to live in detached houses with gardens, and that few would choose an apartment in a mid-rise block even at a lower price."
       },
@@ -12002,7 +12002,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "7a36e6e1debc983269b1d926efe6636ef96601ec1154fcee3b21da4daeec3ca9"
+      "text_hash": "b488e10d2947387dbd7549effadeebd5f2ccf970aeef346de3b1e5585558a289"
     },
     {
       "id": "AS-VR-S1-08",
@@ -12012,10 +12012,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: It is a common complaint that cities do not build enough housing where people most wish to live, and the usual culprit is regulation. Height limits, zoning rules and lengthy approval processes are said to prevent developers from supplying what the market demands, so that prices in desirable neighbourhoods rise far above the cost of construction. There is good evidence for this view. In many cities the price of an apartment exceeds the cost of building it by a margin that is hard to explain except by restrictions on supply, and places that have loosened their rules have usually seen more construction.\nYet the regulatory account explains less than its advocates sometimes suggest, because the economics of height are not linear. A building of four or five storeys can be built with relatively simple methods. Beyond a certain height, construction requires steel or reinforced concrete frames, deeper foundations, lifts, more elaborate fire protection and more space given over to structure and circulation. The cost per square metre rises in steps, and a developer will build taller only where prices are high enough to cover the next step. In neighbourhoods where prices sit just below such a threshold, removing a height limit may produce little new construction, because the additional floors would cost more than they could be sold for.\nThis has a counter-intuitive consequence. Relaxing restrictions in a city will tend to produce tall buildings in the most expensive districts, where prices already justify the cost, and comparatively little in the moderately priced areas that many reformers hope to see densified. The new supply may slow the rise of prices at the top of the market, and through a chain of moves it may eventually ease pressure elsewhere, but the visible change will be concentrated where housing was already least affordable. Critics who point to luxury towers as evidence that deregulation helps only the rich are mistaken about the long-run effects, but they are describing accurately what deregulation first produces.\nThe step-like cost of height also helps explain a pattern that puzzles visitors to many cities: a landscape of low buildings punctuated by isolated towers, with little in between. Mid-rise construction, often regarded by planners as the ideal form for a walkable neighbourhood, falls in the range where building is most expensive relative to the value it creates. In some countries, changes to building codes that allow timber frames or single staircases in buildings of moderate height have made such construction cheaper, and mid-rise housing has expanded accordingly.\nNone of this is an argument for keeping restrictive rules. It is an argument that regulation is one constraint among several, and that a reform which removes it may disappoint those who expected supply to respond evenly. Where the aim is more housing in particular kinds of neighbourhood, attention to the technical and financial thresholds of construction may matter as much as attention to what the rules permit.\n\nWhich of the following best captures the author's overall position?",
       "options": {
-        "A": "Mid-rise housing is always the most efficient form of urban development, and planners should require it in every walkable neighbourhood.",
-        "B": "Building regulations are the only significant obstacle to housing supply, so removing them will produce new housing evenly across every part of the city.",
+        "A": "Mid-rise housing is always the most efficient form of urban development and should be required in walkable neighbourhoods.",
+        "B": "Building regulations are the main obstacle to housing supply, and removing them will produce new housing evenly across the city.",
         "C": "Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.",
-        "D": "Deregulation benefits only the wealthy, since it produces luxury towers in expensive districts, and so it should be resisted by reformers."
+        "D": "Deregulation benefits the wealthy at the expense of others, producing luxury towers in expensive districts, and reformers should resist it."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -12030,7 +12030,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "9a8a0bc6b96317e3e777ef9de69aa578c8629dc1b5839c99f379c8a8d4f9e8ec"
+      "text_hash": "15818a09ce34b105dff8edc11b338b41ea4a738f3bd0b3ae8d498a77ac16b223"
     },
     {
       "id": "AS-VR-S1-09",
@@ -12040,10 +12040,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Moral philosophers have long been divided over whether it is ever permissible to lie. A strict tradition holds that a deliberate falsehood wrongs the person deceived, whatever its motive, because it treats that person's reason as an obstacle to be managed rather than a faculty to be respected. Its critics reply with examples in which the refusal to lie seems monstrous, such as the murderer at the door asking where his intended victim is hiding. The debate is usually conducted at these extremes, with the strict view defended by appeal to principle and attacked by appeal to catastrophe.\nMuch of ordinary moral life, however, takes place far from such cases, in the territory of tact. A friend asks whether we enjoyed the dinner she cooked; a colleague asks what we thought of a presentation that went badly; a relative shows us a photograph of a newborn who is not, in truth, beautiful. In such cases few people tell a flat lie, and few tell the unvarnished truth. They choose what to emphasise, praise the effort rather than the result, answer a slightly different question from the one that was asked. These manoeuvres are so common that we rarely notice them, yet they are not obviously compatible with the strict view, since they aim, quite deliberately, at leaving the other person with an impression that is kinder than the truth.\nDefenders of strictness sometimes argue that tact is permissible precisely because it avoids literal falsehood. The speaker who says \"you must have worked so hard on this\" has said nothing untrue, and the listener remains free to draw her own conclusions. But this defence makes the morality of an utterance depend on a technicality. If what is wrong with lying is that it manipulates another person's beliefs, then a carefully chosen truth that is designed to produce a false belief manipulates no less than a lie does. Either tact is often wrong, or the strict view has misidentified what makes lying wrong.\nThere is a third possibility, which is that tact works within a shared understanding. Both parties to a polite exchange usually know its conventions. The cook who asks about her dinner does not expect a restaurant review, and the answer she receives is understood by both as an expression of goodwill rather than a report. On this view tact does not deceive, because the listener is not led to believe anything false about the dinner; she is reminded of something true about the relationship. The view has the merit of explaining why tact feels different from lying. Its weakness is that conventions are not always shared. A person who genuinely wants an honest assessment, and is given a polite one, has been misled, whatever the speaker intended, and the speaker who cannot tell which kind of question is being asked has no rule to fall back on.\nThe lesson may be that truthfulness is less a matter of individual sentences than of the relationship within which they are spoken. A friend who is always tactful may become someone whose praise means nothing; one who is never tactful may become someone whose honesty is unbearable. The difficult skill lies not in following a rule about falsehood but in knowing what the other person is really asking.\n\nThe passage is primarily concerned with:",
       "options": {
-        "A": "arguing that lying to a murderer at the door is morally required whatever the strict view says",
+        "A": "arguing that lying to a murderer at the door is morally required",
         "B": "examining whether everyday tact can be reconciled with views about the wrongness of lying",
-        "C": "showing that politeness conventions are universally shared by both parties to every exchange",
-        "D": "defending the strict view that a deliberate lie is always wrong, whatever its motive may be"
+        "C": "showing that politeness conventions are reliably shared by both parties to a polite exchange",
+        "D": "defending the strict view that deliberate lies wrong the people they deceive"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -12058,7 +12058,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8f2b7392c8f0cc7bb285eab5d8d8df2d6773ce68735bc3003dcb2319be7da2ab"
+      "text_hash": "52fce8811079c6bdd31f8eb8a4d94a28ae69b0cdeb91a015418bea338de20d49"
     },
     {
       "id": "AS-VR-S1-10",
@@ -12068,9 +12068,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Moral philosophers have long been divided over whether it is ever permissible to lie. A strict tradition holds that a deliberate falsehood wrongs the person deceived, whatever its motive, because it treats that person's reason as an obstacle to be managed rather than a faculty to be respected. Its critics reply with examples in which the refusal to lie seems monstrous, such as the murderer at the door asking where his intended victim is hiding. The debate is usually conducted at these extremes, with the strict view defended by appeal to principle and attacked by appeal to catastrophe.\nMuch of ordinary moral life, however, takes place far from such cases, in the territory of tact. A friend asks whether we enjoyed the dinner she cooked; a colleague asks what we thought of a presentation that went badly; a relative shows us a photograph of a newborn who is not, in truth, beautiful. In such cases few people tell a flat lie, and few tell the unvarnished truth. They choose what to emphasise, praise the effort rather than the result, answer a slightly different question from the one that was asked. These manoeuvres are so common that we rarely notice them, yet they are not obviously compatible with the strict view, since they aim, quite deliberately, at leaving the other person with an impression that is kinder than the truth.\nDefenders of strictness sometimes argue that tact is permissible precisely because it avoids literal falsehood. The speaker who says \"you must have worked so hard on this\" has said nothing untrue, and the listener remains free to draw her own conclusions. But this defence makes the morality of an utterance depend on a technicality. If what is wrong with lying is that it manipulates another person's beliefs, then a carefully chosen truth that is designed to produce a false belief manipulates no less than a lie does. Either tact is often wrong, or the strict view has misidentified what makes lying wrong.\nThere is a third possibility, which is that tact works within a shared understanding. Both parties to a polite exchange usually know its conventions. The cook who asks about her dinner does not expect a restaurant review, and the answer she receives is understood by both as an expression of goodwill rather than a report. On this view tact does not deceive, because the listener is not led to believe anything false about the dinner; she is reminded of something true about the relationship. The view has the merit of explaining why tact feels different from lying. Its weakness is that conventions are not always shared. A person who genuinely wants an honest assessment, and is given a polite one, has been misled, whatever the speaker intended, and the speaker who cannot tell which kind of question is being asked has no rule to fall back on.\nThe lesson may be that truthfulness is less a matter of individual sentences than of the relationship within which they are spoken. A friend who is always tactful may become someone whose praise means nothing; one who is never tactful may become someone whose honesty is unbearable. The difficult skill lies not in following a rule about falsehood but in knowing what the other person is really asking.\n\nThe author's objection to the defence that tact is permissible because it avoids literal falsehood rests on the claim that:",
       "options": {
-        "A": "tactful speakers always intend to cause harm to the people whose dinners and presentations they praise",
-        "B": "the strict view has no principled basis at all and rests only on appeals to extreme and unusual cases",
-        "C": "literal truth is impossible to achieve in ordinary conversation, so every utterance must be judged by its effect on the listener instead",
+        "A": "tactful speakers intend to cause harm to the people whose dinners and presentations they praise",
+        "B": "the strict view has no principled basis and rests on appeals to extreme and unusual cases",
+        "C": "literal truth is beyond reach in ordinary conversation, and utterances should be judged by the effect they have on the listener instead of their content",
         "D": "if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection"
       },
       "correct_answer": "D",
@@ -12086,7 +12086,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "96ab9ccdf46ebac0da2dff9ff5e1b6f12673e24d54747b00c845656eb5e52813"
+      "text_hash": "43b4208aa7d0c62ca67699c0e8f8bfadc1623503fcd099f71e128cafc7702700"
     },
     {
       "id": "AS-VR-S1-11",

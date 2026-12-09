@@ -2304,7 +2304,7 @@
    "id": "AS-VR-PR3-01",
    "letter": "B",
    "old": "proving that industrial fishing has destroyed all fish populations",
-   "new": "proving that industrial fishing has destroyed all fish populations, leaving seas empty in every region of the world",
+   "new": "proving that industrial fishing has destroyed all fish populations across the world's seas",
    "trap": "overstatement",
    "why_wrong": "The passage describes depletion and shifting reference points, not the destruction of all populations."
   },
@@ -2312,7 +2312,7 @@
    "id": "AS-VR-PR3-01",
    "letter": "C",
    "old": "recommending a return to pre-industrial fishing methods",
-   "new": "recommending a return to pre-industrial fishing methods as the only way to restore fish stocks to natural levels",
+   "new": "recommending a return to pre-industrial fishing methods to restore fish stocks to natural levels",
    "trap": "not proposed",
    "why_wrong": "No return to old methods is proposed; pre-industrial levels may even be impossible to restore."
   },
@@ -2336,9 +2336,9 @@
    "id": "AS-VR-PR3-02",
    "letter": "B",
    "old": "they are always contradicted by scientific data",
-   "new": "they are always contradicted by the scientific surveys that began in the twentieth century",
+   "new": "they are contradicted by the scientific surveys that began in the twentieth century",
    "trap": "contradiction",
-   "why_wrong": "Independent sources 'often' point the same way; no constant contradiction is claimed."
+   "why_wrong": "Independent sources 'often' point the same way as one another; the caution is about other factors behind recorded sizes."
   },
   {
    "id": "AS-VR-PR3-02",
@@ -2376,7 +2376,7 @@
    "id": "AS-VR-PR3-04",
    "letter": "B",
    "old": "be abandoned as hopelessly unambitious",
-   "new": "be abandoned as hopelessly unambitious, since the 1970s seas were already badly depleted",
+   "new": "be abandoned as unambitious, given how depleted the seas of the 1970s already were",
    "trap": "one-sided",
    "why_wrong": "The author says modest targets may be achievable; the issue is presenting them honestly, not abandoning them."
   },
@@ -2384,7 +2384,7 @@
    "id": "AS-VR-PR3-04",
    "letter": "C",
    "old": "be presented as a full return to natural conditions",
-   "new": "be presented as a full return to natural conditions, so that the public supports the effort",
+   "new": "be presented as a full return to natural conditions to win public support",
    "trap": "contradiction",
    "why_wrong": "Such a target 'should not be presented as a return to nature'."
   },
@@ -2392,7 +2392,7 @@
    "id": "AS-VR-PR3-04",
    "letter": "D",
    "old": "be replaced by a target of pre-industrial abundance in every case",
-   "new": "be replaced in every case by a target of pre-industrial abundance, whatever its cost or its chance of ever succeeding",
+   "new": "be replaced in every case by a target of pre-industrial abundance and a full return to the natural state of the seas",
    "trap": "extreme",
    "why_wrong": "Ambitious targets risk goals 'no policy can meet', which may discredit the effort."
   },
@@ -2408,7 +2408,7 @@
    "id": "AS-VR-PR3-05",
    "letter": "B",
    "old": "has eliminated errors in refereeing",
-   "new": "has eliminated refereeing errors altogether, so that remaining disputes reflect only fans' dislike of correct decisions",
+   "new": "has eliminated refereeing errors, leaving fans to dispute decisions that are correct",
    "trap": "contradiction",
    "why_wrong": "A replay 'can reduce error without eliminating judgement', and many incidents stay ambiguous."
   },
@@ -2416,7 +2416,7 @@
    "id": "AS-VR-PR3-05",
    "letter": "C",
    "old": "should be abandoned in all sports",
-   "new": "should be abandoned in all sports at once, since in practice it has eroded the referee's authority and multiplied arguments over decisions instead of reducing them",
+   "new": "should be abandoned by the sports that use it, having eroded the referee's authority and multiplied arguments over decisions instead of reducing them",
    "trap": "contradiction",
    "why_wrong": "'None of this means that video review should be abandoned.'"
   },
@@ -2432,7 +2432,7 @@
    "id": "AS-VR-PR3-06",
    "letter": "C",
    "old": "replays always show the correct answer",
-   "new": "replays always reveal the correct answer, so any decision that differs from the replay must simply be wrong",
+   "new": "replays reveal the correct answer, and a decision that differs from the replay is simply wrong",
    "trap": "contradiction",
    "why_wrong": "'Many incidents remain ambiguous even on replay'; the replay only implies a right answer exists."
   },
@@ -2440,7 +2440,7 @@
    "id": "AS-VR-PR3-06",
    "letter": "D",
    "old": "referees refuse to watch replays",
-   "new": "referees refuse to watch replays, so obvious errors visible to everyone else are left uncorrected",
+   "new": "referees refuse to watch replays and leave obvious errors uncorrected",
    "trap": "not stated",
    "why_wrong": "Nothing says referees refuse replays; officials in a remote room review them."
   },
@@ -2448,7 +2448,7 @@
    "id": "AS-VR-PR3-07",
    "letter": "A",
    "old": "players frequently cheat",
-   "new": "players frequently cheat by exaggerating contact, which only slow-motion footage is able to expose",
+   "new": "players frequently cheat by exaggerating contact in ways that slow-motion replays are able to expose",
    "trap": "not stated",
    "why_wrong": "The examples concern honest play looking different when frozen, not cheating."
   },
@@ -2456,7 +2456,7 @@
    "id": "AS-VR-PR3-07",
    "letter": "B",
    "old": "the offside rule should be abolished",
-   "new": "the offside rule should be abolished, since it cannot be applied fairly by any human official",
+   "new": "the offside rule should be abolished as unfit for any human official to apply",
    "trap": "extreme",
    "why_wrong": "The author suggests revising rules for the precision review offers, not abolishing them."
   },
@@ -2464,7 +2464,7 @@
    "id": "AS-VR-PR3-07",
    "letter": "D",
    "old": "software for drawing lines is inaccurate",
-   "new": "the software used for drawing offside lines is inaccurate and routinely misplaces the positions of the players",
+   "new": "the software used for drawing offside lines places players' positions inaccurately",
    "trap": "reversal",
    "why_wrong": "The problem is too much precision, not inaccuracy."
   },
@@ -2472,7 +2472,7 @@
    "id": "AS-VR-PR3-08",
    "letter": "B",
    "old": "players never disagreed with referees before video review",
-   "new": "players never disagreed with referees before video review, since everyone accepted decisions made in real time",
+   "new": "players seldom disagreed with referees before video review introduced replays",
    "trap": "contradiction",
    "why_wrong": "Para 1: players have always argued with referees; spectators 'might disagree'."
   },
@@ -2480,7 +2480,7 @@
    "id": "AS-VR-PR3-08",
    "letter": "C",
    "old": "remote officials are less competent than on-field referees",
-   "new": "remote officials are less competent than on-field referees, so their decisions deserve less respect from players and fans alike",
+   "new": "remote officials are less competent than on-field referees and deserve less respect from players and fans",
    "trap": "unsupported",
    "why_wrong": "The asymmetry is about what officials can see, not their competence."
   },
@@ -2488,7 +2488,7 @@
    "id": "AS-VR-PR3-08",
    "letter": "D",
    "old": "referees made fewer errors before video review",
-   "new": "referees made fewer errors before video review, when they relied only on what they saw at full speed",
+   "new": "referees made fewer errors before video review, when they relied on what they saw at full speed",
    "trap": "not needed",
    "why_wrong": "The claim concerns tolerance of error, not how many errors were made."
   },
@@ -2496,7 +2496,7 @@
    "id": "AS-VR-PR3-09",
    "letter": "A",
    "old": "arguing that group selection is the only valid explanation",
-   "new": "arguing that group selection is the only valid explanation, since reputation and punishment cannot explain cooperation",
+   "new": "arguing that group selection is the one valid explanation and that reputation and punishment fall short",
    "trap": "contradiction",
    "why_wrong": "Group selection faces critics, and the author says the accounts 'need not be' rivals."
   },
@@ -2504,7 +2504,7 @@
    "id": "AS-VR-PR3-09",
    "letter": "C",
    "old": "describing experiments on the effect of images of eyes",
-   "new": "describing experiments on how images of eyes and paid punishment affect generosity among strangers",
+   "new": "describing experiments on how images of eyes and paid punishment affect people's generosity towards strangers",
    "trap": "detail",
    "why_wrong": "The experiments are evidence within two accounts, not the passage's main concern."
   },
@@ -2512,7 +2512,7 @@
    "id": "AS-VR-PR3-09",
    "letter": "D",
    "old": "proving that humans are naturally selfish",
-   "new": "proving that humans are naturally selfish and cooperate only when they are watched or threatened",
+   "new": "proving that humans are naturally selfish and cooperate when they are watched or threatened",
    "trap": "reversal",
    "why_wrong": "The passage starts from humans' unusual cooperation with strangers and explains it."
   },
@@ -2520,7 +2520,7 @@
    "id": "AS-VR-PR3-10",
    "letter": "B",
    "old": "punishment is always more costly than cooperation",
-   "new": "punishment is always more costly than cooperation itself, so a rational individual should always prefer to cooperate rather than punish others",
+   "new": "punishment is more costly than cooperation itself, and a rational individual should prefer to cooperate rather than to punish other people",
    "trap": "not claimed",
    "why_wrong": "The passage never compares the costs of punishing and cooperating; the puzzle is why anyone pays to punish."
   },
@@ -2528,7 +2528,7 @@
    "id": "AS-VR-PR3-10",
    "letter": "C",
    "old": "punishment has been shown not to exist",
-   "new": "punishment has been shown not to exist in experiments, so cooperation must be explained by reputation or group competition",
+   "new": "punishment has been shown not to occur in experiments, leaving reputation or group competition to explain cooperation",
    "trap": "contradiction",
    "why_wrong": "Experiments find 'many are willing' to pay to punish unfair behaviour."
   },
@@ -2536,9 +2536,9 @@
    "id": "AS-VR-PR3-10",
    "letter": "D",
    "old": "norms cannot be enforced",
-   "new": "norms cannot be enforced at all, because no individual will ever pay to reduce the earnings of those who behave unfairly",
+   "new": "individuals decline to pay to reduce the earnings of those who behave unfairly, leaving norms unenforced",
    "trap": "contradiction",
-   "why_wrong": "Groups 'punish those who violate them', and norms can become self-sustaining."
+   "why_wrong": "Experiments find 'many are willing' to pay to punish unfairness, and norms can become self-sustaining."
   },
   {
    "id": "AS-VR-PR3-11",
@@ -2552,7 +2552,7 @@
    "id": "AS-VR-PR3-11",
    "letter": "C",
    "old": "Groups with cooperative norms tend to grow faster.",
-   "new": "Groups with cooperative norms tend to grow faster and outcompete their neighbours, so that their practices spread through culture rather than through genes.",
+   "new": "Groups with cooperative norms tend to grow faster and outcompete their neighbours, their practices spreading through culture rather than genes.",
    "trap": "other account",
    "why_wrong": "This concerns group competition, not whether generosity depends on being observed."
   },
@@ -2560,7 +2560,7 @@
    "id": "AS-VR-PR3-11",
    "letter": "D",
    "old": "People are more generous when they know their actions are recorded.",
-   "new": "People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen only by strangers they will never meet again in their lives.",
+   "new": "People are noticeably more generous when they know that their actions are being recorded, even when the record can be seen just by strangers they will not meet again in their lives.",
    "trap": "supports instead",
    "why_wrong": "Generosity rising under observation strengthens the reputation account."
   },
@@ -2576,7 +2576,7 @@
    "id": "AS-VR-PR3-12",
    "letter": "C",
    "old": "explain why animals cannot cooperate",
-   "new": "explain why other animals cannot cooperate at all, since they lack the language needed to share reputations",
+   "new": "explain why other animals, lacking language to share reputations, do not cooperate",
    "trap": "overstatement",
    "why_wrong": "The passage says only that human cooperation with strangers is unusually large in scale; animals do cooperate with relatives."
   },
@@ -2584,7 +2584,7 @@
    "id": "AS-VR-PR3-12",
    "letter": "D",
    "old": "prove that group selection occurred",
-   "new": "prove that group selection occurred, since only groups with language could have competed successfully",
+   "new": "prove that group selection occurred among groups that had language",
    "trap": "unsupported",
    "why_wrong": "Group selection remains disputed; the language remark proves nothing about it."
   },
@@ -2592,7 +2592,7 @@
    "id": "AS-VR-PR3-13",
    "letter": "B",
    "old": "alphabetic scripts are superior to other kinds of script",
-   "new": "alphabetic scripts are superior to other kinds of script, since a small number of letters lets learners begin reading sooner",
+   "new": "alphabetic scripts are superior to other kinds of script, letting learners begin reading sooner",
    "trap": "qualified view",
    "why_wrong": "Para 3 says this is true only 'in a narrow sense'; efficiency depends on purpose and users."
   },
@@ -2600,7 +2600,7 @@
    "id": "AS-VR-PR3-13",
    "letter": "C",
    "old": "digital technology will inevitably destroy minority scripts",
-   "new": "digital technology will inevitably destroy minority scripts, since scripts poorly supported by computers are abandoned for Latin letters",
+   "new": "digital technology will inevitably push minority scripts aside in favour of Latin letters",
    "trap": "contradiction",
    "why_wrong": "Technology 'can also revive' a script by making materials cheap."
   },
@@ -2608,7 +2608,7 @@
    "id": "AS-VR-PR3-13",
    "letter": "D",
    "old": "governments should never change official scripts",
-   "new": "governments should never change official scripts, because doing so cuts citizens off from the writings of their past within a single generation",
+   "new": "governments should keep official scripts unchanged to preserve citizens' access to the older books, documents and inscriptions of their past",
    "trap": "not prescribed",
    "why_wrong": "The author describes the costs of script changes but never says they must not happen."
   },
@@ -2616,7 +2616,7 @@
    "id": "AS-VR-PR3-14",
    "letter": "A",
    "old": "it is quicker to learn",
-   "new": "it is quicker to learn, since learners can begin reading after mastering only a few signs",
+   "new": "it is quicker to learn, letting learners begin reading after mastering a few signs",
    "trap": "wrong script",
    "why_wrong": "Quick learning is the advantage claimed for alphabets with few letters."
   },
@@ -2640,7 +2640,7 @@
    "id": "AS-VR-PR3-15",
    "letter": "A",
    "old": "new scripts cannot represent old words",
-   "new": "new scripts cannot represent old words, so much of the earlier vocabulary of the language is lost",
+   "new": "new scripts are unable to represent old words, and earlier vocabulary is lost",
    "trap": "unsupported",
    "why_wrong": "The problem is that old writings become illegible, not that words cannot be represented."
   },
@@ -2648,7 +2648,7 @@
    "id": "AS-VR-PR3-15",
    "letter": "B",
    "old": "old texts are destroyed when a script changes",
-   "new": "old texts are physically destroyed when a script changes, leaving nothing at all behind for later readers to study",
+   "new": "old texts are physically destroyed when a script changes, leaving later readers with no documents to study",
    "trap": "not claimed",
    "why_wrong": "The texts survive but are readable only by specialists."
   },
@@ -2664,7 +2664,7 @@
    "id": "AS-VR-PR3-16",
    "letter": "A",
    "old": "argue that Latin letters should replace all other scripts",
-   "new": "argue that Latin letters should replace all other scripts, since they are the most widely supported on screens",
+   "new": "argue that Latin letters should replace other scripts as the best supported on screens",
    "trap": "unsupported",
    "why_wrong": "Latin letters are described as an improvised workaround, not recommended."
   },
@@ -2672,9 +2672,9 @@
    "id": "AS-VR-PR3-16",
    "letter": "B",
    "old": "show that technology has had only beneficial effects on scripts",
-   "new": "show that technology has had only beneficial effects on scripts, making fonts and learning tools cheap for every community",
+   "new": "show that early computing helped minority scripts by making fonts and keyboards easy to obtain",
    "trap": "contradiction",
-   "why_wrong": "The paragraph describes poorly supported scripts being put at a disadvantage."
+   "why_wrong": "The paragraph says scripts poorly supported in the early decades of computing were put at a disadvantage."
   },
   {
    "id": "AS-VR-PR3-16",
@@ -2688,7 +2688,7 @@
    "id": "AS-VR-S1-04",
    "letter": "A",
    "old": "neutral, since the author does not evaluate them",
-   "new": "neutral, since the author merely reports the two responses without weighing their merits or limits",
+   "new": "neutral, merely reporting the two responses without weighing their merits or limits",
    "trap": "ignores evaluation",
    "why_wrong": "The author does evaluate them: both accept silence as evidence, but neither can recover what was unwritten."
   },
@@ -2696,7 +2696,7 @@
    "id": "AS-VR-S1-04",
    "letter": "B",
    "old": "dismissive, because both introduce worse biases than official archives",
-   "new": "dismissive, because both responses introduce biases that are worse than those of the official archives",
+   "new": "dismissive, judging that both responses introduce worse biases than the official archives",
    "trap": "too harsh",
    "why_wrong": "The author notes their biases but never says they are worse than the archives'."
   },
@@ -2704,7 +2704,7 @@
    "id": "AS-VR-S1-04",
    "letter": "C",
    "old": "enthusiastic, because together they solve the problem of the archive's silences",
-   "new": "enthusiastic, because together the two responses fully solve the problem of the archive's silences about the lives of marginal groups",
+   "new": "enthusiastic, seeing the two responses together as solving the problem of the archive's silences",
    "trap": "contradiction",
    "why_wrong": "'Neither can recover what was never written down.'"
   },
@@ -2728,7 +2728,7 @@
    "id": "AS-VR-S1-05",
    "letter": "C",
    "old": "the approval process remains lengthy even after the limit is removed",
-   "new": "the approval process remains lengthy even after the limit is removed, deterring most developers from even applying",
+   "new": "the approval process stays lengthy after the limit is removed and continues to deter developers from applying",
    "trap": "wrong constraint",
    "why_wrong": "The passage's point is that a non-regulatory cost constraint remains, not lingering approval delays."
   },
@@ -2736,7 +2736,7 @@
    "id": "AS-VR-S1-06",
    "letter": "A",
    "old": "are right that deregulation never benefits those on lower incomes",
-   "new": "are right that deregulation never benefits households on lower incomes, even in the long run after towers are built",
+   "new": "are right that deregulation brings no benefit to households on lower incomes, even in the long run after towers rise",
    "trap": "contradiction",
    "why_wrong": "The author says such critics 'are mistaken about the long-run effects'."
   },
@@ -2760,7 +2760,7 @@
    "id": "AS-VR-S1-07",
    "letter": "A",
    "old": "Towers in such cities are mostly occupied by offices rather than housing.",
-   "new": "Towers in such cities are mostly occupied by offices rather than housing, since commercial rents are higher than residential prices in most central districts.",
+   "new": "Towers in such cities are mostly occupied by offices rather than housing, with commercial rents higher than residential prices in central districts.",
    "trap": "irrelevant",
    "why_wrong": "Who occupies the towers does not bear on the mid-rise cost threshold."
   },
@@ -2768,7 +2768,7 @@
    "id": "AS-VR-S1-07",
    "letter": "B",
    "old": "Height limits in such cities are set separately for each neighbourhood.",
-   "new": "Height limits in such cities are set separately for each neighbourhood, so that towers appear only where local rules happen to allow them and nowhere else.",
+   "new": "Height limits in such cities are set separately for each neighbourhood, and towers appear where local rules happen to allow them.",
    "trap": "rival explanation",
    "why_wrong": "This points back to regulation rather than the step-like cost of height."
   },
@@ -2784,7 +2784,7 @@
    "id": "AS-VR-S1-08",
    "letter": "A",
    "old": "Mid-rise housing is always the most efficient form of urban development.",
-   "new": "Mid-rise housing is always the most efficient form of urban development, and planners should require it in every walkable neighbourhood.",
+   "new": "Mid-rise housing is always the most efficient form of urban development and should be required in walkable neighbourhoods.",
    "trap": "overstatement",
    "why_wrong": "Mid-rise is described as the most expensive range relative to value, not always the most efficient."
   },
@@ -2792,15 +2792,15 @@
    "id": "AS-VR-S1-08",
    "letter": "B",
    "old": "Building regulations are the only significant obstacle to housing supply.",
-   "new": "Building regulations are the only significant obstacle to housing supply, so removing them will produce new housing evenly across every part of the city.",
+   "new": "Building regulations are the main obstacle to housing supply, and removing them will produce new housing evenly across the city.",
    "trap": "contradiction",
-   "why_wrong": "Regulation is 'one constraint among several', and supply may not 'respond evenly'."
+   "why_wrong": "Regulation is 'one constraint among several', and supply may not 'respond evenly' when rules are removed."
   },
   {
    "id": "AS-VR-S1-08",
    "letter": "D",
    "old": "Deregulation benefits only the wealthy and should be resisted.",
-   "new": "Deregulation benefits only the wealthy, since it produces luxury towers in expensive districts, and so it should be resisted by reformers.",
+   "new": "Deregulation benefits the wealthy at the expense of others, producing luxury towers in expensive districts, and reformers should resist it.",
    "trap": "contradiction",
    "why_wrong": "'None of this is an argument for keeping restrictive rules.'"
   },
@@ -2808,7 +2808,7 @@
    "id": "AS-VR-S1-09",
    "letter": "A",
    "old": "arguing that lying to a murderer is morally required",
-   "new": "arguing that lying to a murderer at the door is morally required whatever the strict view says",
+   "new": "arguing that lying to a murderer at the door is morally required",
    "trap": "side example",
    "why_wrong": "The murderer case is an extreme the passage sets aside to focus on tact."
   },
@@ -2816,7 +2816,7 @@
    "id": "AS-VR-S1-09",
    "letter": "C",
    "old": "showing that politeness conventions are universally shared",
-   "new": "showing that politeness conventions are universally shared by both parties to every exchange",
+   "new": "showing that politeness conventions are reliably shared by both parties to a polite exchange",
    "trap": "contradiction",
    "why_wrong": "The author notes that 'conventions are not always shared'."
   },
@@ -2824,7 +2824,7 @@
    "id": "AS-VR-S1-09",
    "letter": "D",
    "old": "defending the strict view that lying is always wrong",
-   "new": "defending the strict view that a deliberate lie is always wrong, whatever its motive may be",
+   "new": "defending the strict view that deliberate lies wrong the people they deceive",
    "trap": "not the stance",
    "why_wrong": "Para 3 challenges the strict view's defence of tact rather than defending it."
   },
@@ -2832,7 +2832,7 @@
    "id": "AS-VR-S1-10",
    "letter": "A",
    "old": "tactful speakers always intend to cause harm",
-   "new": "tactful speakers always intend to cause harm to the people whose dinners and presentations they praise",
+   "new": "tactful speakers intend to cause harm to the people whose dinners and presentations they praise",
    "trap": "unsupported",
    "why_wrong": "Tact aims at a kinder impression, not harm."
   },
@@ -2840,7 +2840,7 @@
    "id": "AS-VR-S1-10",
    "letter": "B",
    "old": "the strict view has no principled basis",
-   "new": "the strict view has no principled basis at all and rests only on appeals to extreme and unusual cases",
+   "new": "the strict view has no principled basis and rests on appeals to extreme and unusual cases",
    "trap": "overstatement",
    "why_wrong": "The author poses a dilemma for the strict view; it is defended 'by appeal to principle'."
   },
@@ -2848,7 +2848,7 @@
    "id": "AS-VR-S1-10",
    "letter": "C",
    "old": "literal truth is impossible to achieve in ordinary conversation",
-   "new": "literal truth is impossible to achieve in ordinary conversation, so every utterance must be judged by its effect on the listener instead",
+   "new": "literal truth is beyond reach in ordinary conversation, and utterances should be judged by the effect they have on the listener instead of their content",
    "trap": "unsupported",
    "why_wrong": "The objection is about manipulation by chosen truths, not the impossibility of literal truth."
   },
