@@ -3307,6 +3307,214 @@
    "new": "reject quantification as harmful to the institutions that rely on it",
    "trap": "contradiction",
    "why_wrong": "The paragraph notes that numbers 'opened decisions to scrutiny'."
+  },
+  {
+   "id": "AS-VR-M1-03",
+   "letter": "A",
+   "old": "proof that the economists' original criticism of queues was mistaken",
+   "new": "proof that the economists' original criticism of queues as wasteful was mistaken",
+   "trap": "reversal",
+   "why_wrong": "If anything the case strengthens the role of money; it does not show the economists were wrong about waste."
+  },
+  {
+   "id": "AS-VR-M5-15",
+   "letter": "A",
+   "old": "abandoned in favour of handwritten signatures",
+   "new": "abandoned in favour of a return to handwritten signatures",
+   "trap": "not suggested",
+   "why_wrong": "The author never proposes returning to handwritten signatures; the point concerns where friction should be added."
+  },
+  {
+   "id": "AS-VR-M3-08",
+   "letter": "D",
+   "old": "prove that coral spawning has become unsynchronised everywhere",
+   "new": "prove that coral spawning has become unsynchronised on reefs around the world",
+   "trap": "overstatement",
+   "why_wrong": "The data are 'patchy'; the paragraph draws a lesson only 'if the trend is real'."
+  },
+  {
+   "id": "AS-VR-S2-07",
+   "letter": "C",
+   "old": "argue that dogs were more important than wheat to early humans",
+   "new": "argue that dogs mattered more than wheat to the survival of early human communities",
+   "trap": "unsupported",
+   "why_wrong": "The passage never ranks dogs against crops; it extends the two-way view to animals."
+  },
+  {
+   "id": "AS-VR-M1-13",
+   "letter": "B",
+   "old": "show that historians and individuals judge the past in identical ways",
+   "new": "show that historians and individuals judge the past in identical ways and for identical reasons",
+   "trap": "overstatement",
+   "why_wrong": "The historian is an analogy for reasoned reassessment, not a claim that the two judge identically."
+  },
+  {
+   "id": "AS-VR-M3-14",
+   "letter": "C",
+   "old": "hostile, because mapping enables eviction",
+   "new": "hostile, seeing mapping mainly as a tool for evicting residents",
+   "trap": "one-sided",
+   "why_wrong": "The author agrees advocates celebrate the projects 'with reason' and only warns that visibility carries risks."
+  },
+  {
+   "id": "AS-VR-M5-11",
+   "letter": "B",
+   "old": "traffic noise affects females more than males",
+   "new": "traffic noise affects the hearing of females more than that of males",
+   "trap": "not required",
+   "why_wrong": "The cost depends on females still preferring lower songs, not on noise affecting the sexes differently."
+  },
+  {
+   "id": "AS-VR-EZV-43",
+   "letter": "C",
+   "old": "Hospitals should not rely on generators at all.",
+   "new": "Hospitals should not rely on generators to keep their power running.",
+   "trap": "contradiction",
+   "why_wrong": "Hospital generators are the passage's example of sensible redundancy; the point is to test them."
+  },
+  {
+   "id": "AS-VR-M2-01",
+   "letter": "B",
+   "old": "arguing that all disputed museum objects should be returned to their countries of origin",
+   "new": "arguing that disputed museum objects should be returned to their countries of origin without further delay",
+   "trap": "not advocated",
+   "why_wrong": "The author explains why returns are slow; immediate return of disputed objects is not advocated."
+  },
+  {
+   "id": "AS-VR-M4-02",
+   "letter": "A",
+   "old": "disappear when one uses a phone",
+   "new": "disappear as soon as one picks up a phone",
+   "trap": "unsupported",
+   "why_wrong": "Phones appear as a way of silencing boredom, not as the point of the comparison with hunger."
+  },
+  {
+   "id": "AS-VR-EZV-42",
+   "letter": "B",
+   "old": "A factory holding less stock in its warehouse.",
+   "new": "A factory holding less stock in its warehouse to cut costs.",
+   "trap": "reversal",
+   "why_wrong": "Holding less stock is cutting spare capacity, the opposite of redundancy (paragraph 3)."
+  },
+  {
+   "id": "AS-VR-M1-01",
+   "letter": "D",
+   "old": "should be replaced by fees wherever a community can agree on a fair price",
+   "new": "should be replaced by fees wherever a community can agree on a fair price for the good",
+   "trap": "qualified view",
+   "why_wrong": "This is the economists' view the author qualifies; queues valued for equal rules should be shortened, not abolished."
+  },
+  {
+   "id": "AS-VR-M5-06",
+   "letter": "D",
+   "old": "Those whose errors are reported share in the risk.",
+   "new": "The pilots whose errors are reported are themselves at risk when a flight fails.",
+   "trap": "mentioned",
+   "why_wrong": "Pilots being 'at risk' is listed in paragraph 2 as one of aviation's advantages, so it is mentioned."
+  },
+  {
+   "id": "AS-VR-M1-15",
+   "letter": "C",
+   "old": "Historians sometimes revise their judgements when new documents are found",
+   "new": "Historians sometimes revise their judgements of past events when new documents are found",
+   "trap": "consistent with author",
+   "why_wrong": "Revising on new facts fits the author's reply; it does not show that values shift with moods."
+  },
+  {
+   "id": "AS-VR-M4-14",
+   "letter": "A",
+   "old": "The quality of the consultation",
+   "new": "The quality of the consultation that follows",
+   "trap": "not stated",
+   "why_wrong": "Paragraph 2 names uncertainty about the wait as what matters more than its length."
+  },
+  {
+   "id": "AS-VR-EZV-31",
+   "letter": "D",
+   "old": "Because their leaves cannot absorb sunlight.",
+   "new": "Because their leaves absorb too little sunlight under the forest canopy.",
+   "trap": "invented",
+   "why_wrong": "The passage gives only the lack of oxygen in the mud as the reason for breathing roots."
+  },
+  {
+   "id": "AS-VR-EZV-34",
+   "letter": "A",
+   "old": "Why Beaches Are Disappearing Worldwide",
+   "new": "Why Beaches Are Disappearing Along Tropical Coasts Worldwide",
+   "trap": "outside passage",
+   "why_wrong": "The passage is about mangroves; beaches appear only in its opening contrast."
+  },
+  {
+   "id": "AS-VR-M5-02",
+   "letter": "B",
+   "old": "the standard layout was much faster",
+   "new": "the standard layout was much faster for trained typists",
+   "trap": "contradiction",
+   "why_wrong": "Later comparisons 'found little difference' between the layouts."
+  },
+  {
+   "id": "AS-VR-EZV-14",
+   "letter": "B",
+   "old": "enthusiastic, seeing them as the key to green cities.",
+   "new": "enthusiastic, seeing them as the key to building greener and cooler cities.",
+   "trap": "reversal",
+   "why_wrong": "The author notes that ceremonially planted trees often die and stresses years of care instead."
+  },
+  {
+   "id": "AS-VR-M3-11",
+   "letter": "A",
+   "old": "creditors receive more money than they otherwise would",
+   "new": "creditors receive more money than they would by pursuing the debtor for years",
+   "trap": "overstatement",
+   "why_wrong": "The passage says forgiveness 'may cost those creditors little', not that they gain more."
+  },
+  {
+   "id": "AS-VR-M1-04",
+   "letter": "B",
+   "old": "argue that surgeons should be given priority in public queues",
+   "new": "argue that surgeons should be given priority over other people in public queues",
+   "trap": "unsupported",
+   "why_wrong": "No priority is proposed; the contrast shows that time is worth different amounts of money to different people."
+  },
+  {
+   "id": "AS-VR-M3-05",
+   "letter": "A",
+   "old": "determine the season in which gametes mature",
+   "new": "determine the season of the year in which the gametes mature",
+   "trap": "wrong cue",
+   "why_wrong": "Temperature sets the season; the moon narrows the window to a few nights."
+  },
+  {
+   "id": "AS-VR-M3-16",
+   "letter": "C",
+   "old": "Official maps should include all informal settlements immediately.",
+   "new": "Governments should add informal settlements to official maps at once to extend services to them.",
+   "trap": "ignores control",
+   "why_wrong": "The conclusion is that benefits depend on who controls the data, not on mapping as fast as possible."
+  },
+  {
+   "id": "AS-VR-CV14",
+   "letter": "D",
+   "old": "be impossible for ordinary readers to understand",
+   "new": "be too difficult for ordinary readers to understand without notes",
+   "trap": "unsupported",
+   "why_wrong": "The comparison is about lost life, not difficulty; such translations are 'accurate in every particular'."
+  },
+  {
+   "id": "AS-VR-M2-05",
+   "letter": "B",
+   "old": "officials restrict pumping during the first years",
+   "new": "officials restrict pumping during the first years after wells are drilled",
+   "trap": "not stated",
+   "why_wrong": "The passage gives stored water as the reason, not official limits on pumping."
+  },
+  {
+   "id": "AS-VR-PR1-12",
+   "letter": "D",
+   "old": "discovers abandoned possibilities in an earlier work",
+   "new": "discovers paths in an earlier work that were abandoned but might still be taken",
+   "trap": "reversal",
+   "why_wrong": "Finding abandoned paths is what careful backward reading does; the phrase describes careless reading."
   }
  ],
  "verify_codes": [

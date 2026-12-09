@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:43:51.814586+00:00"
+    "updated_at": "2026-12-09T18:44:13.360907+00:00"
   },
   "questions": [
     {
@@ -7797,7 +7797,7 @@
       "question_text": "Passage: There is an old quip that poetry is what gets lost in translation. Like most quips, it contains a truth wrapped in an exaggeration. A poem is not simply a set of statements that could be restated in other words; it is a particular arrangement of sounds, rhythms and associations that belong to one language and no other. When a line in Urdu or Tamil depends on a word that means two things at once, or on a rhyme that exists only in that tongue, the translator faces a choice in which something must be given up.\nTranslators have broadly divided into two camps over how to make that sacrifice. The first holds that fidelity to meaning comes first: the translator's task is to carry across what the poem says, as precisely as possible, even if the result reads stiffly. The second argues that a poem which no longer works as a poem has not been translated at all, only paraphrased. For this camp, the translator must be willing to invent, to substitute a new rhyme or image that produces in the reader something like the effect the original produced in its first audience.\nEach position has its characteristic failure. Strict fidelity can yield texts that are accurate in every particular and lifeless as a whole, like a pressed flower that preserves the shape of a bloom but none of its scent. Free recreation, on the other hand, risks replacing the original poet with the translator, so that readers praise a voice that was never really there. Some celebrated translations are admired precisely as poems in their own right, which is both a tribute to the translator and a quiet admission of distance from the source.\nA third approach refuses to choose. Some translators publish the original alongside a literal version and a freer rendering, inviting readers to triangulate between them. Others add notes explaining the puns and allusions that could not survive the crossing. These methods ask more of the reader, but they treat the loss honestly rather than disguising it.\nPerhaps the most useful way to see the problem is to abandon the idea that a translation could ever be a replacement for the original. A translation is better understood as a reading: one person's careful, partial and inevitably personal account of what a poem is and does. Seen this way, the existence of many competing translations is not a sign that the task has failed, but evidence of the poem's richness. Each version catches a different facet, and no single version, however skilled, can catch them all.\n\nThe 'pressed flower' comparison suggests that strictly faithful translations can:",
       "options": {
         "A": "contain errors of detail",
-        "B": "be impossible for ordinary readers to understand",
+        "B": "be too difficult for ordinary readers to understand without notes",
         "C": "keep a poem's form and particulars while losing its living effect",
         "D": "become more beautiful than the original"
       },
@@ -7806,11 +7806,15 @@
       "pedagogical_explanation": "Such translations are 'accurate in every particular and lifeless as a whole', like a flower keeping 'the shape of a bloom but none of its scent'. Option A contradicts 'accurate in every particular'. Options D and B have no support.",
       "verify_code": "",
       "source_ref": "aptisetu:CV14",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "d653d2c55ea52b92bd3a6a57ad3cda87277ed6b2da086c582df45ba9a01007a7"
+      "text_hash": "f84ad4d6a8a237109742527bfb250c1374f6bddbe69435989a11fd1cd12c96ad"
     },
     {
       "id": "AS-VR-CV15",
@@ -7870,7 +7874,7 @@
       "options": {
         "A": "waste time but can be justified where a visible, equal rule of allocation is valued",
         "B": "are an efficient way of allocating goods that markets cannot price",
-        "C": "should be replaced by fees wherever a community can agree on a fair price",
+        "C": "should be replaced by fees wherever a community can agree on a fair price for the good",
         "D": "are fair only when people are allowed to hire others to wait for them"
       },
       "correct_answer": "A",
@@ -7878,11 +7882,15 @@
       "pedagogical_explanation": "Para 7 states the conclusion: queues plainly waste time, but where a community values \"a visible and equal rule\" more than the time, they should be shortened, not abolished. Option B contradicts \"None of this makes queues efficient\". Option C is the economists' view the author qualifies. Option D reverses para 3, where hiring stand-ins makes the fairness claim \"collapse\".",
       "verify_code": "",
       "source_ref": "aptisetu:M1-01",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f67c7c8361bb72845f5ef7bd5175dd37c239f33c67f0261c7cb4f89fa99c1235"
+      "text_hash": "921ff0c0e3fd92250650c6e45ab87c19ac544039509e645aaeed1ada92e20463"
     },
     {
       "id": "AS-VR-M1-02",
@@ -7918,7 +7926,7 @@
       "options": {
         "A": "a reasonable compromise between efficiency and fairness",
         "B": "evidence that the queue has become a disguised form of price rationing",
-        "C": "proof that the economists' original criticism of queues was mistaken",
+        "C": "proof that the economists' original criticism of queues as wasteful was mistaken",
         "D": "a more legible system than an ordinary queue"
       },
       "correct_answer": "B",
@@ -7926,11 +7934,15 @@
       "pedagogical_explanation": "Para 3: when people hire stand-ins, the queue \"rations by the wages of the stand-ins, and its claim to fairness collapses\", i.e. money has re-entered. Option A is not endorsed; the author says fairness collapses. Option C does not follow; the case, if anything, strengthens the role of money. Option D is unsupported: nothing suggests paid place-holding is more legible.",
       "verify_code": "",
       "source_ref": "aptisetu:M1-03",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "2d864afa94e486de06e3e7fffd7951833b77921ef34a3adaec5e079f69b36aa4"
+      "text_hash": "90583f7fc786ebdf55452d98e2c00a559b327e9bcdbad111b2000406c05c988f"
     },
     {
       "id": "AS-VR-M1-04",
@@ -7941,7 +7953,7 @@
       "question_text": "Passage: A queue is usually described as a failure: a sign that a price was set too low or that a supplier could not keep up. Economists in particular tend to see the line outside a bakery or a passport office as wasted hours that a better price would have abolished. If people are willing to stand for forty minutes, the argument runs, they would surely have paid something instead, and that payment could have funded more counters or more ovens.\nThe argument is tidy, but it assumes that money and time are interchangeable for everyone at the same rate. They are not. An hour is worth very different amounts to a surgeon and to a retired clerk, yet each owns exactly twenty-four of them a day. A queue, unlike a price, charges every participant in a currency that is distributed with rough equality. That is why queues persist for goods that communities regard as matters of fairness rather than of commerce: emergency care, public housing, seats at a free concert in the park.\nNone of this makes queues efficient. The person who most needs a service is not always the one with the most time to spare, and the hours spent waiting produce nothing for anyone. Some queues also quietly reintroduce money, as when people hire others to stand in line for them. Once that happens, the queue no longer rations by time; it rations by the wages of the stand-ins, and its claim to fairness collapses.\nWhat the queue offers, then, is not efficiency but legibility. Everyone can see the line, judge its length and understand why the person at the front is served first. A price that clears the market silently may allocate goods more productively, but it does so out of view, and those who are excluded are rarely told why. Public institutions that replace queues with fees often discover that the resentment they provoke is less about the money than about the loss of a rule anyone could follow.\nConsider what happens when a queue is replaced. A city that auctions its scarce housing permits, or sells priority access to a public clinic, does not abolish rationing; it changes the currency in which the rationing is paid. Those who lose under the new rule are rarely persuaded by the observation that total waiting time has fallen. They notice instead that a good once available to anyone willing to stand in line is now available to anyone willing to pay, and they suspect, often correctly, that the people who were willing to pay were not the people who were standing. Economists can answer that the revenue might be used to compensate the losers. The answer is sound on paper and almost never realised in practice, because the compensation is diffuse, delayed and invisible, while the exclusion is immediate and personal.\nThe queue also disciplines those who manage it in a way a price does not. A line that grows longer every week is a public accusation, visible to journalists and to the officials who must walk past it; a price that rises quietly to match demand produces no such scene.\nThe more useful question, therefore, is not whether a queue wastes time, which it plainly does, but whether the good being rationed is one for which a community values a visible and equal rule more than the time it costs. Where the answer is yes, shortening the queue is a better reform than abolishing it.\n\nThe contrast between \"the surgeon\" and \"the retired clerk\" in paragraph 2 serves mainly to:",
       "options": {
         "A": "show that professionals are less patient than retired people",
-        "B": "argue that surgeons should be given priority in public queues",
+        "B": "argue that surgeons should be given priority over other people in public queues",
         "C": "illustrate that time and money are not exchanged at the same rate by everyone",
         "D": "suggest that queues discriminate against older people"
       },
@@ -7950,11 +7962,15 @@
       "pedagogical_explanation": "The example follows \"it assumes that money and time are interchangeable for everyone at the same rate. They are not.\" It illustrates unequal money-value of time against equal stocks of time. Options A, B and D draw conclusions the passage never makes.",
       "verify_code": "",
       "source_ref": "aptisetu:M1-04",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "721ac14ef823153b21c8af076f94592398d75039d186a0e1ef3a7abc46ffae27"
+      "text_hash": "8eea522530fb35a7852549972ee1b6b38818e2ca55d74ba47df599f47506ea1f"
     },
     {
       "id": "AS-VR-M1-05",
@@ -8177,7 +8193,7 @@
       "question_text": "Passage: It is often said that regret is irrational: the past cannot be changed, so suffering over it wastes energy that could be spent on the future. The advice has the appeal of good sense, and in its practical form, do not dwell, it is often sound. As a claim about what regret is, however, it misdescribes the emotion. Regret is not primarily an attempt to change the past. It is a judgement, felt rather than stated, that one's past choice was worse than an available alternative, by the lights of values one still holds.\nRead this way, regret carries information. If I regret a harsh word to a friend, my regret tells me, and can tell others, that I still value the friendship and accept that I fell short of a standard I endorse. The absence of regret in such a case would be the more troubling sign. A person who felt nothing would either not hold the value or not see that he had violated it. The emotion is thus not irrational but answerable to reasons: it can be appropriate or inappropriate, proportionate or excessive, as a belief can be true or false.\nIt helps to distinguish regret from two states it is often confused with. Disappointment concerns outcomes that were not in our control: I can be disappointed by the weather or by a friend's decision, but I cannot strictly regret either. Remorse, at the other extreme, concerns wrongs done to others and carries a demand for repair. Regret occupies the ground between them. It concerns choices that were ours, measured against standards we hold, whether or not anyone else was harmed. A person may regret wasting a talent without having wronged anyone, and that regret is no less a judgement for being private.\nSeen in this light, the practical advice not to dwell is advice about the management of a judgement, not a refutation of it. One may decide that a regret has done its work, that its lesson has been absorbed and that further attention to it would be self-indulgent, without concluding that the regret was mistaken in the first place.\nThis has an awkward consequence. If regret is a judgement relative to values, then a change of values can change what it is rational to regret, without any new facts about the past. Someone who once regretted leaving a secure job for an uncertain art may, years later and with different priorities, find the regret dissolving, not because she has learned anything new about the job, but because she now weighs security differently. The past act is unchanged; its standing in her life is not.\nSome find this troubling, as though it made the meaning of our histories hostage to our moods. But values are not moods. They are relatively stable commitments that we revise slowly and, when we are careful, for reasons. That our assessment of the past should shift when such commitments shift is no more scandalous than that a historian's judgement of an era should change when she comes to care about questions her predecessors ignored. What would be irrational is regret that tracked no value at all, or a value one has openly abandoned.\n\nThe author's main purpose is to:",
       "options": {
         "A": "argue that regret is a value-relative judgement and can therefore be rational",
-        "B": "show that historians and individuals judge the past in identical ways",
+        "B": "show that historians and individuals judge the past in identical ways and for identical reasons",
         "C": "prove that values never change",
         "D": "advise readers to stop dwelling on past mistakes"
       },
@@ -8186,11 +8202,15 @@
       "pedagogical_explanation": "Para 1 redefines regret as a judgement \"by the lights of values one still holds\"; para 2 concludes it is \"not irrational but answerable to reasons\". Option D is the practical advice the author partly grants but does not argue for. Option B overstates an analogy. Option C contradicts para 5.",
       "verify_code": "",
       "source_ref": "aptisetu:M1-13",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "003d7af61148042a0adef4a0dc1bbbe69f1a0ada3f1d2a60d720f7754361e640"
+      "text_hash": "66e0c1b133afdd47316a669bb9fb449742e5fa4b642165a16e36a24d665152e1"
     },
     {
       "id": "AS-VR-M1-14",
@@ -8225,7 +8245,7 @@
       "question_text": "Passage: It is often said that regret is irrational: the past cannot be changed, so suffering over it wastes energy that could be spent on the future. The advice has the appeal of good sense, and in its practical form, do not dwell, it is often sound. As a claim about what regret is, however, it misdescribes the emotion. Regret is not primarily an attempt to change the past. It is a judgement, felt rather than stated, that one's past choice was worse than an available alternative, by the lights of values one still holds.\nRead this way, regret carries information. If I regret a harsh word to a friend, my regret tells me, and can tell others, that I still value the friendship and accept that I fell short of a standard I endorse. The absence of regret in such a case would be the more troubling sign. A person who felt nothing would either not hold the value or not see that he had violated it. The emotion is thus not irrational but answerable to reasons: it can be appropriate or inappropriate, proportionate or excessive, as a belief can be true or false.\nIt helps to distinguish regret from two states it is often confused with. Disappointment concerns outcomes that were not in our control: I can be disappointed by the weather or by a friend's decision, but I cannot strictly regret either. Remorse, at the other extreme, concerns wrongs done to others and carries a demand for repair. Regret occupies the ground between them. It concerns choices that were ours, measured against standards we hold, whether or not anyone else was harmed. A person may regret wasting a talent without having wronged anyone, and that regret is no less a judgement for being private.\nSeen in this light, the practical advice not to dwell is advice about the management of a judgement, not a refutation of it. One may decide that a regret has done its work, that its lesson has been absorbed and that further attention to it would be self-indulgent, without concluding that the regret was mistaken in the first place.\nThis has an awkward consequence. If regret is a judgement relative to values, then a change of values can change what it is rational to regret, without any new facts about the past. Someone who once regretted leaving a secure job for an uncertain art may, years later and with different priorities, find the regret dissolving, not because she has learned anything new about the job, but because she now weighs security differently. The past act is unchanged; its standing in her life is not.\nSome find this troubling, as though it made the meaning of our histories hostage to our moods. But values are not moods. They are relatively stable commitments that we revise slowly and, when we are careful, for reasons. That our assessment of the past should shift when such commitments shift is no more scandalous than that a historian's judgement of an era should change when she comes to care about questions her predecessors ignored. What would be irrational is regret that tracked no value at all, or a value one has openly abandoned.\n\nWhich of the following, if true, would most weaken the author's reply in the final paragraph?",
       "options": {
         "A": "People's reported values frequently shift within days in response to passing feelings",
-        "B": "Historians sometimes revise their judgements when new documents are found",
+        "B": "Historians sometimes revise their judgements of past events when new documents are found",
         "C": "Regret is often accompanied by physical symptoms of distress",
         "D": "Some people feel little regret about anything"
       },
@@ -8234,11 +8254,15 @@
       "pedagogical_explanation": "The reply depends on \"values are not moods\" but \"relatively stable commitments\". If values shifted within days with feelings, the worry that the past becomes \"hostage to our moods\" would return. Option B is about new facts, consistent with the author. Option D concerns individuals, not the argument's premise. Option C is irrelevant to whether regret is reason-answerable.",
       "verify_code": "",
       "source_ref": "aptisetu:M1-15",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "88550cb4f3fe91610a87971c6c2233275011916f7d6d95ed687efc039c7cd0af"
+      "text_hash": "c6234389164706b22dbbdc2729f8cc37df37e5b7a41f5ec4ec6c83dd3e2da2cb"
     },
     {
       "id": "AS-VR-M1-16",
@@ -8278,7 +8302,7 @@
       "options": {
         "A": "explaining why the return of museum objects is slower than a moral framing of the debate suggests",
         "B": "describing the history of record-keeping in national museums",
-        "C": "arguing that all disputed museum objects should be returned to their countries of origin",
+        "C": "arguing that disputed museum objects should be returned to their countries of origin without further delay",
         "D": "defending museums against the charge that they acquired objects unlawfully"
       },
       "correct_answer": "A",
@@ -8286,11 +8310,15 @@
       "pedagogical_explanation": "The author lists documentary, legal and claimant obstacles and closes that a debate treating repatriation \"as a test of moral courage alone\" misdirects pressure. Option D overstates; the author never says acquisitions were lawful. Option C is not advocated. Option B is one supporting detail.",
       "verify_code": "",
       "source_ref": "aptisetu:M2-01",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a644ab4f696a2a9b4d066524ed2ee6db51197dc9bdc3c8e808d5fd6a2b588010"
+      "text_hash": "19cbe8dbd9f58d1f3895d6c2b307c4b296493b8db36fe88a6317dd58e23c4aa9"
     },
     {
       "id": "AS-VR-M2-02",
@@ -8383,18 +8411,22 @@
         "A": "recharge schemes replace the water being withdrawn",
         "B": "the aquifer is initially drawing on water stored over a long period",
         "C": "rainfall typically increases when pumping begins",
-        "D": "officials restrict pumping during the first years"
+        "D": "officials restrict pumping during the first years after wells are drilled"
       },
       "correct_answer": "B",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2: the level \"may barely move for years, because the aquifer is drawing on stored water\". Options C, D and A are not given as reasons.",
       "verify_code": "",
       "source_ref": "aptisetu:M2-05",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "dd146b91552b22556c38dba5712c4dde81a516956f76a7e429db6098ad707085"
+      "text_hash": "abf2b67f8302abc4cbbbf42b560227127f01235b0602dd08db8da5ed65c0de85"
     },
     {
       "id": "AS-VR-M2-06",
@@ -8807,18 +8839,22 @@
         "A": "allow colonies to see one another",
         "B": "narrow the spawning window to a few nights within the season",
         "C": "set the hour of release after sunset",
-        "D": "determine the season in which gametes mature"
+        "D": "determine the season of the year in which the gametes mature"
       },
       "correct_answer": "B",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2: \"The moon appears to narrow the window to a few nights.\" Temperature sets the season, darkness sets the hour, and corals cannot see one another.",
       "verify_code": "",
       "source_ref": "aptisetu:M3-05",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f6766f2bcffb6a392d81aba422e85a41d1df41c616ca6d0ac58a9cd6f4b8a7cd"
+      "text_hash": "e995b2516845f67ed711701de8881374cc999ebfa9792d641addaee88c4c0317"
     },
     {
       "id": "AS-VR-M3-06",
@@ -8884,7 +8920,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: On a handful of nights each year, many corals on a reef release their eggs and sperm into the water within the same hour or two. The synchrony is remarkable because corals have no nervous system in the usual sense and no means of seeing one another. Each colony must read the same environmental cues and respond to them in the same way. For decades researchers have tried to work out which cues matter.\nTemperature sets the season. As water warms in spring, colonies mature their gametes, so that by early summer they are ready to spawn. But a season is too broad a window: if colonies released their gametes on any warm night, the chance that eggs and sperm from different colonies would meet would be small. The moon appears to narrow the window to a few nights. Experiments in which corals were kept under artificial moonlight showed that shifting the lunar cycle shifted spawning. Finally, the hour is set by the onset of darkness after sunset, which corals detect through light-sensitive proteins in their tissues.\nThis layered system has an elegance that invites admiration, but it also has a vulnerability. Each cue is reliable only because its relationship to the others has been stable over long periods. Warming oceans may advance the maturation of gametes so that they are ready before the usual lunar window, or are past their best by the time it arrives. Artificial light near coasts may blur the darkness cue. A colony that spawns on the wrong night does not fail completely; it simply releases gametes into water where few others are present, which for a species that depends on cross-fertilisation amounts to the same thing.\nThe cues are not equally well understood. The role of temperature has been studied for longest, and the role of darkness has been traced to particular light-sensitive proteins, but the means by which a colony registers the phase of the moon remains partly obscure. Moonlight differs from the dark of a cloudy night by a very small quantity of light, and a colony must distinguish the gradual waxing of that light over several nights from the random variation caused by weather and turbidity. Some researchers suspect that the colonies integrate the cue over many nights rather than responding to any single one, which would make the system robust to an overcast evening but slow to adjust if the relationship between the cues were disturbed.\nThat slowness matters because the cues are no longer changing together. The moon keeps its schedule regardless of what happens on Earth, and sunset arrives at the same time it always has; it is the temperature cue, and with it the ripening of gametes, that is moving.\nSome observers have reported that spawning on certain reefs has become less tightly synchronised in recent years, with different colonies of the same species releasing on different nights. The data are patchy and the causes debated. But if the trend is real, it illustrates a general point: a system that coordinates without communication can lose its coordination without anything visibly breaking.\n\nThe main purpose of the final paragraph is to:",
       "options": {
-        "A": "prove that coral spawning has become unsynchronised everywhere",
+        "A": "prove that coral spawning has become unsynchronised on reefs around the world",
         "B": "draw a general lesson from tentative evidence of declining synchrony",
         "C": "explain how corals communicate",
         "D": "dismiss reports of changes in spawning as unreliable"
@@ -8894,11 +8930,15 @@
       "pedagogical_explanation": "The paragraph notes that the data are \"patchy\" and then says \"if the trend is real, it illustrates a general point\". Option A overstates. Option D is too dismissive. Option C contradicts \"coordinates without communication\".",
       "verify_code": "",
       "source_ref": "aptisetu:M3-08",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "9ea5dafb6018cf7fbca0ce5c1080867672e69822b2f8bb2ac2a6c2fc134aa5b4"
+      "text_hash": "911d184be1cce3ac86bc73fa3201f96e563091e6f51081a41b611d4112828ba1"
     },
     {
       "id": "AS-VR-M3-09",
@@ -8967,18 +9007,22 @@
         "A": "the debtor regains an incentive to earn and return to productive life",
         "B": "it removes debts from the official record permanently",
         "C": "it reduces the number of bankruptcy cases",
-        "D": "creditors receive more money than they otherwise would"
+        "D": "creditors receive more money than they would by pursuing the debtor for years"
       },
       "correct_answer": "A",
       "trap_type": "-",
       "pedagogical_explanation": "Para 3: forgiveness \"gives the debtor a reason to return to productive life\". Option D overstates \"may cost those creditors little\". Options B and C are not stated.",
       "verify_code": "",
       "source_ref": "aptisetu:M3-11",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "db999ffff7f659062be0f5422621acd9ce6e7382591786816d5ffa6df4a0a933"
+      "text_hash": "7a4fbd8c662855d1807b8918fdf50a0b9b91bf01923061429db9f3a603055589"
     },
     {
       "id": "AS-VR-M3-12",
@@ -9043,18 +9087,22 @@
         "A": "appreciative but alert to the risks of visibility",
         "B": "unreservedly enthusiastic",
         "C": "indifferent to their outcomes",
-        "D": "hostile, because mapping enables eviction"
+        "D": "hostile, seeing mapping mainly as a tool for evicting residents"
       },
       "correct_answer": "A",
       "trap_type": "-",
       "pedagogical_explanation": "The author agrees that advocates celebrate them \"with reason\", then warns that \"becoming visible carries risks\". Options B and D each ignore one side of that balance. Option C contradicts the engaged discussion.",
       "verify_code": "",
       "source_ref": "aptisetu:M3-14",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "74975a3e0b2917ef6e6eaa1e3a6f9e296f64da8ec194a46dce63d525ff5592ad"
+      "text_hash": "be2b2f9ec7ab8ffc91d9e2fd324c17d11e344825bff6a8a1d64c8f8f37a89773"
     },
     {
       "id": "AS-VR-M3-15",
@@ -9092,7 +9140,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Most countries produce detailed maps of where their wealthiest citizens live. Property registers, tax records and commercial surveys locate expensive housing and valuable land with precision, because someone has an interest in knowing. The places where the poorest people live are often mapped far less carefully, if at all. Informal settlements may appear on official maps as blank spaces or as land designated for some purpose it has never served.\nThis neglect is not merely a technical gap. A settlement that does not appear on the map is hard to provide with water, drainage or schools, because those services are planned by reference to mapped streets and registered addresses. Residents without an address may struggle to open bank accounts, receive post or prove where they live when applying for help. Invisibility on paper becomes exclusion in practice.\nIn recent decades, residents of some settlements have begun mapping their own neighbourhoods, counting households, tracing paths and recording which homes lack toilets or water. The results have sometimes persuaded authorities to extend services that had been denied for years. Advocates celebrate these projects as a form of empowerment, and with reason. Yet mapping is not neutral, and becoming visible carries risks as well as benefits. A precise map of an informal settlement is also a precise map for anyone who wishes to clear it. Residents who count themselves may be counted by others for purposes they did not intend.\nSelf-mapping has a further complication: maps fix what is fluid. An informal settlement changes constantly as families arrive, extend their homes, rent rooms to newcomers or leave. A survey that records the settlement as it stood on a particular day can quickly become an instrument for deciding who belongs and who does not. Households that arrived after the count may find themselves excluded from any services or compensation that follow, and some communities have responded by insisting that their maps be updated regularly or treated as a starting point for negotiation rather than as a final register.\nThere is also the question of what the map is allowed to show. Residents may wish to record flooding, the absence of toilets or the distance to the nearest clinic, because these are the facts that support their claims. They may be less eager to record the informal businesses, unregistered rentals and improvised electricity connections on which many households depend, and which authorities could treat as grounds for penalties. The content of a community map is thus itself negotiated, and its makers must decide what visibility is worth the risk.\nThe experience of such projects suggests that the value of being mapped depends less on the map itself than on who controls its use. Where communities retain a say in how their data are shared and acted upon, visibility has tended to bring services. Where data pass straight into the hands of authorities with other priorities, the same information has occasionally hastened eviction. The question is not whether the poor should be on the map, but on whose terms.\n\nWhich of the following best captures the conclusion of the passage?",
       "options": {
-        "A": "Official maps should include all informal settlements immediately.",
+        "A": "Governments should add informal settlements to official maps at once to extend services to them.",
         "B": "Community mapping always leads to better services.",
         "C": "Poor communities should avoid being mapped.",
         "D": "The benefits of being mapped depend largely on who controls how the data are used."
@@ -9102,11 +9150,15 @@
       "pedagogical_explanation": "The final paragraph says the value \"depends less on the map itself than on who controls its use\" and ends on \"on whose terms\". Option C contradicts \"not whether\". Option A ignores the control issue. Option B contradicts the eviction cases.",
       "verify_code": "",
       "source_ref": "aptisetu:M3-16",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "1f84a75efc35176ac2493bc624e8065446236c28cbfa8cfd3973ddc43bebce5d"
+      "text_hash": "7fe2239035c5a384d330d9f354f899ca52fb2dd13f9bc8dd6db5b89b47f8bcf8"
     },
     {
       "id": "AS-VR-M4-01",
@@ -9143,18 +9195,22 @@
         "A": "are unpleasant in order to prompt action",
         "B": "are caused by lack of food",
         "C": "are more common in the young",
-        "D": "disappear when one uses a phone"
+        "D": "disappear as soon as one picks up a phone"
       },
       "correct_answer": "A",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2: \"Like hunger, the signal is unpleasant precisely so that it will be acted upon.\"",
       "verify_code": "",
       "source_ref": "aptisetu:M4-02",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c339a0f3e9ac8206821af4b042902cdbefb73ff9b63aed879bf17c3fb04146dc"
+      "text_hash": "2f35edba7c66da87a195167f7fc0484947363f68fcda223a07006f420e014f4a"
     },
     {
       "id": "AS-VR-M4-03",
@@ -9475,18 +9531,22 @@
         "A": "The friendliness of the staff",
         "B": "Uncertainty about how long the wait will be",
         "C": "The number of seats available",
-        "D": "The quality of the consultation"
+        "D": "The quality of the consultation that follows"
       },
       "correct_answer": "B",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2: \"Uncertainty seems to matter more than duration\".",
       "verify_code": "",
       "source_ref": "aptisetu:M4-14",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "60cc0b831bf5dc6b3c53e085f85519a6cacb86280ef9a63a5819af1919365b86"
+      "text_hash": "47919bc8ded5a057c45cc6009eb421ced8267e01d6bf18e9791acc12b0199ced"
     },
     {
       "id": "AS-VR-M4-15",
@@ -9583,18 +9643,22 @@
         "A": "there was little difference in speed between them",
         "B": "the rival layout was much faster",
         "C": "training had no effect on speed",
-        "D": "the standard layout was much faster"
+        "D": "the standard layout was much faster for trained typists"
       },
       "correct_answer": "A",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2: \"later comparisons found little difference\". Option C contradicts \"Typing speed depends much more on training\".",
       "verify_code": "",
       "source_ref": "aptisetu:M5-02",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a8ebaea03a77c93d044f809a11ff452e3d15d7884a4dc6c22de7e08b496c7057"
+      "text_hash": "241c82982ea0ca4d37f30da1bc5c4f9e8b810b6900dc5b1b597e383032d856e9"
     },
     {
       "id": "AS-VR-M5-03",
@@ -9691,18 +9755,22 @@
         "A": "Its failures are dramatic and public.",
         "B": "Its investigators are better paid than those in other fields.",
         "C": "Its systems are highly standardised.",
-        "D": "Those whose errors are reported share in the risk."
+        "D": "The pilots whose errors are reported are themselves at risk when a flight fails."
       },
       "correct_answer": "B",
       "trap_type": "-",
       "pedagogical_explanation": "Para 2 lists public failures, standardisation and pilots being \"at risk\". Pay is never mentioned.",
       "verify_code": "",
       "source_ref": "aptisetu:M5-06",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "2e814be14ab6b1ec4813d9a890e86d877c9da2894c97a0af10992aaf057a0237"
+      "text_hash": "be3299a2a1b0c2e9aca4e9dd32aae2770cb059b0f75dda8d435176d27981863f"
     },
     {
       "id": "AS-VR-M5-07",
@@ -9820,7 +9888,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Birds that live in cities sing differently from their rural relatives. In several species, urban males sing at higher pitch, louder, or at different times of day, often starting before dawn traffic begins. The most widely accepted explanation is masking: the low-frequency rumble of traffic drowns out lower notes, so birds that shift upward are heard more easily by mates and rivals.\nThe explanation is plausible, and experiments support part of it. When researchers play recordings of traffic noise near singing birds, some individuals raise their pitch within minutes, which shows that the change can be a flexible response rather than an inherited trait. But other findings complicate the picture. Higher notes do not carry as far as lower ones, so a bird that escapes masking may still be heard over a smaller area. And in some species, females prefer lower songs, which are associated with larger, healthier males. A male that sings higher to be heard may become less attractive to those who hear him.\nThese trade-offs suggest that urban song is not simply an improvement forced by noise but a compromise, whose terms vary with the density of the population, the structure of the habitat and the preferences of the listeners. Where birds live close together, a short-range signal may be enough; where they are sparse, the loss of range may matter more than the gain in clarity.\nTiming offers a different escape from noise. Some urban birds have shifted their singing earlier in the morning, before traffic builds, or later into the evening, and a few have been recorded singing at night near brightly lit roads. Here too the adjustment has costs. Singing in the dark exposes a bird to predators that hunt by sound and may cut into the time it needs to rest and feed, and it may not coincide with the hours when females are most attentive. A shift that solves the problem of masking can thus create problems of its own, just as a shift in pitch does.\nThere is also the question of whether urban populations are diverging from rural ones in ways that go beyond flexible adjustment. Young birds of many species learn their songs by listening to adults, so a population that sings higher may pass the higher song to the next generation through learning alone, without any change in its genes. Over many generations, a learned difference of this kind could make urban and rural birds less responsive to one another's songs, and some researchers have suggested that this may be a first step towards the separation of populations. The evidence for such divergence is still preliminary, and other researchers caution that birds moving between city and countryside would tend to blur any difference that began to form.\nThe study of urban song has broader interest because it shows how quickly behaviour can respond to environments transformed by people. It also shows how misleading a single explanation can be. A change that looks like a straightforward adaptation may involve costs that are hidden unless one asks who is listening, from how far away, and with what preferences.\n\nThe author's claim that singing higher may reduce a male's attractiveness assumes that:",
       "options": {
-        "A": "traffic noise affects females more than males",
+        "A": "traffic noise affects the hearing of females more than that of males",
         "B": "females in cities retain a preference for lower songs",
         "C": "higher songs are never heard by females",
         "D": "all urban males sing at the same pitch"
@@ -9830,11 +9898,15 @@
       "pedagogical_explanation": "The cost arises only if listeners still prefer lower songs. If urban females' preferences had shifted, there would be no penalty. Options D, A and C are not required.",
       "verify_code": "",
       "source_ref": "aptisetu:M5-11",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "da14a0aaa937e43ff9a59785a826fdbdc944ff2129be2f6d7376e618e4efcadd"
+      "text_hash": "24111cc2f0b71e5e751175b84c87e51d3fd1369525b3fcd88d7d61234467ff7e"
     },
     {
       "id": "AS-VR-M5-12",
@@ -9929,7 +10001,7 @@
       "question_text": "Passage: Signatures were once the chief way of binding a person to a document. A name written by hand was hard to forge convincingly, and its presence on a page signalled that the signer had seen and accepted what was written there. Today most agreements are made with a click, a typed name or a box ticked on a screen, and the handwritten signature survives mainly for occasions that people regard as solemn: marriages, property sales, wills.\nIt is tempting to see this survival as nostalgia, but it serves a purpose. The effort of signing, small as it is, marks a transition from considering to committing. People sign fewer things than they click, and the act draws attention to the fact that something consequential is happening. Legal scholars call this the cautionary function of formalities: requirements that slow people down so that they notice what they are doing.\nDigital agreements have largely abandoned this function in pursuit of convenience. A user who accepts the terms of a service may do so dozens of times a week, and the click that binds her is identical to the click that dismisses an advertisement. The law generally treats such clicks as valid consent, but few people believe they represent the considered acceptance that the older form was meant to secure.\nThe history of formalities suggests that they have always been a compromise between caution and convenience. Wax seals, witnesses and notaries each slowed the making of agreements and each was relaxed when commerce demanded speed. Legal systems responded by distinguishing between transactions: ordinary sales could be made by word of mouth, while gifts of land or promises without payment required writing, witnesses or both. The distinction rested on the observation that people are most likely to act rashly when they give something away or bind their future selves, and that these were the cases in which a moment of ceremony was most valuable.\nDigital systems have largely collapsed this distinction. The same interface is used to accept a trivial licence and to consent to the sharing of medical records, and the user is given no signal that one matters more than the other. Some of the difficulty is commercial: firms that profit from frictionless consent have little reason to introduce ceremony. But some of it reflects a genuine uncertainty about which online agreements deserve a pause, since their consequences are often hidden in terms that few users read and fewer understand.\nSome designers propose restoring friction to important digital agreements: requiring users to type a phrase, wait a few seconds or confirm twice. Critics reply that friction will soon become habitual and that people will learn to perform it as absent-mindedly as they now click. The disagreement turns on whether the cautionary effect of formalities comes from the effort itself or from its rarity. If rarity is what matters, adding friction to every agreement would defeat the purpose; it would work only if reserved for the agreements that genuinely deserve it.\n\nIf the cautionary effect comes mainly from rarity, the author suggests that adding friction should be:",
       "options": {
         "A": "replaced by longer terms of service",
-        "B": "abandoned in favour of handwritten signatures",
+        "B": "abandoned in favour of a return to handwritten signatures",
         "C": "applied to every digital agreement",
         "D": "reserved for agreements that genuinely deserve it"
       },
@@ -9938,11 +10010,15 @@
       "pedagogical_explanation": "The last sentence: friction \"would work only if reserved for the agreements that genuinely deserve it\". Option C would \"defeat the purpose\". Options B and A are not suggested.",
       "verify_code": "",
       "source_ref": "aptisetu:M5-15",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "e0c0d710ed2b07d9d9453369c38807a3ab7e7a43aa6b5b4350b592e795e4dee5"
+      "text_hash": "12edc743c483fc3dcf14604b81622650223a7002b91413b14d964449572abc43"
     },
     {
       "id": "AS-VR-M5-16",
@@ -10161,7 +10237,7 @@
       "question_text": "Passage: Walk down a city street on a hot afternoon and you can feel the difference a row of trees makes. Measurements in many cities show that shaded pavements can be several degrees cooler than exposed ones, and the air under a dense canopy is noticeably more comfortable. Trees cool a street in two ways. Their leaves block sunlight before it can heat the road and walls, and they release water vapour, which carries heat away as it evaporates.\nThe benefits do not stop at temperature. Tree roots and the soil around them soak up rainwater that would otherwise rush into drains, which helps during heavy storms. Leaves trap some dust from traffic. Studies of shopping streets have found that people tend to linger longer where there is greenery, which is good news for small shops. There is also evidence that residents of leafy neighbourhoods report less stress, though such findings are harder to measure precisely. Birds and insects also find food and shelter in street trees, so a well-planted avenue can link small parks into a chain of green space across the city.\nYet street trees lead difficult lives. Their roots are squeezed between pipes, cables and foundations, and the soil beneath a pavement is often packed so hard that water and air cannot reach them. Many young trees planted with great ceremony die within a few years because nobody waters them during their first dry seasons. Others are cut back severely when they grow into overhead wires or block shop signs. A tree that survives all this may still be removed when a road is widened.\nFor these reasons, experts increasingly argue that the number of trees planted is a poor measure of success. A city that plants a thousand saplings and loses most of them has achieved little. What matters is how many trees reach maturity, because a large old tree provides many times the shade and water absorption of a young one. This shifts attention from planting days to less glamorous work: preparing good soil pits, choosing species that suit local conditions, and paying crews to water and inspect trees for years afterwards.\nNone of this is especially costly compared with other city spending, but it requires patience. The rewards of a tree arrive slowly, often after the officials who planted it have left office. Cities that have built lasting canopies tend to be those that treated trees as long-term public infrastructure, like water pipes or roads, rather than as decorations to be added for a ribbon-cutting.\n\nThe author's attitude towards tree-planting ceremonies can best be described as:",
       "options": {
         "A": "strongly hostile, demanding that they be banned.",
-        "B": "enthusiastic, seeing them as the key to green cities.",
+        "B": "enthusiastic, seeing them as the key to building greener and cooler cities.",
         "C": "completely indifferent.",
         "D": "mildly sceptical, because ceremonies alone do not keep trees alive."
       },
@@ -10170,11 +10246,15 @@
       "pedagogical_explanation": "The author notes that trees 'planted with great ceremony' often die and contrasts long-term care with 'decorations to be added for a ribbon-cutting'. That is mild scepticism, not a call for a ban (Option A) and not enthusiasm (Option B). The author clearly has a view, so Option C is wrong.",
       "verify_code": "",
       "source_ref": "aptisetu:EZV-14",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "3b61c6f06aadbd4001d20c778998bf9a59e27bfb2ed24551b28f2a72fac58ec7"
+      "text_hash": "4b3b21bb86b1b1fd5eab1fcbafc6f6004f1b29fe00964f39c08f2833cce2f8df"
     },
     {
       "id": "AS-VR-EZV-21",
@@ -10291,18 +10371,22 @@
         "A": "Because the mud they grow in contains very little oxygen.",
         "B": "Because they need to catch insects for food.",
         "C": "Because they grow only in fresh water.",
-        "D": "Because their leaves cannot absorb sunlight."
+        "D": "Because their leaves absorb too little sunlight under the forest canopy."
       },
       "correct_answer": "A",
       "trap_type": "-",
       "pedagogical_explanation": "Paragraph 1 states that some send up breathing roots 'because the soil itself contains so little oxygen'. Option C contradicts 'salty' mud. Options 2 and 4 are invented.",
       "verify_code": "",
       "source_ref": "aptisetu:EZV-31",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "81f64782a49605625b2a5414aa161ddb1f4474933204e35f2ede55ab287d38ef"
+      "text_hash": "77112f3936dd149bdebcd38acba90ec8ba7ac239c8417f51e13c7a9a78e3ebdc"
     },
     {
       "id": "AS-VR-EZV-32",
@@ -10364,7 +10448,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Along many tropical coasts, the boundary between land and sea is not a beach but a forest. Mangroves are trees that have adapted to grow in salty, waterlogged mud that would kill most plants. Some send up small breathing roots from the mud, because the soil itself contains so little oxygen. Others stand on arching roots that look like stilts, holding the trunk above the rising and falling tide. Twice a day, the sea flows in among their roots and drains out again. Their leaves can get rid of extra salt, and some species simply keep it out at the roots. These adaptations let mangroves live where few other trees can compete with them.\nFor a long time, mangroves were treated as wasteland. They were difficult to walk through, full of mosquitoes and of little obvious use, so they were cleared for shrimp ponds, ports and housing. Large areas disappeared in the second half of the twentieth century. Only gradually did people come to see what had been lost.\nThe tangled roots that make mangroves hard to cross are exactly what makes them valuable. They slow down waves and trap mud, so the coast behind them erodes more slowly. During storms, a wide belt of mangroves can reduce the height and force of the water that reaches villages further inland. The calm, shaded water among the roots is also a nursery for young fish, crabs and prawns, many of which later move out to sea, where fishermen catch them. In this way, cutting a mangrove forest can reduce fish catches far from the place where the trees once stood.\nMangroves also store large amounts of carbon, mostly in the deep mud beneath them rather than in the trees themselves. Because the mud is waterlogged, dead plant material breaks down very slowly and can stay buried for centuries. When mangroves are cleared and the mud dries out, much of this carbon is released into the air.\nMany countries now protect their remaining mangroves and try to replant lost ones. Replanting has had mixed results. Seedlings placed in the wrong part of the shore, where the tide is too deep or too shallow, often die. The most successful projects tend to start by restoring the natural flow of water, after which mangroves often return on their own. The lesson is a familiar one in conservation: it is usually easier and cheaper to keep a healthy ecosystem than to rebuild one.\n\nWhich of the following would be the most suitable title for the passage?",
       "options": {
-        "A": "Why Beaches Are Disappearing Worldwide",
+        "A": "Why Beaches Are Disappearing Along Tropical Coasts Worldwide",
         "B": "The Problem of Mosquitoes in the Tropics",
         "C": "Mangroves: From Wasteland to Valued Coastal Protector",
         "D": "How to Build a Shrimp Farm"
@@ -10374,11 +10458,15 @@
       "pedagogical_explanation": "The passage moves from mangroves being seen as wasteland to their value (coast protection, fish nurseries, carbon) and their protection today. Options 4 and 2 are passing details. Option A is outside the passage.",
       "verify_code": "",
       "source_ref": "aptisetu:EZV-34",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "bae4a6da7f518c6bbe22c458b07292ebf4e9cdc5898f0c2a4e1c311ce518e617"
+      "text_hash": "c7cb034afca0899c3c1da21ba6d68a276f28ecc6eeeff37113d1ee6ade8f0012"
     },
     {
       "id": "AS-VR-EZV-41",
@@ -10417,7 +10505,7 @@
       "question_text": "Passage: Most households keep a spare key somewhere: with a neighbour, under a flowerpot, or in a drawer at a relative's house. The spare is rarely used. Yet people who lose their only key, and spend an evening waiting for a locksmith, tend to make a spare the very next day. The spare key is a small example of a larger idea that engineers call redundancy: having more than one way of doing something important, so that a single failure does not stop everything.\nRedundancy is everywhere in systems that must not fail. Aircraft have more than one engine and several independent ways of controlling the wings. Hospitals keep generators in case the electricity supply is cut. Large websites copy their data onto machines in different cities. In each case, the extra part sits idle most of the time, and an accountant looking only at everyday costs might call it waste. The value of the spare shows only in the rare moment when the main part fails. Then the backup takes over, often so smoothly that passengers, patients or users never notice that anything went wrong.\nThat is exactly the temptation organisations face. When budgets are tight, spare capacity is an easy target. A factory can save money by holding less stock in its warehouse and relying on deliveries arriving just in time. A team can work with no extra staff, so that everyone is fully busy. In normal times these choices look efficient. The cost appears only when something goes wrong: a delivery is delayed, a worker falls ill, and there is nothing in reserve to absorb the shock.\nThis does not mean that more redundancy is always better. Every spare costs money, takes space and must be maintained. A spare generator that has never been tested may fail on the one day it is needed. The skill lies in deciding which failures would be serious enough to justify a backup, and in checking that the backup really works.\nThe spare key captures this balance well. It is cheap, and the trouble it saves is large, so almost everyone agrees it is worth having. But it only helps if someone remembers where it is and if it still fits the lock. Good redundancy, in a household or a hospital, is not just a matter of owning a spare. It means keeping that spare ready for the day it is needed.\n\nWhich of the following is given as an example of redundancy in the passage?",
       "options": {
         "A": "An accountant studying everyday costs.",
-        "B": "A factory holding less stock in its warehouse.",
+        "B": "A factory holding less stock in its warehouse to cut costs.",
         "C": "A team in which everyone is fully busy.",
         "D": "A hospital keeping generators in case the power is cut."
       },
@@ -10426,11 +10514,15 @@
       "pedagogical_explanation": "Paragraph 2 lists hospital generators as redundancy. Options 2 and 3 are examples of cutting redundancy (paragraph 3). Option A describes the person who might call redundancy waste.",
       "verify_code": "",
       "source_ref": "aptisetu:EZV-42",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f8bce2eee2b840a8844c2cc9d8fd080b3451a296aeddae8631c3af8f73a253c9"
+      "text_hash": "0b839ac2b3de1d16179402e959d53c5fce50cf4aba0cfacb6576487ad7146285"
     },
     {
       "id": "AS-VR-EZV-43",
@@ -10442,7 +10534,7 @@
       "options": {
         "A": "Generators are more reliable than spare keys.",
         "B": "Testing equipment is a waste of money.",
-        "C": "Hospitals should not rely on generators at all.",
+        "C": "Hospitals should not rely on generators to keep their power running.",
         "D": "A backup is useful only if it is kept in working order."
       },
       "correct_answer": "D",
@@ -10450,11 +10542,15 @@
       "pedagogical_explanation": "Paragraph 4 uses the untested generator to show that one must check 'that the backup really works', and paragraph 5 repeats the point. The other options are either unsupported or contrary to the passage.",
       "verify_code": "",
       "source_ref": "aptisetu:EZV-43",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "572b25d0e8d8e0b3ba22def80e733fc3ca7e1b5b06d4e63ce3bd3bbe6c7d5afe"
+      "text_hash": "411f9684f918aa70f3460b0c1bb4679aa603223845a6a045f6501be9a3dd943d"
     },
     {
       "id": "AS-VR-EZV-44",
@@ -10799,18 +10895,22 @@
         "A": "places an earlier writer in his historical context",
         "B": "recovers the original intentions of an earlier writer",
         "C": "values an earlier writer only for what later writers developed from him",
-        "D": "discovers abandoned possibilities in an earlier work"
+        "D": "discovers paths in an earlier work that were abandoned but might still be taken"
       },
       "correct_answer": "C",
       "trap_type": "-",
       "pedagogical_explanation": "The phrase describes careless backward reading that \"reduces him\" to anticipations of later work. Option D describes careful reading. Options 2 and 1 describe historical reading.",
       "verify_code": "",
       "source_ref": "aptisetu:PR1-12",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "19335f57de074d3be415901d474f3041af606d70aebf977cf464820587dc97b3"
+      "text_hash": "d16c5e3c773750cd4a36fb75fe21b03fdb302c4c10a681a9a3ec23efa18480ef"
     },
     {
       "id": "AS-VR-PR1-13",
@@ -12430,7 +12530,7 @@
       "options": {
         "A": "explain why wolves avoid human settlements",
         "B": "extend the reciprocal account of domestication from crops to animals",
-        "C": "argue that dogs were more important than wheat to early humans",
+        "C": "argue that dogs mattered more than wheat to the survival of early human communities",
         "D": "show that animals were domesticated before plants"
       },
       "correct_answer": "B",
@@ -12438,11 +12538,15 @@
       "pedagogical_explanation": "It opens \"The two-way view also changes how we think about animals\" and describes selection in both directions. Options 4 and 3 make claims about chronology and importance that the passage does not make. Option A contradicts the account of less fearful wolves.",
       "verify_code": "",
       "source_ref": "aptisetu:S2-07",
+      "review_status": "pending",
+      "curation_fixes": [
+        "options"
+      ],
       "verified": true,
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4539440153605f810566ec582f2626fa505ac306a7962290fa33c7dfc3ca7fac"
+      "text_hash": "f6036ac6e542e6c55d6e884f84d8234cc69e5779907bd96bfaf8726c5fafae62"
     },
     {
       "id": "AS-VR-S2-08",
