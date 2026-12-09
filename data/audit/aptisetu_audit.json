@@ -2,7 +2,7 @@
  "summary": {
   "checked": 494,
   "static_errors": 0,
-  "static_warnings": 181,
+  "static_warnings": 161,
   "numeric_mismatch": 0,
   "llm_solved": 8,
   "llm_errors": 0,
@@ -3584,131 +3584,101 @@
   "AS-VR-PR3-01": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (128 vs 70 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-02": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [
-    "warn: RC correct option is the only much-longer option (91 vs 56 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-03": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [
-    "warn: RC correct option's key words are mostly not in the passage (23% found)",
-    "warn: RC correct option is the only much-longer option (146 vs 70 chars)"
+    "warn: RC correct option's key words are mostly not in the passage (23% found)"
    ],
    "numeric": null
   },
   "AS-VR-PR3-04": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (110 vs 65 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-05": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [
-    "warn: RC correct option is the only much-longer option (154 vs 42 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-06": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (98 vs 41 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-07": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [
-    "warn: RC correct option is the only much-longer option (100 vs 40 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-08": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (116 vs 58 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [
-    "warn: RC correct option is the only much-longer option (110 vs 58 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-10": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (135 vs 49 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-11": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [
-    "warn: RC correct option's key words are mostly not in the passage (20% found)",
-    "warn: RC correct option is the only much-longer option (173 vs 67 chars)"
+    "warn: RC correct option's key words are mostly not in the passage (20% found)"
    ],
    "numeric": null
   },
   "AS-VR-PR3-12": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (102 vs 42 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-13": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [
-    "warn: RC correct option is the only much-longer option (141 vs 59 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-14": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [
-    "warn: RC correct option is the only much-longer option (81 vs 35 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-15": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [
-    "warn: RC correct option is the only much-longer option (102 vs 45 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-PR3-16": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [
-    "warn: RC correct option is the only much-longer option (120 vs 63 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-01": {
@@ -3742,58 +3712,45 @@
   "AS-VR-S1-05": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [
-    "warn: RC correct option is the only much-longer option (105 vs 68 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-06": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [
-    "warn: RC correct option's key words are mostly not in the passage (20% found)",
-    "warn: RC correct option is the only much-longer option (110 vs 65 chars)"
+    "warn: RC correct option's key words are mostly not in the passage (20% found)"
    ],
    "numeric": null
   },
   "AS-VR-S1-07": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [
-    "warn: RC correct option is the only much-longer option (186 vs 102 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-08": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [
-    "warn: RC correct option is the only much-longer option (140 vs 73 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [
-    "warn: RC correct option is the only much-longer option (89 vs 58 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-10": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [
-    "warn: RC correct option is the only much-longer option (131 vs 63 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-11": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [
-    "warn: RC correct option is the only much-longer option (161 vs 73 chars)"
-   ],
+   "static": [],
    "numeric": null
   },
   "AS-VR-S1-12": {
