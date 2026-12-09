@@ -27,7 +27,584 @@
    "new": "Write the numbers as 12m and 12n with m, n co-prime and mn = 720/12 = 60 = 2² × 3 × 5. Each of the three prime powers (4, 3 and 5) goes wholly to m or to n, which gives 2³ ordered ways; since (a, b) and (b, a) are the same pair, halve it. The pairs are (12, 720), (36, 240), (48, 180) and (60, 144), so the number of pairs is 4."
   }
  ],
- "option_fixes": [],
+ "option_fixes": [
+  {
+   "id": "AS-VR-CV2",
+   "letter": "A",
+   "old": "Repair technicians now demand higher wages than factory workers",
+   "new": "Repair technicians have begun to demand higher wages than factory workers, so the labour in each repair job now costs more than a new appliance",
+   "trap": "distortion",
+   "why_wrong": "The passage never compares technicians' pay with factory pay; repair wages merely keep pace with the rest of the economy."
+  },
+  {
+   "id": "AS-VR-CV2",
+   "letter": "C",
+   "old": "Long supply chains have made spare parts impossible to obtain",
+   "new": "Long global supply chains have made spare parts for older appliances impossible for repair shops to obtain at any price",
+   "trap": "out of scope",
+   "why_wrong": "Long supply chains are linked to cheap manufacturing, never to missing spare parts."
+  },
+  {
+   "id": "AS-VR-CV2",
+   "letter": "D",
+   "old": "Consumers increasingly prefer new models with more features",
+   "new": "Consumers increasingly prefer new models with more features, so they throw away machines that could easily be repaired",
+   "trap": "reversal",
+   "why_wrong": "The author says repair was 'priced out', not defeated by consumer taste; features are never mentioned."
+  },
+  {
+   "id": "AS-VR-CV4",
+   "letter": "B",
+   "old": "Repair technicians' real wages have risen over the past fifty years",
+   "new": "Repair technicians' real wages have risen steadily over the past fifty years, in line with wages elsewhere in the economy",
+   "trap": "strengthener",
+   "why_wrong": "Rising technician wages are exactly what the cost-disease argument predicts, so this supports rather than weakens it."
+  },
+  {
+   "id": "AS-VR-CV4",
+   "letter": "C",
+   "old": "New appliances have become cheaper in real terms",
+   "new": "New appliances have become steadily cheaper in real terms as factories grew more efficient and supply chains lengthened",
+   "trap": "strengthener",
+   "why_wrong": "Cheaper new appliances widen the price gap the author describes, so this supports the argument."
+  },
+  {
+   "id": "AS-VR-CV4",
+   "letter": "D",
+   "old": "Some manufacturers have lobbied against right-to-repair rules",
+   "new": "Some manufacturers have lobbied hard against right-to-repair rules that would force them to sell parts and publish manuals",
+   "trap": "irrelevant",
+   "why_wrong": "Lobbying says nothing about whether relative prices drive repair decisions, the link the argument rests on."
+  },
+  {
+   "id": "AS-VR-CV5",
+   "letter": "A",
+   "old": "show that drink-driving penalties are too lenient",
+   "new": "show that the penalties the law imposes on drink-driving are far too lenient to deter careless drivers",
+   "trap": "out of scope",
+   "why_wrong": "The passage notes the law punishes the second driver more, but never calls the penalties lenient."
+  },
+  {
+   "id": "AS-VR-CV5",
+   "letter": "C",
+   "old": "argue that the second driver deserves no blame at all",
+   "new": "argue that the second driver deserves no blame at all, since he could not have stopped the child stepping off the kerb",
+   "trap": "extreme",
+   "why_wrong": "The passage never calls the second driver blameless; both drivers chose to drink and drive."
+  },
+  {
+   "id": "AS-VR-CV5",
+   "letter": "D",
+   "old": "demonstrate that intentions matter more than outcomes",
+   "new": "demonstrate that a driver's intentions matter more to his blame than the outcomes that his driving happens to produce",
+   "trap": "wrong purpose",
+   "why_wrong": "The 'inner will' view is discussed later as one response; the example itself only sets up the puzzle of moral luck."
+  },
+  {
+   "id": "AS-VR-CV6",
+   "letter": "A",
+   "old": "would make the law too harsh on careless drivers",
+   "new": "would make the law too harsh on careless drivers, which the author identifies as the principle's chief practical cost",
+   "trap": "out of scope",
+   "why_wrong": "The passage never discusses the principle's effect on legal penalties; the stated difficulty is that it swallows almost everything."
+  },
+  {
+   "id": "AS-VR-CV6",
+   "letter": "C",
+   "old": "cannot account for the intentions of agents",
+   "new": "cannot account for the intentions of agents, which lie beyond what any person is able to control",
+   "trap": "reversal",
+   "why_wrong": "Intentions and choices are exactly what the control principle treats as within our control."
+  },
+  {
+   "id": "AS-VR-CV6",
+   "letter": "D",
+   "old": "conflicts with the way courts assign penalties",
+   "new": "conflicts with the way courts assign penalties, which the author treats as the true standard of moral blame",
+   "trap": "distortion",
+   "why_wrong": "Courts are mentioned only in the driving example; the author never treats legal practice as the standard of blame."
+  },
+  {
+   "id": "AS-VR-CV7",
+   "letter": "A",
+   "old": "wholehearted endorsement",
+   "new": "wholehearted endorsement of it as the only consistent answer to the problem of moral luck",
+   "trap": "extreme",
+   "why_wrong": "The author says the view 'struggles to explain' central moral experiences, so the support is not wholehearted."
+  },
+  {
+   "id": "AS-VR-CV7",
+   "letter": "C",
+   "old": "dismissive contempt",
+   "new": "dismissive contempt for it as a confused view that no serious philosopher could defend",
+   "trap": "extreme",
+   "why_wrong": "The author grants the view 'the merit of consistency', which is not contempt."
+  },
+  {
+   "id": "AS-VR-CV7",
+   "letter": "D",
+   "old": "strict neutrality, offering no evaluation",
+   "new": "strict neutrality, setting out the view's claims without offering any evaluation of them",
+   "trap": "reversal",
+   "why_wrong": "The author evaluates the view, praising its consistency and raising a serious objection."
+  },
+  {
+   "id": "AS-VR-CV9",
+   "letter": "A",
+   "old": "widespread deliberate fabrication of data",
+   "new": "widespread deliberate fabrication of data by researchers who knowingly invented results to advance their careers",
+   "trap": "contradiction",
+   "why_wrong": "Paragraph 2: 'deliberate fabrication explains only a small part of it'."
+  },
+  {
+   "id": "AS-VR-CV9",
+   "letter": "C",
+   "old": "outdated laboratory equipment",
+   "new": "outdated laboratory equipment that produced unreliable measurements in many of the original experiments",
+   "trap": "out of scope",
+   "why_wrong": "Equipment is never mentioned; the causes named are publication pressures and small analytical choices."
+  },
+  {
+   "id": "AS-VR-CV9",
+   "letter": "D",
+   "old": "journals refusing to publish psychology research",
+   "new": "journals refusing to publish psychology research at all, which pushed researchers into economics and biology",
+   "trap": "distortion",
+   "why_wrong": "Journals preferred striking positive results; they never refused psychology research, and the spread to other fields was about repeating studies."
+  },
+  {
+   "id": "AS-VR-CV10",
+   "letter": "A",
+   "old": "A significant result means there is at most a five per cent chance that the finding is false",
+   "new": "A significant result means there is at most a five per cent chance that the finding is false, whatever the study's design",
+   "trap": "misreading",
+   "why_wrong": "Paragraph 3 calls this exact reading a common misreading of the threshold."
+  },
+  {
+   "id": "AS-VR-CV10",
+   "letter": "C",
+   "old": "Significance thresholds played no role in the replication crisis",
+   "new": "Significance thresholds played no part in the replication crisis, which the passage traces almost entirely to deliberate fraud by a few researchers",
+   "trap": "contradiction",
+   "why_wrong": "The threshold 'has come in for criticism', and fraud 'explains only a small part' of the crisis."
+  },
+  {
+   "id": "AS-VR-CV10",
+   "letter": "D",
+   "old": "Testing many hypotheses in small samples makes false alarms rarer",
+   "new": "Testing many long-shot hypotheses in small samples makes false alarms rarer, because each significant result is harder to obtain",
+   "trap": "reversal",
+   "why_wrong": "Paragraph 3 says such testing makes a large fraction of significant results false alarms."
+  },
+  {
+   "id": "AS-VR-CV12",
+   "letter": "A",
+   "old": "exploratory research should be discouraged",
+   "new": "exploratory research should be discouraged, because open-ended poking around rarely produces reliable findings",
+   "trap": "contradiction",
+   "why_wrong": "The reformers say 'exploration is welcome, provided it is labelled as such'."
+  },
+  {
+   "id": "AS-VR-CV12",
+   "letter": "C",
+   "old": "hunches rarely lead to genuine breakthroughs",
+   "new": "hunches rarely lead to genuine breakthroughs, so researchers should test only hypotheses fixed in advance",
+   "trap": "contradiction",
+   "why_wrong": "The reformers do not forbid following hunches, and the critics note exploration often precedes breakthroughs."
+  },
+  {
+   "id": "AS-VR-CV12",
+   "letter": "D",
+   "old": "critics have misunderstood the statistics behind preregistration",
+   "new": "critics have misunderstood the statistics behind preregistration and the five per cent significance threshold",
+   "trap": "out of scope",
+   "why_wrong": "The reply concerns labelling exploratory work, not any statistical misunderstanding by the critics."
+  },
+  {
+   "id": "AS-VR-CV13",
+   "letter": "A",
+   "old": "poetry cannot be translated in any meaningful sense",
+   "new": "poetry cannot be translated in any meaningful sense, since every translation inevitably loses the sounds, rhythms and associations of the original language",
+   "trap": "extreme",
+   "why_wrong": "The author calls the old quip 'a truth wrapped in an exaggeration' and treats translations as valuable readings."
+  },
+  {
+   "id": "AS-VR-CV13",
+   "letter": "B",
+   "old": "literal translations are always preferable to free ones",
+   "new": "literal translations are always preferable to free ones, because fidelity to meaning matters more than a poem's effect on its readers",
+   "trap": "one-sided",
+   "why_wrong": "The author describes strict fidelity's own failure ('lifeless as a whole') and favours neither camp."
+  },
+  {
+   "id": "AS-VR-CV13",
+   "letter": "D",
+   "old": "translators should always add explanatory notes",
+   "new": "translators should always add explanatory notes, so that readers can recover the puns and allusions lost in the crossing",
+   "trap": "overgeneralisation",
+   "why_wrong": "Notes are one method mentioned in paragraph 4, never a rule; the central claim is about translation as a reading."
+  },
+  {
+   "id": "AS-VR-M1-05",
+   "letter": "B",
+   "old": "local populations grow more slowly than southern ones",
+   "new": "local populations grow more slowly than southern ones and so would yield less timber over the trees' long lives",
+   "trap": "out of scope",
+   "why_wrong": "Growth rates of local versus southern trees are never compared."
+  },
+  {
+   "id": "AS-VR-M1-05",
+   "letter": "C",
+   "old": "local seed is often contaminated with fungi and insects",
+   "new": "local seed is often contaminated with fungi and insects that could spread into the surrounding woodland",
+   "trap": "reversal",
+   "why_wrong": "The fungi-and-insects worry is the critics' objection to moved seed, not the proponents' view of local seed."
+  },
+  {
+   "id": "AS-VR-M1-05",
+   "letter": "D",
+   "old": "climate models are unreliable about local conditions",
+   "new": "climate models are unreliable about the regional rainfall, frosts and droughts that decide a seedling's survival",
+   "trap": "wrong speaker",
+   "why_wrong": "This is the critics' objection to assisted migration, not the proponents' reason for distrusting local seed."
+  },
+  {
+   "id": "AS-VR-M1-06",
+   "letter": "A",
+   "old": "diversity in plantings increases expected growth",
+   "new": "diversity in plantings increases the expected growth of a forest compared with planting a single well-chosen origin",
+   "trap": "contradiction",
+   "why_wrong": "The passage says a mixed planting means 'accepting a lower expected growth'."
+  },
+  {
+   "id": "AS-VR-M1-06",
+   "letter": "B",
+   "old": "the reply is unsound and should be rejected",
+   "new": "the reply is unsound and should be rejected, since mixed plantings leave forests more exposed to total loss",
+   "trap": "contradiction",
+   "why_wrong": "The author says the hedge 'may well be wise' and lowers the risk of total loss."
+  },
+  {
+   "id": "AS-VR-M1-06",
+   "letter": "D",
+   "old": "mixed plantings are a form of deception by foresters",
+   "new": "mixed plantings are a form of deception by which foresters hide their uncertainty from the public",
+   "trap": "over-reading",
+   "why_wrong": "'Quietly' describes a shift in the goal; no one is accused of deceiving anyone."
+  },
+  {
+   "id": "AS-VR-M1-07",
+   "letter": "B",
+   "old": "Two historical periods are compared to predict a future trend",
+   "new": "Two historical periods, the last glaciation and the present century, are compared to predict how fast forests will move",
+   "trap": "partial",
+   "why_wrong": "The glaciation is only background in paragraph 1; the passage is organised around a proposal and objections to it."
+  },
+  {
+   "id": "AS-VR-M1-07",
+   "letter": "C",
+   "old": "A theory is introduced and then refuted by experimental evidence",
+   "new": "A theory of tree migration is introduced and then refuted by experimental evidence from plantations of moved seed",
+   "trap": "distortion",
+   "why_wrong": "No experiment is reported and nothing is refuted; objections and a reply are weighed."
+  },
+  {
+   "id": "AS-VR-M1-07",
+   "letter": "D",
+   "old": "A policy is described and its benefits are listed in order of importance",
+   "new": "A forestry policy is described, and its benefits are then listed in order of importance with the most decisive last",
+   "trap": "partial",
+   "why_wrong": "The passage spends most of its length on objections to the policy, not on listing benefits."
+  },
+  {
+   "id": "AS-VR-M1-09",
+   "letter": "A",
+   "old": "restorers should never clean old paintings",
+   "new": "restorers should never clean old paintings, since every cleaning destroys material that later restorers can no longer consult",
+   "trap": "extreme",
+   "why_wrong": "The author never argues against cleaning; the conclusion is that cleanings should be documented and presented as arguments."
+  },
+  {
+   "id": "AS-VR-M1-09",
+   "letter": "B",
+   "old": "patina should always be preserved because it is historically truthful",
+   "new": "patina should always be preserved, because the darkened surface tells the truth about a painting's life",
+   "trap": "one-sided",
+   "why_wrong": "The patina view is one the author criticises: patina 'is not neutral either'."
+  },
+  {
+   "id": "AS-VR-M1-09",
+   "letter": "C",
+   "old": "the instruments used in restoration are unreliable",
+   "new": "the instruments used in restoration are unreliable, so the composition of each layer cannot be known",
+   "trap": "misreading",
+   "why_wrong": "Paragraph 2 says instruments reveal a layer's composition, just not its intention."
+  },
+  {
+   "id": "AS-VR-M1-11",
+   "letter": "B",
+   "old": "patina makes ceilings too dark for modern visitors",
+   "new": "patina makes ceilings too dark for modern visitors, who expect the bright colours shown at an unveiling",
+   "trap": "trivialising",
+   "why_wrong": "The objection is that patina distorts the work and is itself a choice, not that visitors find it too dark."
+  },
+  {
+   "id": "AS-VR-M1-11",
+   "letter": "C",
+   "old": "patina is impossible to measure",
+   "new": "patina is impossible to measure, so restorers cannot tell how much of the surface is the work of age",
+   "trap": "out of scope",
+   "why_wrong": "Measuring patina is never raised as a problem."
+  },
+  {
+   "id": "AS-VR-M1-11",
+   "letter": "D",
+   "old": "patina has no historical value",
+   "new": "patina has no historical value, since a ceiling darkened by candles tells us nothing about the painting's life",
+   "trap": "contradiction",
+   "why_wrong": "The author grants that patina records the work's life; the objection is that it is not neutral."
+  },
+  {
+   "id": "AS-VR-M1-16",
+   "letter": "B",
+   "old": "personal histories should be written by professional historians",
+   "new": "personal histories should be written by professional historians, who judge the past more carefully than individuals do",
+   "trap": "literal misreading",
+   "why_wrong": "The historian is an analogy for reasoned reassessment; nothing is said about who should write personal histories."
+  },
+  {
+   "id": "AS-VR-M1-16",
+   "letter": "C",
+   "old": "historians are as unreliable as individuals in judging the past",
+   "new": "historians are as unreliable as individuals in judging the past, since both change their minds with their moods",
+   "trap": "reversal",
+   "why_wrong": "The analogy defends shifting judgements as reasoned, and the author insists that 'values are not moods'."
+  },
+  {
+   "id": "AS-VR-M1-16",
+   "letter": "D",
+   "old": "the facts of the past are constantly changing",
+   "new": "the facts of the past are constantly changing, so every judgement about them must eventually be revised",
+   "trap": "contradiction",
+   "why_wrong": "The passage says 'The past act is unchanged'; only its standing in a life changes."
+  },
+  {
+   "id": "AS-VR-M2-03",
+   "letter": "A",
+   "old": "Many claims are made by more than one community.",
+   "new": "Many repatriation claims are made by more than one community, each with a plausible connection to the object.",
+   "trap": "strengthener",
+   "why_wrong": "Competing claimants are an obstacle the author already cites, so this supports rather than weakens the claim."
+  },
+  {
+   "id": "AS-VR-M2-03",
+   "letter": "B",
+   "old": "Research into an object's provenance often takes several years.",
+   "new": "Research into an object's provenance often takes several years and frequently ends without a clear answer.",
+   "trap": "strengthener",
+   "why_wrong": "Slow, inconclusive research is the documentary obstacle the author describes; it strengthens the argument."
+  },
+  {
+   "id": "AS-VR-M2-03",
+   "letter": "C",
+   "old": "Most national museums keep acquisition records only for insurance purposes.",
+   "new": "Most national museums kept their acquisition records only for insurance and display, not to establish provenance.",
+   "trap": "strengthener",
+   "why_wrong": "This restates the documentary obstacle in paragraph 2, so it supports the author."
+  },
+  {
+   "id": "AS-VR-M2-04",
+   "letter": "A",
+   "old": "wholly supportive of their methods",
+   "new": "wholly supportive of their methods as well as of their aim of seeing objects returned home",
+   "trap": "extreme",
+   "why_wrong": "The author says their debate 'directs its pressure at the wrong people', so support is not wholehearted."
+  },
+  {
+   "id": "AS-VR-M2-04",
+   "letter": "B",
+   "old": "indifferent to the outcome of the debate",
+   "new": "indifferent to the outcome of the debate, treating repatriation as a matter for legislatures alone",
+   "trap": "contradiction",
+   "why_wrong": "The author refuses to let museums 'proceed at their own pace', which is not indifference."
+  },
+  {
+   "id": "AS-VR-M2-04",
+   "letter": "C",
+   "old": "dismissive, regarding their demands as unjustified",
+   "new": "dismissive, regarding their demands for the return of objects as largely unjustified",
+   "trap": "contradiction",
+   "why_wrong": "The author accepts that museums should not delay indefinitely; only the critics' framing is faulted."
+  },
+  {
+   "id": "AS-VR-M2-06",
+   "letter": "A",
+   "old": "guarantees that aquifers will not be depleted",
+   "new": "guarantees that the aquifer will not be depleted, however uncertain the estimates turn out to be",
+   "trap": "extreme",
+   "why_wrong": "The author says 'The results are mixed', so nothing is guaranteed."
+  },
+  {
+   "id": "AS-VR-M2-06",
+   "letter": "C",
+   "old": "removes the need for hydrologists' estimates",
+   "new": "removes the need for hydrologists' uncertain estimates of how long the aquifer will last",
+   "trap": "contradiction",
+   "why_wrong": "The shares are defined by the aquifer's 'estimated safe yield', so they depend on those estimates."
+  },
+  {
+   "id": "AS-VR-M2-06",
+   "letter": "D",
+   "old": "allows elected officials to avoid unpopular decisions",
+   "new": "allows elected officials to avoid imposing unpopular limits on the farmers who pump most",
+   "trap": "out of scope",
+   "why_wrong": "Officials' unpopular decisions are not discussed as a merit of the share approach."
+  },
+  {
+   "id": "AS-VR-M2-07",
+   "letter": "A",
+   "old": "recommend that elected officials be replaced by hydrologists",
+   "new": "recommend that elected officials be replaced by hydrologists who are able to wait for results",
+   "trap": "out of scope",
+   "why_wrong": "The paragraph describes officials' lack of patience; it recommends no change in who decides."
+  },
+  {
+   "id": "AS-VR-M2-07",
+   "letter": "C",
+   "old": "argue that recharge schemes are ineffective",
+   "new": "argue that recharge schemes are ineffective, since the water they capture never reaches the aquifer",
+   "trap": "distortion",
+   "why_wrong": "Recharge benefits arrive late, not never; the paragraph is about delay, not failure."
+  },
+  {
+   "id": "AS-VR-M2-07",
+   "letter": "D",
+   "old": "introduce a new cause of well failure",
+   "new": "introduce a new cause of well failure, namely runoff that no longer seeps into the ground",
+   "trap": "out of scope",
+   "why_wrong": "The paragraph extends the time-lag point to recovery; it names no new cause of failure."
+  },
+  {
+   "id": "AS-VR-M2-09",
+   "letter": "B",
+   "old": "translators should avoid words with strong associations",
+   "new": "translators should avoid words with strong associations, since such words cannot carry their echoes into another language",
+   "trap": "out of scope",
+   "why_wrong": "The author advises nothing of the kind; associations are a difficulty to be managed text by text."
+  },
+  {
+   "id": "AS-VR-M2-09",
+   "letter": "C",
+   "old": "lists of untranslatable words are deliberately misleading",
+   "new": "lists of untranslatable words are deliberately misleading, written to exaggerate how differently languages carve up the world",
+   "trap": "over-reading",
+   "why_wrong": "The lists 'mislead', but the author never says they do so deliberately."
+  },
+  {
+   "id": "AS-VR-M2-09",
+   "letter": "D",
+   "old": "untranslatable words prove that speakers of different languages think differently",
+   "new": "untranslatable words prove that speakers of different languages think differently, since each language carves up the world in its own distinct way",
+   "trap": "reversal",
+   "why_wrong": "This is the conclusion the author rejects: 'a difference in convenience is not a difference in what can be thought'."
+  },
+  {
+   "id": "AS-VR-M2-12",
+   "letter": "A",
+   "old": "Two dictionaries give different definitions for the same word.",
+   "new": "Two dictionaries give slightly different definitions for the same word, so translators who rely on them choose different equivalents.",
+   "trap": "irrelevant",
+   "why_wrong": "Dictionary disagreement is about meaning, not the texture of a whole text."
+  },
+  {
+   "id": "AS-VR-M2-12",
+   "letter": "B",
+   "old": "A reader cannot understand a foreign term until it is explained in a footnote.",
+   "new": "A reader of a translated poem cannot understand a foreign term for a kind of afternoon light until it is explained in a footnote.",
+   "trap": "wrong level",
+   "why_wrong": "This is the conceptual gap that the author says explanation can bridge, not a gap in texture."
+  },
+  {
+   "id": "AS-VR-M2-12",
+   "letter": "C",
+   "old": "A language invents a new word for a newly discovered substance.",
+   "new": "A language invents a brand-new single word for a newly discovered substance, and other languages simply borrow that word unchanged in their translations.",
+   "trap": "irrelevant",
+   "why_wrong": "Coining and borrowing a word has nothing to do with associations, register or feel."
+  },
+  {
+   "id": "AS-VR-M2-13",
+   "letter": "A",
+   "old": "Researchers deliberately exploit flaws in public test sets.",
+   "new": "Researchers deliberately exploit flaws in public test sets in order to publish higher scores than their rivals.",
+   "trap": "contradiction",
+   "why_wrong": "The passage stresses 'No one need cheat'; scores drift through an innocent collective search."
+  },
+  {
+   "id": "AS-VR-M2-13",
+   "letter": "B",
+   "old": "Benchmarks should be abolished because they encourage cheating.",
+   "new": "Benchmarks should be abolished, because a fixed public test inevitably encourages researchers to cheat on it.",
+   "trap": "contradiction",
+   "why_wrong": "The author says 'It would be wrong to conclude that benchmarks are a mistake' and 'No one need cheat'."
+  },
+  {
+   "id": "AS-VR-M2-13",
+   "letter": "C",
+   "old": "Fields without benchmarks make faster progress.",
+   "new": "Fields without shared benchmarks make faster progress, since each research group can evaluate its methods on its own data.",
+   "trap": "reversal",
+   "why_wrong": "The last paragraph says such fields drift into a failure where progress 'becomes a matter of persuasion'."
+  },
+  {
+   "id": "AS-VR-M2-14",
+   "letter": "B",
+   "old": "benchmarks are replaced too often to be reliable",
+   "new": "benchmarks are replaced too often for results from different laboratories to be compared",
+   "trap": "wrong cause",
+   "why_wrong": "Frequent replacement is a response to decay, and its cost; it does not explain rising scores on a fixed test."
+  },
+  {
+   "id": "AS-VR-M2-14",
+   "letter": "C",
+   "old": "researchers falsify their results",
+   "new": "researchers falsify their results in order to publish higher scores on the fixed test",
+   "trap": "contradiction",
+   "why_wrong": "The passage says 'No one need cheat'."
+  },
+  {
+   "id": "AS-VR-M2-14",
+   "letter": "D",
+   "old": "newer benchmarks are always easier than older ones",
+   "new": "newer benchmarks are always easier than the older ones they replace, so scores inflate",
+   "trap": "out of scope",
+   "why_wrong": "The passage never says new benchmarks are easier; the explanation concerns adaptation to one fixed test."
+  },
+  {
+   "id": "AS-VR-M2-16",
+   "letter": "A",
+   "old": "data gathered later and by other people is free of all quirks",
+   "new": "data gathered later, in other settings and by other people, will be entirely free of any quirks of its own",
+   "trap": "extreme",
+   "why_wrong": "Corroboration needs only quirks that differ from the original test's, not settings with no quirks at all."
+  },
+  {
+   "id": "AS-VR-M2-16",
+   "letter": "B",
+   "old": "benchmarks always overstate progress",
+   "new": "benchmarks always overstate progress, so every reported improvement must be discounted",
+   "trap": "extreme",
+   "why_wrong": "The author says whether capability rose 'is harder to tell', not that progress is always overstated."
+  },
+  {
+   "id": "AS-VR-M2-16",
+   "letter": "C",
+   "old": "publication incentives will soon change",
+   "new": "publication incentives will soon change to reward slower, corroborated results over new records",
+   "trap": "contradiction",
+   "why_wrong": "The passage says corroboration 'fits poorly with the incentives of publication'; no change is predicted."
+  }
+ ],
  "verify_codes": [
   {
    "id": "AS-QA-CQ106",

@@ -1,16 +1,20 @@
 {
  "summary": {
   "checked": 494,
-  "static_errors": 2,
-  "static_warnings": 0,
-  "numeric_mismatch": 3,
+  "static_errors": 0,
+  "static_warnings": 241,
+  "numeric_mismatch": 0,
   "llm_solved": 8,
   "llm_errors": 0,
   "llm_disagreements": 0,
   "llm_ambiguous": 0,
-  "flagged": 3
+  "flagged": 0,
+  "letter_balance_flags": 1
  },
  "llm_status": "partial: 8/494 solved; resume with --llm (already-solved items are skipped)",
+ "letter_balance": [
+  "CAT VARC RC: 4 items in a row keyed D (bank order)"
+ ],
  "results": {
   "AS-QA-CQ2": {
    "topic": "CAT Quant",
@@ -208,10 +212,7 @@
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": {
-    "final_number": 2.0,
-    "derived": null
-   }
+   "numeric": null
   },
   "AS-QA-CQ32": {
    "topic": "CAT Quant",
@@ -307,10 +308,7 @@
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": {
-    "final_number": 54.0,
-    "derived": null
-   }
+   "numeric": null
   },
   "AS-QA-CQ48": {
    "topic": "CAT Quant",
@@ -630,12 +628,10 @@
   "AS-QA-CQ106": {
    "topic": "CAT Quant",
    "key": "A",
-   "static": [
-    "error: explanation concludes 6, which is option B, but key is A (8 cm)"
-   ],
+   "static": [],
    "numeric": {
-    "final_number": 6.0,
-    "derived": "B"
+    "final_number": 8.0,
+    "derived": "A"
    }
   },
   "AS-QA-CQ108": {
@@ -740,12 +736,10 @@
   "AS-QA-CQ126": {
    "topic": "CAT Quant",
    "key": "A",
-   "static": [
-    "error: explanation concludes 8, which is option C, but key is A (4)"
-   ],
+   "static": [],
    "numeric": {
-    "final_number": 8.0,
-    "derived": "C"
+    "final_number": 4.0,
+    "derived": "A"
    }
   },
   "AS-QA-CQ128": {
@@ -857,19 +851,13 @@
    "topic": "CAT Quant",
    "key": "A",
    "static": [],
-   "numeric": {
-    "final_number": 36.0,
-    "derived": null
-   }
+   "numeric": null
   },
   "AS-QA-CQ155": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": {
-    "final_number": 2.0,
-    "derived": "A"
-   }
+   "numeric": null
   },
   "AS-QA-CQ157": {
    "topic": "CAT Quant",
@@ -1261,10 +1249,7 @@
    "topic": "CAT Quant",
    "key": "D",
    "static": [],
-   "numeric": {
-    "final_number": 27.0,
-    "derived": "D"
-   }
+   "numeric": null
   },
   "AS-QA-M3-QA-19": {
    "topic": "CAT Quant",
@@ -1539,31 +1524,41 @@
   "AS-DI-CD1": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD2": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD4": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD5": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD7": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 2.0,
     "derived": null
@@ -1572,7 +1567,9 @@
   "AS-DI-CD8": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 2.0,
     "derived": "B"
@@ -1581,7 +1578,9 @@
   "AS-DI-CD9": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 2.0,
     "derived": null
@@ -1590,7 +1589,9 @@
   "AS-DI-CD13": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 40.0,
     "derived": null
@@ -1599,7 +1600,9 @@
   "AS-DI-CD14": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 40.0,
     "derived": null
@@ -1608,7 +1611,9 @@
   "AS-DI-CD15": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 33.33,
     "derived": null
@@ -1617,7 +1622,9 @@
   "AS-DI-CD16": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 18.0,
     "derived": null
@@ -1626,19 +1633,25 @@
   "AS-DI-CD19": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD20": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-CD22": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 1.0,
     "derived": null
@@ -1647,7 +1660,9 @@
   "AS-DI-CD24": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 6.0,
     "derived": null
@@ -1656,7 +1671,9 @@
   "AS-DI-CD27": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 7392.0,
     "derived": null
@@ -1665,7 +1682,9 @@
   "AS-DI-CD29": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 3.0,
     "derived": null
@@ -1674,7 +1693,9 @@
   "AS-DI-CD30": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 3.0,
     "derived": null
@@ -1683,7 +1704,9 @@
   "AS-DI-CD31": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 3.0,
     "derived": null
@@ -1692,7 +1715,9 @@
   "AS-DI-CD32": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 3.0,
     "derived": null
@@ -1701,7 +1726,9 @@
   "AS-DI-CD33": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 5.0,
     "derived": null
@@ -1710,7 +1737,9 @@
   "AS-DI-CD35": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 5.0,
     "derived": null
@@ -1719,43 +1748,57 @@
   "AS-DI-DS1-CIRCULAR1-02": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-CIRCULAR1-03": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-CIRCULAR1-04": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-LINEAR2-07": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-LINEAR2-08": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-TOURN3-12": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-TABLE4-17": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 65.0,
     "derived": null
@@ -1764,31 +1807,41 @@
   "AS-DI-DS1-RANK5-19": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS1-RANK5-21": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-TOURN1-01": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-TOURN1-04": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-TABLE2-10": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 50.0,
     "derived": null
@@ -1797,73 +1850,97 @@
   "AS-DI-DS2-LINEAR3-12": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-LINEAR3-13": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-CIRCULAR4-15": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-GROUP5-19": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-GROUP5-20": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DS2-GROUP5-21": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-LINEAR1-02": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-LINEAR1-05": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-TOURN2-07": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-TOURN2-08": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-CIRCULAR3-14": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M1-TABLE4-17": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 20.0,
     "derived": null
@@ -1872,91 +1949,121 @@
   "AS-DI-M2-CIRCULAR1-01": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M2-CIRCULAR1-04": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M2-LINEAR3-11": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M2-LINEAR3-13": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M2-LINEAR3-14": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M2-TOURN4-18": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-TOURN1-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-TOURN1-05": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-LINEAR2-08": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-LINEAR2-09": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-CIRCULAR3-12": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-GROUP4-15": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-GROUP4-16": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-GROUP4-17": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M3-TABLE5-22": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 20.0,
     "derived": null
@@ -1965,7 +2072,9 @@
   "AS-DI-M4-TABLE1-02": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 50.0,
     "derived": null
@@ -1974,61 +2083,81 @@
   "AS-DI-M4-CIRCULAR2-09": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M4-LINEAR3-12": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M4-LINEAR3-14": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M4-TOURN4-15": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-LINEAR1-01": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-LINEAR1-03": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-TOURN2-06": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-CIRCULAR3-12": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-CIRCULAR3-13": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-TABLE4-18": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 80.0,
     "derived": null
@@ -2037,49 +2166,65 @@
   "AS-DI-M5-RANK5-19": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-RANK5-20": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-M5-RANK5-22": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-LINEAR1-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-LINEAR1-03": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-CIRCULAR2-06": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TOURN3-11": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TABLE4-18": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 15.0,
     "derived": null
@@ -2088,31 +2233,41 @@
   "AS-DI-DP-LINEAR6-26": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-LINEAR6-27": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-CIRCULAR7-29": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TOURN8-34": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TABLE9-40": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 25.0,
     "derived": null
@@ -2121,229 +2276,305 @@
   "AS-DI-DP-LINEAR11-47": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-CIRCULAR12-51": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-CIRCULAR12-53": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-CIRCULAR12-54": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TOURN13-56": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-TOURN13-58": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP16-70": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP16-71": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP16-72": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP17-74": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP17-75": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-GROUP17-77": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-RANK18-79": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-RANK18-81": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-RANK18-82": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-RANK19-83": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-DP-RANK19-84": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW1-01": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW1-02": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW1-03": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW1-05": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW2-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW2-02": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW2-03": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW2-05": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW3-01": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW3-02": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW3-03": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-ROW3-05": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED1-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED1-02": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED1-03": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED1-05": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED2-01": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED2-02": {
    "topic": "CAT DILR",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED2-03": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-SCHED2-05": {
    "topic": "CAT DILR",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": null
   },
   "AS-DI-EZ-TAB1-01": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 86.0,
     "derived": null
@@ -2352,7 +2583,9 @@
   "AS-DI-EZ-TAB1-05": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 2023.0,
     "derived": "C"
@@ -2361,7 +2594,9 @@
   "AS-DI-EZ-TAB2-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 121.0,
     "derived": null
@@ -2370,7 +2605,9 @@
   "AS-DI-EZ-TAB2-05": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 121.0,
     "derived": null
@@ -2379,7 +2616,9 @@
   "AS-DI-EZ-TAB3-01": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 73.0,
     "derived": null
@@ -2388,7 +2627,9 @@
   "AS-DI-EZ-TAB3-05": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 73.0,
     "derived": null
@@ -2397,7 +2638,9 @@
   "AS-DI-EZ-TAB4-01": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 134.0,
     "derived": null
@@ -2406,7 +2649,9 @@
   "AS-DI-EZ-TAB4-05": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 2.0,
     "derived": null
@@ -2415,7 +2660,9 @@
   "AS-DI-EZ-TAB5-01": {
    "topic": "CAT DILR",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 114.0,
     "derived": null
@@ -2424,7 +2671,9 @@
   "AS-DI-EZ-TAB5-05": {
    "topic": "CAT DILR",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: DILR item has no verify_code (answer not computed)"
+   ],
    "numeric": {
     "final_number": 114.0,
     "derived": null
@@ -2438,25 +2687,25 @@
   },
   "AS-VR-CV2": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV3": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV4": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV5": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
@@ -2468,13 +2717,13 @@
   },
   "AS-VR-CV7": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV8": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
@@ -2486,37 +2735,37 @@
   },
   "AS-VR-CV10": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV11": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV12": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV13": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV14": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-CV15": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "D",
    "static": [],
    "numeric": null
   },
@@ -2528,7 +2777,7 @@
   },
   "AS-VR-M1-01": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
@@ -2540,25 +2789,25 @@
   },
   "AS-VR-M1-03": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-04": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-05": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-06": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "D",
    "static": [],
    "numeric": null
   },
@@ -2570,13 +2819,13 @@
   },
   "AS-VR-M1-08": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-09": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
@@ -2588,13 +2837,13 @@
   },
   "AS-VR-M1-11": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-12": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
@@ -2606,25 +2855,27 @@
   },
   "AS-VR-M1-14": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M1-15": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (20% found)"
+   ],
    "numeric": null
   },
   "AS-VR-M1-16": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-01": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "A",
    "static": [],
    "numeric": null
   },
@@ -2636,19 +2887,21 @@
   },
   "AS-VR-M2-03": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-04": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (0% found)"
+   ],
    "numeric": null
   },
   "AS-VR-M2-05": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
@@ -2660,31 +2913,31 @@
   },
   "AS-VR-M2-07": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-08": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-09": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-10": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M2-11": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "C",
    "static": [],
    "numeric": null
   },
@@ -2696,7 +2949,7 @@
   },
   "AS-VR-M2-13": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "C",
    "static": [],
    "numeric": null
   },
@@ -2708,7 +2961,7 @@
   },
   "AS-VR-M2-15": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "A",
    "static": [],
    "numeric": null
   },
@@ -2720,26 +2973,32 @@
   },
   "AS-VR-M3-01": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (77 vs 50 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-02": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M3-03": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "D",
+   "static": [
+    "warn: RC correct option is the only much-longer option (86 vs 54 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-04": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (106 vs 57 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-05": {
@@ -2756,38 +3015,46 @@
   },
   "AS-VR-M3-07": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (109 vs 49 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-08": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M3-09": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (101 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-10": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (77 vs 50 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-11": {
    "topic": "CAT VARC RC",
-   "key": "B",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M3-12": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (130 vs 74 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M3-13": {
@@ -2798,13 +3065,13 @@
   },
   "AS-VR-M3-14": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M3-15": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "C",
    "static": [],
    "numeric": null
   },
@@ -2816,128 +3083,159 @@
   },
   "AS-VR-M4-01": {
    "topic": "CAT VARC RC",
-   "key": "A",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M4-02": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M4-03": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (17% found)",
+    "warn: RC correct option is the only much-longer option (65 vs 35 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-04": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "A",
+   "static": [
+    "warn: RC correct option is the only much-longer option (135 vs 81 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-05": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (114 vs 70 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-06": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "D",
+   "static": [
+    "warn: RC correct option is the only much-longer option (86 vs 41 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-07": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "D",
+   "static": [
+    "warn: RC correct option is the only much-longer option (150 vs 87 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-08": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (93 vs 53 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-09": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M4-10": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (70 vs 34 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-11": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M4-12": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (128 vs 71 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-13": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (109 vs 63 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-14": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M4-15": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (82 vs 48 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M4-16": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (113 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-01": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (101 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-02": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "A",
    "static": [],
    "numeric": null
   },
   "AS-VR-M5-03": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (92 vs 57 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-04": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (183 vs 63 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-05": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (126 vs 61 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-06": {
@@ -2948,14 +3246,18 @@
   },
   "AS-VR-M5-07": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "B",
+   "static": [
+    "warn: RC correct option is the only much-longer option (72 vs 40 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-08": {
    "topic": "CAT VARC RC",
-   "key": "B",
-   "static": [],
+   "key": "D",
+   "static": [
+    "warn: RC correct option is the only much-longer option (70 vs 27 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-09": {
@@ -2966,50 +3268,62 @@
   },
   "AS-VR-M5-10": {
    "topic": "CAT VARC RC",
-   "key": "B",
-   "static": [],
+   "key": "D",
+   "static": [
+    "warn: RC correct option is the only much-longer option (84 vs 39 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-11": {
    "topic": "CAT VARC RC",
-   "key": "D",
+   "key": "B",
    "static": [],
    "numeric": null
   },
   "AS-VR-M5-12": {
    "topic": "CAT VARC RC",
-   "key": "C",
-   "static": [],
+   "key": "A",
+   "static": [
+    "warn: RC correct option is the only much-longer option (113 vs 60 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-13": {
    "topic": "CAT VARC RC",
-   "key": "D",
-   "static": [],
+   "key": "A",
+   "static": [
+    "warn: RC correct option is the only much-longer option (80 vs 47 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-14": {
    "topic": "CAT VARC RC",
-   "key": "A",
-   "static": [],
+   "key": "C",
+   "static": [
+    "warn: RC correct option is the only much-longer option (87 vs 41 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-M5-15": {
    "topic": "CAT VARC RC",
-   "key": "C",
+   "key": "D",
    "static": [],
    "numeric": null
   },
   "AS-VR-M5-16": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (101 vs 49 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-01": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (116 vs 69 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-02": {
@@ -3045,13 +3359,17 @@
   "AS-VR-EZV-13": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (93 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-14": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (14% found)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-21": {
@@ -3069,13 +3387,17 @@
   "AS-VR-EZV-23": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (98 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-24": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (99 vs 64 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-31": {
@@ -3105,7 +3427,9 @@
   "AS-VR-EZV-41": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (99 vs 48 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-EZV-42": {
@@ -3123,25 +3447,33 @@
   "AS-VR-EZV-44": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (125 vs 64 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-01": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (178 vs 60 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-02": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (87 vs 52 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-03": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (110 vs 47 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-04": {
@@ -3159,37 +3491,50 @@
   "AS-VR-PR1-06": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (92 vs 50 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-07": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (18% found)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-08": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (93 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (122 vs 49 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-10": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (0% found)",
+    "warn: RC correct option is the only much-longer option (187 vs 84 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-11": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (87 vs 54 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-12": {
@@ -3201,217 +3546,292 @@
   "AS-VR-PR1-13": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (94 vs 44 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-14": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (105 vs 47 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-15": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (109 vs 70 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR1-16": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (124 vs 52 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-01": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (116 vs 60 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-02": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (81 vs 45 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-03": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (94 vs 48 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-04": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (143 vs 64 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-05": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (91 vs 39 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-06": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (99 vs 59 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-07": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (97 vs 42 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-08": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (124 vs 54 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (139 vs 75 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-10": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (76 vs 37 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-11": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (103 vs 55 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-12": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (120 vs 51 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-13": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (156 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-14": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (12% found)",
+    "warn: RC correct option is the only much-longer option (95 vs 57 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-15": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (86 vs 39 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR2-16": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (116 vs 45 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-01": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (128 vs 70 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-02": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (91 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-03": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (23% found)",
+    "warn: RC correct option is the only much-longer option (146 vs 70 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-04": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (110 vs 65 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-05": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (154 vs 42 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-06": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (98 vs 41 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-07": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (100 vs 40 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-08": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (116 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (110 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-10": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (135 vs 49 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-11": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (20% found)",
+    "warn: RC correct option is the only much-longer option (173 vs 67 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-12": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (102 vs 42 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-13": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (141 vs 59 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-14": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (81 vs 35 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-15": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (102 vs 45 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-PR3-16": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (120 vs 63 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-01": {
@@ -3423,13 +3843,17 @@
   "AS-VR-S1-02": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (21% found)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-03": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (0% found)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-04": {
@@ -3441,43 +3865,58 @@
   "AS-VR-S1-05": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (105 vs 68 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-06": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (20% found)",
+    "warn: RC correct option is the only much-longer option (110 vs 65 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-07": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (186 vs 102 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-08": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (140 vs 73 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (89 vs 58 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-10": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (131 vs 63 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-11": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (161 vs 73 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-12": {
@@ -3489,61 +3928,83 @@
   "AS-VR-S1-13": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (95 vs 47 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-14": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (94 vs 54 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-15": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (129 vs 56 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S1-16": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (132 vs 64 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-01": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (142 vs 71 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-02": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (117 vs 44 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-03": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (14% found)",
+    "warn: RC correct option is the only much-longer option (143 vs 67 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-04": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (112 vs 65 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-05": {
    "topic": "CAT VARC RC",
    "key": "C",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (139 vs 71 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-06": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (10% found)",
+    "warn: RC correct option is the only much-longer option (115 vs 57 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-07": {
@@ -3555,19 +4016,25 @@
   "AS-VR-S2-08": {
    "topic": "CAT VARC RC",
    "key": "B",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (128 vs 50 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-09": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (117 vs 52 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-10": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (91 vs 52 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-11": {
@@ -3585,25 +4052,35 @@
   "AS-VR-S2-13": {
    "topic": "CAT VARC RC",
    "key": "A",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (96 vs 53 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-14": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option is the only much-longer option (92 vs 49 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-15": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (8% found)",
+    "warn: RC correct option is the only much-longer option (128 vs 66 chars)"
+   ],
    "numeric": null
   },
   "AS-VR-S2-16": {
    "topic": "CAT VARC RC",
    "key": "D",
-   "static": [],
+   "static": [
+    "warn: RC correct option's key words are mostly not in the passage (9% found)",
+    "warn: RC correct option is the only much-longer option (126 vs 51 chars)"
+   ],
    "numeric": null
   }
  }
