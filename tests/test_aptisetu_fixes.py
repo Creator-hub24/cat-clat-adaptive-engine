@@ -154,4 +154,6 @@ def test_rc_review_csv_matches_bank_and_is_pending():
         q = SHIPPED[r["id"]]
         assert r["key"].startswith(q["correct_answer"] + ")")
         assert r["old options"] != r["new options"]
+        passage = q["question_text"].rpartition("\n\n")[0].removeprefix("Passage: ").strip()
+        assert r["passage"] == passage and r["question"] and r["question"] in q["question_text"]   # full passage, not an excerpt
         assert len(r["why-each-distractor-is-wrong"].splitlines()) == sum(f["id"] == r["id"] for f in FX["option_fixes"])

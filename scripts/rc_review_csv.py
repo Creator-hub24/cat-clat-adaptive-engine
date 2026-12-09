@@ -17,14 +17,13 @@ ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / "data" / "aptisetu_bank.json"
 FIXES = ROOT / "data" / "aptisetu_curation" / "fixes.json"
 OUT = ROOT / "review" / "rc_rebalance_review.csv"
-COLUMNS = ["id", "passage excerpt", "old options", "new options", "key", "why-each-distractor-is-wrong", "status"]
+COLUMNS = ["id", "passage", "question", "old options", "new options", "key", "why-each-distractor-is-wrong", "status"]
 
 
-def _excerpt(question_text: str, n: int = 240) -> str:
+def _split(question_text: str) -> tuple[str, str]:
+    """Full passage (paragraph breaks kept) and the question stem, so each row can be judged from the sheet alone."""
     passage, _, stem = question_text.rpartition("\n\n")
-    passage = passage.removeprefix("Passage: ").replace("\n", " ")
-    cut = passage if len(passage) <= n else passage[:n].rsplit(" ", 1)[0] + " ..."
-    return f"{cut} || Q: {stem.strip()}"
+    return passage.removeprefix("Passage: ").strip(), stem.strip()
 
 
 def _fmt(options: dict) -> str:
@@ -45,7 +44,8 @@ def rows(bank: list[dict], option_fixes: list[dict]) -> list[dict]:
             raise ValueError(f"{qid}: rewritten option(s) {missing} not found in the bank; re-import first")
         old = {k: by_new[v]["old"] if v in by_new else v for k, v in q["options"].items()}
         why = [f"{k}) [{by_new[v]['trap']}] {by_new[v]['why_wrong']}" for k, v in q["options"].items() if v in by_new]
-        out.append({"id": qid, "passage excerpt": _excerpt(q["question_text"]), "old options": _fmt(old),
+        passage, stem = _split(q["question_text"])
+        out.append({"id": qid, "passage": passage, "question": stem, "old options": _fmt(old),
                     "new options": _fmt(q["options"]), "key": f"{q['correct_answer']}) {q['options'][q['correct_answer']]}",
                     "why-each-distractor-is-wrong": "\n".join(why), "status": "pending"})
     return out

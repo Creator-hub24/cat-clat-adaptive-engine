@@ -2,12 +2,12 @@
 
 Nothing in the bank was changed. Items listed here need human review.
 
-- LLM pass: partial: 8/494 solved; resume with --llm (already-solved items are skipped)
-- checked: 494
+- LLM pass: not run
+- checked: 490
 - static errors: 0
 - static warnings: 148
 - numeric mismatch: 0
-- llm solved: 8
+- llm solved: 0
 - llm errors: 0
 - llm disagreements: 0
 - llm ambiguous: 0

@@ -1,17 +1,17 @@
 {
  "summary": {
-  "checked": 494,
+  "checked": 490,
   "static_errors": 0,
   "static_warnings": 148,
   "numeric_mismatch": 0,
-  "llm_solved": 8,
+  "llm_solved": 0,
   "llm_errors": 0,
   "llm_disagreements": 0,
   "llm_ambiguous": 0,
   "flagged": 0,
   "letter_balance_flags": 1
  },
- "llm_status": "partial: 8/494 solved; resume with --llm (already-solved items are skipped)",
+ "llm_status": "not run",
  "letter_balance": [
   "CAT VARC RC: 4 items in a row keyed D (bank order)"
  ],
@@ -24,10 +24,7 @@
     "final_number": 25.0,
     "derived": "B"
    },
-   "llm": {
-    "answer": "B",
-    "ambiguous": false
-   }
+   "llm_hash": "247c919b4497601a"
   },
   "AS-QA-CQ4": {
    "topic": "CAT Quant",
@@ -37,10 +34,7 @@
     "final_number": 25000.0,
     "derived": "B"
    },
-   "llm": {
-    "answer": "B",
-    "ambiguous": false
-   }
+   "llm_hash": "3a0a6d7b93f3edec"
   },
   "AS-QA-CQ6": {
    "topic": "CAT Quant",
@@ -50,10 +44,7 @@
     "final_number": 100.0,
     "derived": "B"
    },
-   "llm": {
-    "answer": "B",
-    "ambiguous": false
-   }
+   "llm_hash": "f1019cc2cd2fc8b8"
   },
   "AS-QA-CQ7": {
    "topic": "CAT Quant",
@@ -63,10 +54,7 @@
     "final_number": 1200.0,
     "derived": null
    },
-   "llm": {
-    "answer": "C",
-    "ambiguous": false
-   }
+   "llm_hash": "d2de00d89ad58339"
   },
   "AS-QA-CQ8": {
    "topic": "CAT Quant",
@@ -75,7 +63,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "c737a9b4c7869695"
   },
   "AS-QA-CQ9": {
    "topic": "CAT Quant",
@@ -85,10 +74,7 @@
     "final_number": 5.0,
     "derived": "B"
    },
-   "llm": {
-    "answer": "B",
-    "ambiguous": false
-   }
+   "llm_hash": "07b51181d31c2971"
   },
   "AS-QA-CQ11": {
    "topic": "CAT Quant",
@@ -97,7 +83,8 @@
    "numeric": {
     "final_number": 9.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "224a2d7c6e125f34"
   },
   "AS-QA-CQ12": {
    "topic": "CAT Quant",
@@ -106,7 +93,8 @@
    "numeric": {
     "final_number": 20.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "e694e8b6b770eefa"
   },
   "AS-QA-CQ13": {
    "topic": "CAT Quant",
@@ -115,7 +103,8 @@
    "numeric": {
     "final_number": 21.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "dd3b6d37b1447f4c"
   },
   "AS-QA-CQ15": {
    "topic": "CAT Quant",
@@ -124,7 +113,8 @@
    "numeric": {
     "final_number": 58.32,
     "derived": "B"
-   }
+   },
+   "llm_hash": "4446bc093c82fdba"
   },
   "AS-QA-CQ16": {
    "topic": "CAT Quant",
@@ -134,10 +124,7 @@
     "final_number": 5.0,
     "derived": null
    },
-   "llm": {
-    "answer": "A",
-    "ambiguous": false
-   }
+   "llm_hash": "bf1f8751bc0b1247"
   },
   "AS-QA-CQ17": {
    "topic": "CAT Quant",
@@ -146,7 +133,8 @@
    "numeric": {
     "final_number": 10000.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "624ef0a6ee7b70d4"
   },
   "AS-QA-CQ18": {
    "topic": "CAT Quant",
@@ -155,7 +143,8 @@
    "numeric": {
     "final_number": 3000.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "ef42b0d5794734db"
   },
   "AS-QA-CQ20": {
    "topic": "CAT Quant",
@@ -164,7 +153,8 @@
    "numeric": {
     "final_number": 72.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "c087d2041f7f1063"
   },
   "AS-QA-CQ21": {
    "topic": "CAT Quant",
@@ -173,7 +163,8 @@
    "numeric": {
     "final_number": 144.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "2f91582a017ecad6"
   },
   "AS-QA-CQ23": {
    "topic": "CAT Quant",
@@ -182,7 +173,8 @@
    "numeric": {
     "final_number": 7.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "e8b0737ba9aa16f9"
   },
   "AS-QA-CQ25": {
    "topic": "CAT Quant",
@@ -191,7 +183,8 @@
    "numeric": {
     "final_number": 80.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "9641747a67523be5"
   },
   "AS-QA-CQ27": {
    "topic": "CAT Quant",
@@ -200,19 +193,22 @@
    "numeric": {
     "final_number": 36.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "9ed74192d20570e9"
   },
   "AS-QA-CQ29": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f1ae4f9c84fdfeaa"
   },
   "AS-QA-CQ30": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e00840e69f4ca43e"
   },
   "AS-QA-CQ32": {
    "topic": "CAT Quant",
@@ -221,7 +217,8 @@
    "numeric": {
     "final_number": 6.0,
     "derived": null
-   }
+   },
+   "llm_hash": "b44c7fd469b4d22b"
   },
   "AS-QA-CQ33": {
    "topic": "CAT Quant",
@@ -230,7 +227,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "c561154b137be7f5"
   },
   "AS-QA-CQ34": {
    "topic": "CAT Quant",
@@ -239,7 +237,8 @@
    "numeric": {
     "final_number": 512.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "3042a555fa1956b0"
   },
   "AS-QA-CQ36": {
    "topic": "CAT Quant",
@@ -248,7 +247,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6a5abc2456875559"
   },
   "AS-QA-CQ39": {
    "topic": "CAT Quant",
@@ -257,7 +257,8 @@
    "numeric": {
     "final_number": 195.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "10ade2a188375bf1"
   },
   "AS-QA-CQ40": {
    "topic": "CAT Quant",
@@ -266,7 +267,8 @@
    "numeric": {
     "final_number": 48.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "0e79f91f83a4be48"
   },
   "AS-QA-CQ41": {
    "topic": "CAT Quant",
@@ -275,7 +277,8 @@
    "numeric": {
     "final_number": 243.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "9d98bccd351715c8"
   },
   "AS-QA-CQ42": {
    "topic": "CAT Quant",
@@ -284,7 +287,8 @@
    "numeric": {
     "final_number": 2401.0,
     "derived": null
-   }
+   },
+   "llm_hash": "895a268e879ad041"
   },
   "AS-QA-CQ44": {
    "topic": "CAT Quant",
@@ -293,7 +297,8 @@
    "numeric": {
     "final_number": 10.0,
     "derived": null
-   }
+   },
+   "llm_hash": "ef351755dd0934fd"
   },
   "AS-QA-CQ46": {
    "topic": "CAT Quant",
@@ -302,13 +307,15 @@
    "numeric": {
     "final_number": 60.0,
     "derived": null
-   }
+   },
+   "llm_hash": "38468ef1b9bf8e2c"
   },
   "AS-QA-CQ47": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c637a11fc0cbd51f"
   },
   "AS-QA-CQ48": {
    "topic": "CAT Quant",
@@ -317,7 +324,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "9edc1972b0a71cf2"
   },
   "AS-QA-CQ50": {
    "topic": "CAT Quant",
@@ -326,7 +334,8 @@
    "numeric": {
     "final_number": 240.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "03cadceb2532895b"
   },
   "AS-QA-CQ51": {
    "topic": "CAT Quant",
@@ -335,7 +344,8 @@
    "numeric": {
     "final_number": 216.0,
     "derived": null
-   }
+   },
+   "llm_hash": "2b46d33888d2efa3"
   },
   "AS-QA-CQ54": {
    "topic": "CAT Quant",
@@ -344,7 +354,8 @@
    "numeric": {
     "final_number": 1296.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "e683ecc8fbbc0a50"
   },
   "AS-QA-CQ55": {
    "topic": "CAT Quant",
@@ -353,7 +364,8 @@
    "numeric": {
     "final_number": 126.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "af36d9f0c4e27e6c"
   },
   "AS-QA-CQ56": {
    "topic": "CAT Quant",
@@ -362,7 +374,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "843a8a71aa61e564"
   },
   "AS-QA-CQ57": {
    "topic": "CAT Quant",
@@ -371,7 +384,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "4602f35517d6b9e6"
   },
   "AS-QA-CQ58": {
    "topic": "CAT Quant",
@@ -380,7 +394,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "3da1bafbc82c663e"
   },
   "AS-QA-CQ60": {
    "topic": "CAT Quant",
@@ -389,7 +404,8 @@
    "numeric": {
     "final_number": 62.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "e7f6d98dcc4a55d6"
   },
   "AS-QA-CQ61": {
    "topic": "CAT Quant",
@@ -398,7 +414,8 @@
    "numeric": {
     "final_number": 76.0,
     "derived": null
-   }
+   },
+   "llm_hash": "46237fcfcbb7cb84"
   },
   "AS-QA-CQ63": {
    "topic": "CAT Quant",
@@ -407,7 +424,8 @@
    "numeric": {
     "final_number": 12.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "580e4418ed8a8ea9"
   },
   "AS-QA-CQ64": {
    "topic": "CAT Quant",
@@ -416,7 +434,8 @@
    "numeric": {
     "final_number": 1.5,
     "derived": null
-   }
+   },
+   "llm_hash": "67b44ef7f28d4f3a"
   },
   "AS-QA-CQ66": {
    "topic": "CAT Quant",
@@ -425,7 +444,8 @@
    "numeric": {
     "final_number": 12.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "7091ff4d35fe18d8"
   },
   "AS-QA-CQ69": {
    "topic": "CAT Quant",
@@ -434,7 +454,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "220b03c34b9d8a6b"
   },
   "AS-QA-CQ72": {
    "topic": "CAT Quant",
@@ -443,7 +464,8 @@
    "numeric": {
     "final_number": 10.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "e9528389160944b5"
   },
   "AS-QA-CQ73": {
    "topic": "CAT Quant",
@@ -452,7 +474,8 @@
    "numeric": {
     "final_number": 4.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "22280864aa246ea3"
   },
   "AS-QA-CQ74": {
    "topic": "CAT Quant",
@@ -461,7 +484,8 @@
    "numeric": {
     "final_number": 13.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "82d54dad168470d4"
   },
   "AS-QA-CQ77": {
    "topic": "CAT Quant",
@@ -470,7 +494,8 @@
    "numeric": {
     "final_number": 12.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "2d825a4bac0fdc19"
   },
   "AS-QA-CQ78": {
    "topic": "CAT Quant",
@@ -479,7 +504,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "89821ced7cacbc23"
   },
   "AS-QA-CQ81": {
    "topic": "CAT Quant",
@@ -488,7 +514,8 @@
    "numeric": {
     "final_number": 16.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "ff4770adf4f7456c"
   },
   "AS-QA-CQ83": {
    "topic": "CAT Quant",
@@ -497,7 +524,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8afd75f3ea8b86e1"
   },
   "AS-QA-CQ85": {
    "topic": "CAT Quant",
@@ -506,7 +534,8 @@
    "numeric": {
     "final_number": 15.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "985037b85cfe5869"
   },
   "AS-QA-CQ87": {
    "topic": "CAT Quant",
@@ -515,7 +544,8 @@
    "numeric": {
     "final_number": 15.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "1440fc8df49aaaf3"
   },
   "AS-QA-CQ88": {
    "topic": "CAT Quant",
@@ -524,7 +554,8 @@
    "numeric": {
     "final_number": 0.8,
     "derived": null
-   }
+   },
+   "llm_hash": "0605e7db936fc3fc"
   },
   "AS-QA-CQ89": {
    "topic": "CAT Quant",
@@ -533,16 +564,8 @@
    "numeric": {
     "final_number": 1500.0,
     "derived": null
-   }
-  },
-  "AS-QA-CQ92": {
-   "topic": "CAT Quant",
-   "key": "C",
-   "static": [],
-   "numeric": {
-    "final_number": 5.0,
-    "derived": "C"
-   }
+   },
+   "llm_hash": "4f78628447d30d5b"
   },
   "AS-QA-CQ93": {
    "topic": "CAT Quant",
@@ -551,7 +574,8 @@
    "numeric": {
     "final_number": 10.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6117d86ce266c85c"
   },
   "AS-QA-CQ94": {
    "topic": "CAT Quant",
@@ -560,7 +584,8 @@
    "numeric": {
     "final_number": 9.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "26904af86981cd16"
   },
   "AS-QA-CQ96": {
    "topic": "CAT Quant",
@@ -569,7 +594,8 @@
    "numeric": {
     "final_number": 900.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "84f1a786f4437135"
   },
   "AS-QA-CQ97": {
    "topic": "CAT Quant",
@@ -578,16 +604,8 @@
    "numeric": {
     "final_number": 50.0,
     "derived": "C"
-   }
-  },
-  "AS-QA-CQ100": {
-   "topic": "CAT Quant",
-   "key": "D",
-   "static": [],
-   "numeric": {
-    "final_number": 6.0,
-    "derived": null
-   }
+   },
+   "llm_hash": "5e19c9bd9c92d4ee"
   },
   "AS-QA-CQ101": {
    "topic": "CAT Quant",
@@ -596,7 +614,8 @@
    "numeric": {
     "final_number": 16.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "397223e7527f66dd"
   },
   "AS-QA-CQ103": {
    "topic": "CAT Quant",
@@ -605,7 +624,8 @@
    "numeric": {
     "final_number": 93.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "611a8bd199fc5500"
   },
   "AS-QA-CQ104": {
    "topic": "CAT Quant",
@@ -614,7 +634,8 @@
    "numeric": {
     "final_number": 6.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "8ac066197c53f3f0"
   },
   "AS-QA-CQ105": {
    "topic": "CAT Quant",
@@ -623,7 +644,8 @@
    "numeric": {
     "final_number": 4.8,
     "derived": "D"
-   }
+   },
+   "llm_hash": "e1dbb1af24040a77"
   },
   "AS-QA-CQ106": {
    "topic": "CAT Quant",
@@ -632,7 +654,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "61f9074a0f080461"
   },
   "AS-QA-CQ108": {
    "topic": "CAT Quant",
@@ -641,7 +664,8 @@
    "numeric": {
     "final_number": 54.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "c89246537e97c2b5"
   },
   "AS-QA-CQ109": {
    "topic": "CAT Quant",
@@ -650,7 +674,8 @@
    "numeric": {
     "final_number": 49.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "35068842c056c6a5"
   },
   "AS-QA-CQ111": {
    "topic": "CAT Quant",
@@ -659,7 +684,8 @@
    "numeric": {
     "final_number": 81.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "8378efd7d9d4c77c"
   },
   "AS-QA-CQ112": {
    "topic": "CAT Quant",
@@ -668,7 +694,8 @@
    "numeric": {
     "final_number": 23.0,
     "derived": null
-   }
+   },
+   "llm_hash": "c7515f335fed8de8"
   },
   "AS-QA-CQ113": {
    "topic": "CAT Quant",
@@ -677,7 +704,8 @@
    "numeric": {
     "final_number": 37.5,
     "derived": "D"
-   }
+   },
+   "llm_hash": "e04a5268fba51dd3"
   },
   "AS-QA-CQ114": {
    "topic": "CAT Quant",
@@ -686,7 +714,8 @@
    "numeric": {
     "final_number": 190.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "682ac3244c99f36a"
   },
   "AS-QA-CQ116": {
    "topic": "CAT Quant",
@@ -695,7 +724,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "19979232e516f761"
   },
   "AS-QA-CQ117": {
    "topic": "CAT Quant",
@@ -704,7 +734,8 @@
    "numeric": {
     "final_number": 8000.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "c6dd40ed67b345ad"
   },
   "AS-QA-CQ120": {
    "topic": "CAT Quant",
@@ -713,7 +744,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "d053ecdaed4bfb65"
   },
   "AS-QA-CQ121": {
    "topic": "CAT Quant",
@@ -722,7 +754,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8011dcac7b666f8e"
   },
   "AS-QA-CQ122": {
    "topic": "CAT Quant",
@@ -731,7 +764,8 @@
    "numeric": {
     "final_number": 10.0,
     "derived": null
-   }
+   },
+   "llm_hash": "b1d972f7cea250c9"
   },
   "AS-QA-CQ126": {
    "topic": "CAT Quant",
@@ -740,7 +774,8 @@
    "numeric": {
     "final_number": 4.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "cd057ac024dfe3e6"
   },
   "AS-QA-CQ128": {
    "topic": "CAT Quant",
@@ -749,7 +784,8 @@
    "numeric": {
     "final_number": 105.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8707bb459b468e00"
   },
   "AS-QA-CQ131": {
    "topic": "CAT Quant",
@@ -758,7 +794,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": null
-   }
+   },
+   "llm_hash": "70c961534b64cf7b"
   },
   "AS-QA-CQ133": {
    "topic": "CAT Quant",
@@ -767,7 +804,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "917cd65b2f257884"
   },
   "AS-QA-CQ134": {
    "topic": "CAT Quant",
@@ -776,7 +814,8 @@
    "numeric": {
     "final_number": 25.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "ce347719b9434104"
   },
   "AS-QA-CQ136": {
    "topic": "CAT Quant",
@@ -785,7 +824,8 @@
    "numeric": {
     "final_number": 60.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "59341543f4efe8ef"
   },
   "AS-QA-CQ138": {
    "topic": "CAT Quant",
@@ -794,7 +834,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "0b5922e031284ef8"
   },
   "AS-QA-CQ139": {
    "topic": "CAT Quant",
@@ -803,13 +844,15 @@
    "numeric": {
     "final_number": 6.0,
     "derived": null
-   }
+   },
+   "llm_hash": "a81f11f72b1a88d2"
   },
   "AS-QA-CQ141": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3814e30d7a01284f"
   },
   "AS-QA-CQ144": {
    "topic": "CAT Quant",
@@ -818,7 +861,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "326c869f2b88955f"
   },
   "AS-QA-CQ145": {
    "topic": "CAT Quant",
@@ -827,7 +871,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "183375ffe159aea2"
   },
   "AS-QA-CQ146": {
    "topic": "CAT Quant",
@@ -836,7 +881,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "2a11ff31da4c6f64"
   },
   "AS-QA-CQ148": {
    "topic": "CAT Quant",
@@ -845,19 +891,22 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6f31e39a64786182"
   },
   "AS-QA-CQ154": {
    "topic": "CAT Quant",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "85cf64213a660073"
   },
   "AS-QA-CQ155": {
    "topic": "CAT Quant",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c39c20b78c311bf8"
   },
   "AS-QA-CQ157": {
    "topic": "CAT Quant",
@@ -866,7 +915,8 @@
    "numeric": {
     "final_number": 2880.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "81510c409f132c99"
   },
   "AS-QA-CQ158": {
    "topic": "CAT Quant",
@@ -875,7 +925,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "3cee43efb6efe8fa"
   },
   "AS-QA-CQ159": {
    "topic": "CAT Quant",
@@ -884,7 +935,8 @@
    "numeric": {
     "final_number": 9.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8ab3e0c870f58b4d"
   },
   "AS-QA-M1-QA-02": {
    "topic": "CAT Quant",
@@ -893,7 +945,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "c71968b1ec7386b1"
   },
   "AS-QA-M1-QA-05": {
    "topic": "CAT Quant",
@@ -902,7 +955,8 @@
    "numeric": {
     "final_number": 30000.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "c06970ef753fffad"
   },
   "AS-QA-M1-QA-07": {
    "topic": "CAT Quant",
@@ -911,7 +965,8 @@
    "numeric": {
     "final_number": 17.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "a27b382bba93b848"
   },
   "AS-QA-M1-QA-08": {
    "topic": "CAT Quant",
@@ -920,7 +975,8 @@
    "numeric": {
     "final_number": 20.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "7c83d0e7b0d0b845"
   },
   "AS-QA-M1-QA-11": {
    "topic": "CAT Quant",
@@ -929,7 +985,8 @@
    "numeric": {
     "final_number": 16.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "d35b35250a77eda8"
   },
   "AS-QA-M1-QA-12": {
    "topic": "CAT Quant",
@@ -938,7 +995,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": null
-   }
+   },
+   "llm_hash": "0148e53056a62f7a"
   },
   "AS-QA-M1-QA-14": {
    "topic": "CAT Quant",
@@ -947,16 +1005,8 @@
    "numeric": {
     "final_number": 43.0,
     "derived": "B"
-   }
-  },
-  "AS-QA-M1-QA-15": {
-   "topic": "CAT Quant",
-   "key": "B",
-   "static": [],
-   "numeric": {
-    "final_number": 10.0,
-    "derived": null
-   }
+   },
+   "llm_hash": "71fd4d5f33b729ba"
   },
   "AS-QA-M1-QA-16": {
    "topic": "CAT Quant",
@@ -965,7 +1015,8 @@
    "numeric": {
     "final_number": 87.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "d9bcaed2d521fed7"
   },
   "AS-QA-M1-QA-17": {
    "topic": "CAT Quant",
@@ -974,7 +1025,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "cca5dee0121bc252"
   },
   "AS-QA-M1-QA-18": {
    "topic": "CAT Quant",
@@ -983,7 +1035,8 @@
    "numeric": {
     "final_number": 54.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "ed633889b9e9ad91"
   },
   "AS-QA-M1-QA-19": {
    "topic": "CAT Quant",
@@ -992,7 +1045,8 @@
    "numeric": {
     "final_number": 420.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "b6668d668b587e62"
   },
   "AS-QA-M1-QA-21": {
    "topic": "CAT Quant",
@@ -1001,7 +1055,8 @@
    "numeric": {
     "final_number": 84.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "afd7ed8edc1d674f"
   },
   "AS-QA-M1-QA-22": {
    "topic": "CAT Quant",
@@ -1010,7 +1065,8 @@
    "numeric": {
     "final_number": 23.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6b0bb52bdc0fe028"
   },
   "AS-QA-M2-QA-01": {
    "topic": "CAT Quant",
@@ -1019,7 +1075,8 @@
    "numeric": {
     "final_number": 26.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "ee327c01a52169a6"
   },
   "AS-QA-M2-QA-03": {
    "topic": "CAT Quant",
@@ -1028,7 +1085,8 @@
    "numeric": {
     "final_number": 9.6,
     "derived": "C"
-   }
+   },
+   "llm_hash": "8f1d0cff47382cab"
   },
   "AS-QA-M2-QA-05": {
    "topic": "CAT Quant",
@@ -1037,7 +1095,8 @@
    "numeric": {
     "final_number": 20.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "394fed1916c3fe71"
   },
   "AS-QA-M2-QA-06": {
    "topic": "CAT Quant",
@@ -1046,7 +1105,8 @@
    "numeric": {
     "final_number": 2400.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "67b2f409350a5bd5"
   },
   "AS-QA-M2-QA-07": {
    "topic": "CAT Quant",
@@ -1055,7 +1115,8 @@
    "numeric": {
     "final_number": 1.5,
     "derived": "D"
-   }
+   },
+   "llm_hash": "b62d6a121256278d"
   },
   "AS-QA-M2-QA-09": {
    "topic": "CAT Quant",
@@ -1064,7 +1125,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "252f5c12037e564e"
   },
   "AS-QA-M2-QA-11": {
    "topic": "CAT Quant",
@@ -1074,10 +1136,7 @@
     "final_number": 52.0,
     "derived": null
    },
-   "llm": {
-    "answer": "B",
-    "ambiguous": false
-   }
+   "llm_hash": "a742435d85b5b7ba"
   },
   "AS-QA-M2-QA-14": {
    "topic": "CAT Quant",
@@ -1086,7 +1145,8 @@
    "numeric": {
     "final_number": 9.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "57839afba2dd0e5b"
   },
   "AS-QA-M2-QA-15": {
    "topic": "CAT Quant",
@@ -1095,7 +1155,8 @@
    "numeric": {
     "final_number": 12.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "bf243e553cc6708b"
   },
   "AS-QA-M2-QA-16": {
    "topic": "CAT Quant",
@@ -1104,7 +1165,8 @@
    "numeric": {
     "final_number": 100.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "2a3df49d6a4a4aab"
   },
   "AS-QA-M2-QA-18": {
    "topic": "CAT Quant",
@@ -1113,7 +1175,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "2ad8e5fe1c2fd523"
   },
   "AS-QA-M2-QA-20": {
    "topic": "CAT Quant",
@@ -1122,7 +1185,8 @@
    "numeric": {
     "final_number": 150.0,
     "derived": null
-   }
+   },
+   "llm_hash": "9a66b219336eb1af"
   },
   "AS-QA-M2-QA-21": {
    "topic": "CAT Quant",
@@ -1131,7 +1195,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "7ed49504d942fdbb"
   },
   "AS-QA-M2-QA-22": {
    "topic": "CAT Quant",
@@ -1140,7 +1205,8 @@
    "numeric": {
     "final_number": 1200.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "0c06150180b2dedf"
   },
   "AS-QA-M3-QA-01": {
    "topic": "CAT Quant",
@@ -1149,7 +1215,8 @@
    "numeric": {
     "final_number": 12.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "217fb7fe51865a68"
   },
   "AS-QA-M3-QA-02": {
    "topic": "CAT Quant",
@@ -1158,7 +1225,8 @@
    "numeric": {
     "final_number": 29400.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "ef5087e503eb4685"
   },
   "AS-QA-M3-QA-04": {
    "topic": "CAT Quant",
@@ -1167,7 +1235,8 @@
    "numeric": {
     "final_number": 1.5,
     "derived": "C"
-   }
+   },
+   "llm_hash": "14ba2607949ef88b"
   },
   "AS-QA-M3-QA-06": {
    "topic": "CAT Quant",
@@ -1176,7 +1245,8 @@
    "numeric": {
     "final_number": 72.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "abce6e2621f3ffe1"
   },
   "AS-QA-M3-QA-07": {
    "topic": "CAT Quant",
@@ -1185,7 +1255,8 @@
    "numeric": {
     "final_number": 2109.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "9b0963d807ff25b4"
   },
   "AS-QA-M3-QA-08": {
    "topic": "CAT Quant",
@@ -1194,7 +1265,8 @@
    "numeric": {
     "final_number": 13.0,
     "derived": null
-   }
+   },
+   "llm_hash": "4c2e384292df215c"
   },
   "AS-QA-M3-QA-09": {
    "topic": "CAT Quant",
@@ -1204,10 +1276,7 @@
     "final_number": 13.0,
     "derived": "A"
    },
-   "llm": {
-    "answer": "A",
-    "ambiguous": false
-   }
+   "llm_hash": "2a2dfdf23d59f7e6"
   },
   "AS-QA-M3-QA-12": {
    "topic": "CAT Quant",
@@ -1216,7 +1285,8 @@
    "numeric": {
     "final_number": 2080.0,
     "derived": null
-   }
+   },
+   "llm_hash": "cdc3870957613431"
   },
   "AS-QA-M3-QA-13": {
    "topic": "CAT Quant",
@@ -1225,7 +1295,8 @@
    "numeric": {
     "final_number": 29.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "90660dd7ac1e80e4"
   },
   "AS-QA-M3-QA-15": {
    "topic": "CAT Quant",
@@ -1234,7 +1305,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "9d97a33c3e6d6fa9"
   },
   "AS-QA-M3-QA-16": {
    "topic": "CAT Quant",
@@ -1243,13 +1315,15 @@
    "numeric": {
     "final_number": 15.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "18e31b0ee431bb10"
   },
   "AS-QA-M3-QA-17": {
    "topic": "CAT Quant",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e0cf5c12a7141f54"
   },
   "AS-QA-M3-QA-19": {
    "topic": "CAT Quant",
@@ -1258,7 +1332,8 @@
    "numeric": {
     "final_number": 78.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "37bf9e511efb9f38"
   },
   "AS-QA-M3-QA-22": {
    "topic": "CAT Quant",
@@ -1267,7 +1342,8 @@
    "numeric": {
     "final_number": 7.0,
     "derived": null
-   }
+   },
+   "llm_hash": "443d7c1e90a64fbb"
   },
   "AS-QA-M4-QA-02": {
    "topic": "CAT Quant",
@@ -1276,7 +1352,8 @@
    "numeric": {
     "final_number": 22.0,
     "derived": null
-   }
+   },
+   "llm_hash": "368b340f079cd21c"
   },
   "AS-QA-M4-QA-04": {
    "topic": "CAT Quant",
@@ -1285,16 +1362,8 @@
    "numeric": {
     "final_number": 58.0,
     "derived": null
-   }
-  },
-  "AS-QA-M4-QA-06": {
-   "topic": "CAT Quant",
-   "key": "A",
-   "static": [],
-   "numeric": {
-    "final_number": 10000.0,
-    "derived": "A"
-   }
+   },
+   "llm_hash": "1bb50660e4dbe358"
   },
   "AS-QA-M4-QA-07": {
    "topic": "CAT Quant",
@@ -1303,7 +1372,8 @@
    "numeric": {
     "final_number": 85000.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "3e4c5aa367459ead"
   },
   "AS-QA-M4-QA-09": {
    "topic": "CAT Quant",
@@ -1312,7 +1382,8 @@
    "numeric": {
     "final_number": 123.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "e3143a0d77147ae5"
   },
   "AS-QA-M4-QA-10": {
    "topic": "CAT Quant",
@@ -1321,7 +1392,8 @@
    "numeric": {
     "final_number": 106.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "c9641881a61bb8c6"
   },
   "AS-QA-M4-QA-11": {
    "topic": "CAT Quant",
@@ -1330,7 +1402,8 @@
    "numeric": {
     "final_number": 6.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "49250ef160d29742"
   },
   "AS-QA-M4-QA-13": {
    "topic": "CAT Quant",
@@ -1339,7 +1412,8 @@
    "numeric": {
     "final_number": 366.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "3cad06f9c8d99fda"
   },
   "AS-QA-M4-QA-14": {
    "topic": "CAT Quant",
@@ -1348,7 +1422,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "03fb95c23f1a8e15"
   },
   "AS-QA-M4-QA-15": {
    "topic": "CAT Quant",
@@ -1357,7 +1432,8 @@
    "numeric": {
     "final_number": 45.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "f02baaea99fe9f3a"
   },
   "AS-QA-M4-QA-18": {
    "topic": "CAT Quant",
@@ -1366,7 +1442,8 @@
    "numeric": {
     "final_number": 343.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "236eb52b0f1e0017"
   },
   "AS-QA-M4-QA-19": {
    "topic": "CAT Quant",
@@ -1375,7 +1452,8 @@
    "numeric": {
     "final_number": 401.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "6da297267841cccd"
   },
   "AS-QA-M4-QA-20": {
    "topic": "CAT Quant",
@@ -1384,7 +1462,8 @@
    "numeric": {
     "final_number": 900.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "ddb78436ded5478f"
   },
   "AS-QA-M4-QA-21": {
    "topic": "CAT Quant",
@@ -1393,7 +1472,8 @@
    "numeric": {
     "final_number": 7.0,
     "derived": null
-   }
+   },
+   "llm_hash": "116946ebad9b1196"
   },
   "AS-QA-M5-QA-01": {
    "topic": "CAT Quant",
@@ -1402,7 +1482,8 @@
    "numeric": {
     "final_number": 60000.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "813f629214977d6e"
   },
   "AS-QA-M5-QA-02": {
    "topic": "CAT Quant",
@@ -1411,7 +1492,8 @@
    "numeric": {
     "final_number": 2000.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "02e39f495f801422"
   },
   "AS-QA-M5-QA-04": {
    "topic": "CAT Quant",
@@ -1420,7 +1502,8 @@
    "numeric": {
     "final_number": 45.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "18d83b086cd592d3"
   },
   "AS-QA-M5-QA-05": {
    "topic": "CAT Quant",
@@ -1429,7 +1512,8 @@
    "numeric": {
     "final_number": 14.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "56af6308f65c3bdd"
   },
   "AS-QA-M5-QA-07": {
    "topic": "CAT Quant",
@@ -1438,7 +1522,8 @@
    "numeric": {
     "final_number": 50000.0,
     "derived": "A"
-   }
+   },
+   "llm_hash": "b73b784ede734b18"
   },
   "AS-QA-M5-QA-08": {
    "topic": "CAT Quant",
@@ -1447,7 +1532,8 @@
    "numeric": {
     "final_number": 6.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "a8e8e8c64b6dfcc5"
   },
   "AS-QA-M5-QA-10": {
    "topic": "CAT Quant",
@@ -1456,7 +1542,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "fed6b29896ecd9e4"
   },
   "AS-QA-M5-QA-13": {
    "topic": "CAT Quant",
@@ -1465,7 +1552,8 @@
    "numeric": {
     "final_number": 27.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "333c68124b3be1a1"
   },
   "AS-QA-M5-QA-14": {
    "topic": "CAT Quant",
@@ -1474,7 +1562,8 @@
    "numeric": {
     "final_number": 11.0,
     "derived": null
-   }
+   },
+   "llm_hash": "b247f2e23c119e80"
   },
   "AS-QA-M5-QA-16": {
    "topic": "CAT Quant",
@@ -1483,7 +1572,8 @@
    "numeric": {
     "final_number": 148.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "615dd00999a058d4"
   },
   "AS-QA-M5-QA-17": {
    "topic": "CAT Quant",
@@ -1492,7 +1582,8 @@
    "numeric": {
     "final_number": 8.0,
     "derived": "D"
-   }
+   },
+   "llm_hash": "b08629baf939429c"
   },
   "AS-QA-M5-QA-18": {
    "topic": "CAT Quant",
@@ -1501,7 +1592,8 @@
    "numeric": {
     "final_number": 2772.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "b7e8d4cf1443d9d6"
   },
   "AS-QA-M5-QA-19": {
    "topic": "CAT Quant",
@@ -1510,7 +1602,8 @@
    "numeric": {
     "final_number": 729.0,
     "derived": null
-   }
+   },
+   "llm_hash": "db63718c15c7b167"
   },
   "AS-QA-M5-QA-22": {
    "topic": "CAT Quant",
@@ -1519,7 +1612,8 @@
    "numeric": {
     "final_number": 97.0,
     "derived": null
-   }
+   },
+   "llm_hash": "f0e148bf5285b6c9"
   },
   "AS-DI-CD1": {
    "topic": "CAT DILR",
@@ -1527,7 +1621,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8cfd7d839209bf16"
   },
   "AS-DI-CD2": {
    "topic": "CAT DILR",
@@ -1535,7 +1630,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "fd06369d6db3665f"
   },
   "AS-DI-CD4": {
    "topic": "CAT DILR",
@@ -1543,7 +1639,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0f85f8313ec67fd2"
   },
   "AS-DI-CD5": {
    "topic": "CAT DILR",
@@ -1551,7 +1648,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "30d98858a99605b2"
   },
   "AS-DI-CD7": {
    "topic": "CAT DILR",
@@ -1562,7 +1660,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "fd0e680f6cc4184a"
   },
   "AS-DI-CD8": {
    "topic": "CAT DILR",
@@ -1573,7 +1672,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": "B"
-   }
+   },
+   "llm_hash": "510db382a7aa61d5"
   },
   "AS-DI-CD9": {
    "topic": "CAT DILR",
@@ -1584,7 +1684,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "a077c4f25b213967"
   },
   "AS-DI-CD13": {
    "topic": "CAT DILR",
@@ -1595,7 +1696,8 @@
    "numeric": {
     "final_number": 40.0,
     "derived": null
-   }
+   },
+   "llm_hash": "103137e43c59caf9"
   },
   "AS-DI-CD14": {
    "topic": "CAT DILR",
@@ -1606,7 +1708,8 @@
    "numeric": {
     "final_number": 40.0,
     "derived": null
-   }
+   },
+   "llm_hash": "cd2b75083ab106a6"
   },
   "AS-DI-CD15": {
    "topic": "CAT DILR",
@@ -1617,7 +1720,8 @@
    "numeric": {
     "final_number": 33.33,
     "derived": null
-   }
+   },
+   "llm_hash": "053d2745381efb15"
   },
   "AS-DI-CD16": {
    "topic": "CAT DILR",
@@ -1628,7 +1732,8 @@
    "numeric": {
     "final_number": 18.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6b0fc0f030560458"
   },
   "AS-DI-CD19": {
    "topic": "CAT DILR",
@@ -1636,7 +1741,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "46d2747a8cd65c0d"
   },
   "AS-DI-CD20": {
    "topic": "CAT DILR",
@@ -1644,7 +1750,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9c297285212ba5cd"
   },
   "AS-DI-CD22": {
    "topic": "CAT DILR",
@@ -1655,7 +1762,8 @@
    "numeric": {
     "final_number": 1.0,
     "derived": null
-   }
+   },
+   "llm_hash": "72812bb98dc19b1f"
   },
   "AS-DI-CD24": {
    "topic": "CAT DILR",
@@ -1666,7 +1774,8 @@
    "numeric": {
     "final_number": 6.0,
     "derived": null
-   }
+   },
+   "llm_hash": "806edb2e989c3d46"
   },
   "AS-DI-CD27": {
    "topic": "CAT DILR",
@@ -1677,7 +1786,8 @@
    "numeric": {
     "final_number": 7392.0,
     "derived": null
-   }
+   },
+   "llm_hash": "21d513d909cba925"
   },
   "AS-DI-CD29": {
    "topic": "CAT DILR",
@@ -1688,7 +1798,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "9b8a2c479d716296"
   },
   "AS-DI-CD30": {
    "topic": "CAT DILR",
@@ -1699,7 +1810,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "72273c23165fbe7f"
   },
   "AS-DI-CD31": {
    "topic": "CAT DILR",
@@ -1710,7 +1822,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "3c3c90b03434df7b"
   },
   "AS-DI-CD32": {
    "topic": "CAT DILR",
@@ -1721,7 +1834,8 @@
    "numeric": {
     "final_number": 3.0,
     "derived": null
-   }
+   },
+   "llm_hash": "aa1d371927d64b28"
   },
   "AS-DI-CD33": {
    "topic": "CAT DILR",
@@ -1732,7 +1846,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "7c4f9b77104a1990"
   },
   "AS-DI-CD35": {
    "topic": "CAT DILR",
@@ -1743,7 +1858,8 @@
    "numeric": {
     "final_number": 5.0,
     "derived": null
-   }
+   },
+   "llm_hash": "f634c6fe42780c33"
   },
   "AS-DI-DS1-CIRCULAR1-02": {
    "topic": "CAT DILR",
@@ -1751,7 +1867,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e6c72e01ff221462"
   },
   "AS-DI-DS1-CIRCULAR1-03": {
    "topic": "CAT DILR",
@@ -1759,7 +1876,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e27af03d27ee043c"
   },
   "AS-DI-DS1-CIRCULAR1-04": {
    "topic": "CAT DILR",
@@ -1767,7 +1885,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bd05651d77ceeebb"
   },
   "AS-DI-DS1-LINEAR2-07": {
    "topic": "CAT DILR",
@@ -1775,7 +1894,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "40f2209de83da2bb"
   },
   "AS-DI-DS1-LINEAR2-08": {
    "topic": "CAT DILR",
@@ -1783,7 +1903,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "66701e8dc8458e1d"
   },
   "AS-DI-DS1-TOURN3-12": {
    "topic": "CAT DILR",
@@ -1791,7 +1912,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "72095eb10aebd760"
   },
   "AS-DI-DS1-TABLE4-17": {
    "topic": "CAT DILR",
@@ -1802,7 +1924,8 @@
    "numeric": {
     "final_number": 65.0,
     "derived": null
-   }
+   },
+   "llm_hash": "6da942dfacc4f1c1"
   },
   "AS-DI-DS1-RANK5-19": {
    "topic": "CAT DILR",
@@ -1810,7 +1933,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "37c6bc5af6c43ae8"
   },
   "AS-DI-DS1-RANK5-21": {
    "topic": "CAT DILR",
@@ -1818,7 +1942,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "756782dbf836e625"
   },
   "AS-DI-DS2-TOURN1-01": {
    "topic": "CAT DILR",
@@ -1826,7 +1951,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "32308f2f2291a996"
   },
   "AS-DI-DS2-TOURN1-04": {
    "topic": "CAT DILR",
@@ -1834,7 +1960,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6aa31258308115a1"
   },
   "AS-DI-DS2-TABLE2-10": {
    "topic": "CAT DILR",
@@ -1845,7 +1972,8 @@
    "numeric": {
     "final_number": 50.0,
     "derived": null
-   }
+   },
+   "llm_hash": "ce2cbe4d86b352dc"
   },
   "AS-DI-DS2-LINEAR3-12": {
    "topic": "CAT DILR",
@@ -1853,7 +1981,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "48c477c60f98ee50"
   },
   "AS-DI-DS2-LINEAR3-13": {
    "topic": "CAT DILR",
@@ -1861,7 +1990,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c1cdc28b2a69c9c8"
   },
   "AS-DI-DS2-CIRCULAR4-15": {
    "topic": "CAT DILR",
@@ -1869,7 +1999,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b0d7fb97457eda8a"
   },
   "AS-DI-DS2-GROUP5-19": {
    "topic": "CAT DILR",
@@ -1877,7 +2008,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b19b8b709fda0f2b"
   },
   "AS-DI-DS2-GROUP5-20": {
    "topic": "CAT DILR",
@@ -1885,7 +2017,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a0cc119f3cd7ce51"
   },
   "AS-DI-DS2-GROUP5-21": {
    "topic": "CAT DILR",
@@ -1893,7 +2026,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b6d5b01550ce8aff"
   },
   "AS-DI-M1-LINEAR1-02": {
    "topic": "CAT DILR",
@@ -1901,7 +2035,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9413534d998f6558"
   },
   "AS-DI-M1-LINEAR1-05": {
    "topic": "CAT DILR",
@@ -1909,7 +2044,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "32dce9650bce78c4"
   },
   "AS-DI-M1-TOURN2-07": {
    "topic": "CAT DILR",
@@ -1917,7 +2053,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "37162a9093cdb0c1"
   },
   "AS-DI-M1-TOURN2-08": {
    "topic": "CAT DILR",
@@ -1925,7 +2062,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e2dfbd837dbc556d"
   },
   "AS-DI-M1-CIRCULAR3-14": {
    "topic": "CAT DILR",
@@ -1933,7 +2071,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "dfe1b77e8bfbcea0"
   },
   "AS-DI-M1-TABLE4-17": {
    "topic": "CAT DILR",
@@ -1944,7 +2083,8 @@
    "numeric": {
     "final_number": 20.0,
     "derived": null
-   }
+   },
+   "llm_hash": "7055258e2b18622e"
   },
   "AS-DI-M2-CIRCULAR1-01": {
    "topic": "CAT DILR",
@@ -1952,7 +2092,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3d0c8dad08ca6698"
   },
   "AS-DI-M2-CIRCULAR1-04": {
    "topic": "CAT DILR",
@@ -1960,7 +2101,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c2cca375eea442c6"
   },
   "AS-DI-M2-LINEAR3-11": {
    "topic": "CAT DILR",
@@ -1968,7 +2110,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a6c8040ab0eeb4a6"
   },
   "AS-DI-M2-LINEAR3-13": {
    "topic": "CAT DILR",
@@ -1976,7 +2119,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1862aec1a0fca117"
   },
   "AS-DI-M2-LINEAR3-14": {
    "topic": "CAT DILR",
@@ -1984,7 +2128,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "dc6b6073ba5968f7"
   },
   "AS-DI-M2-TOURN4-18": {
    "topic": "CAT DILR",
@@ -1992,7 +2137,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0a4b4d9a88bd3ce4"
   },
   "AS-DI-M3-TOURN1-01": {
    "topic": "CAT DILR",
@@ -2000,7 +2146,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1feddc49293819b4"
   },
   "AS-DI-M3-TOURN1-05": {
    "topic": "CAT DILR",
@@ -2008,7 +2155,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9a76b886d905d9c9"
   },
   "AS-DI-M3-LINEAR2-08": {
    "topic": "CAT DILR",
@@ -2016,7 +2164,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a0162f8cd258eef7"
   },
   "AS-DI-M3-LINEAR2-09": {
    "topic": "CAT DILR",
@@ -2024,7 +2173,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b0a8ca51aee323ad"
   },
   "AS-DI-M3-CIRCULAR3-12": {
    "topic": "CAT DILR",
@@ -2032,7 +2182,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7b6baadc4b4eb406"
   },
   "AS-DI-M3-GROUP4-15": {
    "topic": "CAT DILR",
@@ -2040,7 +2191,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a1feb5ab81b30f3f"
   },
   "AS-DI-M3-GROUP4-16": {
    "topic": "CAT DILR",
@@ -2048,7 +2200,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "655a17401be075d7"
   },
   "AS-DI-M3-GROUP4-17": {
    "topic": "CAT DILR",
@@ -2056,7 +2209,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "168c70dd2f3848bc"
   },
   "AS-DI-M3-TABLE5-22": {
    "topic": "CAT DILR",
@@ -2067,7 +2221,8 @@
    "numeric": {
     "final_number": 20.0,
     "derived": null
-   }
+   },
+   "llm_hash": "682c7ee29f177301"
   },
   "AS-DI-M4-TABLE1-02": {
    "topic": "CAT DILR",
@@ -2078,7 +2233,8 @@
    "numeric": {
     "final_number": 50.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8cd40a7fc9d72525"
   },
   "AS-DI-M4-CIRCULAR2-09": {
    "topic": "CAT DILR",
@@ -2086,7 +2242,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9c74659d4ab2804c"
   },
   "AS-DI-M4-LINEAR3-12": {
    "topic": "CAT DILR",
@@ -2094,7 +2251,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7f59bcd0a4f4ae2d"
   },
   "AS-DI-M4-LINEAR3-14": {
    "topic": "CAT DILR",
@@ -2102,7 +2260,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a898431eb1006450"
   },
   "AS-DI-M4-TOURN4-15": {
    "topic": "CAT DILR",
@@ -2110,7 +2269,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7ca9731c7aa98476"
   },
   "AS-DI-M5-LINEAR1-01": {
    "topic": "CAT DILR",
@@ -2118,7 +2278,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a1ffefb7fe5b4fdf"
   },
   "AS-DI-M5-LINEAR1-03": {
    "topic": "CAT DILR",
@@ -2126,7 +2287,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c9a46edba04b3cf2"
   },
   "AS-DI-M5-TOURN2-06": {
    "topic": "CAT DILR",
@@ -2134,7 +2296,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0ae66acbea99a29e"
   },
   "AS-DI-M5-CIRCULAR3-12": {
    "topic": "CAT DILR",
@@ -2142,7 +2305,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2a823b57f5d5d2ac"
   },
   "AS-DI-M5-CIRCULAR3-13": {
    "topic": "CAT DILR",
@@ -2150,7 +2314,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d15515540db60552"
   },
   "AS-DI-M5-TABLE4-18": {
    "topic": "CAT DILR",
@@ -2161,7 +2326,8 @@
    "numeric": {
     "final_number": 80.0,
     "derived": null
-   }
+   },
+   "llm_hash": "e733faf87e9a2fda"
   },
   "AS-DI-M5-RANK5-19": {
    "topic": "CAT DILR",
@@ -2169,7 +2335,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "be8fe33892ab57a2"
   },
   "AS-DI-M5-RANK5-20": {
    "topic": "CAT DILR",
@@ -2177,7 +2344,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "541164223c4b9cfe"
   },
   "AS-DI-M5-RANK5-22": {
    "topic": "CAT DILR",
@@ -2185,7 +2353,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6f98b128bf5c2a12"
   },
   "AS-DI-DP-LINEAR1-01": {
    "topic": "CAT DILR",
@@ -2193,7 +2362,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0bcc3ca31c403e03"
   },
   "AS-DI-DP-LINEAR1-03": {
    "topic": "CAT DILR",
@@ -2201,7 +2371,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0df87f36e4f8c128"
   },
   "AS-DI-DP-CIRCULAR2-06": {
    "topic": "CAT DILR",
@@ -2209,7 +2380,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6f977de29eaaaf7d"
   },
   "AS-DI-DP-TOURN3-11": {
    "topic": "CAT DILR",
@@ -2217,7 +2389,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7e469b7e495e0cb3"
   },
   "AS-DI-DP-TABLE4-18": {
    "topic": "CAT DILR",
@@ -2228,7 +2401,8 @@
    "numeric": {
     "final_number": 15.0,
     "derived": null
-   }
+   },
+   "llm_hash": "b89c130357e02934"
   },
   "AS-DI-DP-LINEAR6-26": {
    "topic": "CAT DILR",
@@ -2236,7 +2410,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a4daec4df94d2b7f"
   },
   "AS-DI-DP-LINEAR6-27": {
    "topic": "CAT DILR",
@@ -2244,7 +2419,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f23240ecc7a01516"
   },
   "AS-DI-DP-CIRCULAR7-29": {
    "topic": "CAT DILR",
@@ -2252,7 +2428,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "94defc40e2b32737"
   },
   "AS-DI-DP-TOURN8-34": {
    "topic": "CAT DILR",
@@ -2260,7 +2437,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a82a95c1b1be2845"
   },
   "AS-DI-DP-TABLE9-40": {
    "topic": "CAT DILR",
@@ -2271,7 +2449,8 @@
    "numeric": {
     "final_number": 25.0,
     "derived": null
-   }
+   },
+   "llm_hash": "2db91b1c9629ac3e"
   },
   "AS-DI-DP-LINEAR11-47": {
    "topic": "CAT DILR",
@@ -2279,7 +2458,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "aca8d1145a83c30a"
   },
   "AS-DI-DP-CIRCULAR12-51": {
    "topic": "CAT DILR",
@@ -2287,7 +2467,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "195a5867133ff160"
   },
   "AS-DI-DP-CIRCULAR12-53": {
    "topic": "CAT DILR",
@@ -2295,7 +2476,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b56361691071fd03"
   },
   "AS-DI-DP-CIRCULAR12-54": {
    "topic": "CAT DILR",
@@ -2303,7 +2485,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "476b03e920d323be"
   },
   "AS-DI-DP-TOURN13-56": {
    "topic": "CAT DILR",
@@ -2311,7 +2494,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a01ac7f9e86828e8"
   },
   "AS-DI-DP-TOURN13-58": {
    "topic": "CAT DILR",
@@ -2319,7 +2503,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d520a10ec7010e83"
   },
   "AS-DI-DP-GROUP16-70": {
    "topic": "CAT DILR",
@@ -2327,7 +2512,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1f2a8231be3fcda7"
   },
   "AS-DI-DP-GROUP16-71": {
    "topic": "CAT DILR",
@@ -2335,7 +2521,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "974a28fbb513ae99"
   },
   "AS-DI-DP-GROUP16-72": {
    "topic": "CAT DILR",
@@ -2343,7 +2530,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c7f11609f1e50ec8"
   },
   "AS-DI-DP-GROUP17-74": {
    "topic": "CAT DILR",
@@ -2351,7 +2539,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8b5ecd2c0e9b3dbd"
   },
   "AS-DI-DP-GROUP17-75": {
    "topic": "CAT DILR",
@@ -2359,7 +2548,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4092bc00e654ff2e"
   },
   "AS-DI-DP-GROUP17-77": {
    "topic": "CAT DILR",
@@ -2367,7 +2557,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "354f85a8a9a789c7"
   },
   "AS-DI-DP-RANK18-79": {
    "topic": "CAT DILR",
@@ -2375,7 +2566,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e6bfc78a34771772"
   },
   "AS-DI-DP-RANK18-81": {
    "topic": "CAT DILR",
@@ -2383,7 +2575,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0659f5ff23a332b6"
   },
   "AS-DI-DP-RANK18-82": {
    "topic": "CAT DILR",
@@ -2391,7 +2584,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c3edac5794d93e59"
   },
   "AS-DI-DP-RANK19-83": {
    "topic": "CAT DILR",
@@ -2399,7 +2593,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7171b4b23e7661fd"
   },
   "AS-DI-DP-RANK19-84": {
    "topic": "CAT DILR",
@@ -2407,7 +2602,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d3f74691424a99d9"
   },
   "AS-DI-EZ-ROW1-01": {
    "topic": "CAT DILR",
@@ -2415,7 +2611,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "75147185d4f8b483"
   },
   "AS-DI-EZ-ROW1-02": {
    "topic": "CAT DILR",
@@ -2423,7 +2620,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "705dd60bcb27f3eb"
   },
   "AS-DI-EZ-ROW1-03": {
    "topic": "CAT DILR",
@@ -2431,7 +2629,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0ce4af968335f772"
   },
   "AS-DI-EZ-ROW1-05": {
    "topic": "CAT DILR",
@@ -2439,7 +2638,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e36771abc5ab346d"
   },
   "AS-DI-EZ-ROW2-01": {
    "topic": "CAT DILR",
@@ -2447,7 +2647,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "51ecd7c4abaa8c40"
   },
   "AS-DI-EZ-ROW2-02": {
    "topic": "CAT DILR",
@@ -2455,7 +2656,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bc115883e83f2fd9"
   },
   "AS-DI-EZ-ROW2-03": {
    "topic": "CAT DILR",
@@ -2463,7 +2665,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "29e05d77d24e84ac"
   },
   "AS-DI-EZ-ROW2-05": {
    "topic": "CAT DILR",
@@ -2471,7 +2674,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "43540c33f9bfeab5"
   },
   "AS-DI-EZ-ROW3-01": {
    "topic": "CAT DILR",
@@ -2479,7 +2683,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "22d7c15832314183"
   },
   "AS-DI-EZ-ROW3-02": {
    "topic": "CAT DILR",
@@ -2487,7 +2692,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d7d4093936146599"
   },
   "AS-DI-EZ-ROW3-03": {
    "topic": "CAT DILR",
@@ -2495,7 +2701,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d23fcef73f797188"
   },
   "AS-DI-EZ-ROW3-05": {
    "topic": "CAT DILR",
@@ -2503,7 +2710,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d2b8cf6b855c4f0b"
   },
   "AS-DI-EZ-SCHED1-01": {
    "topic": "CAT DILR",
@@ -2511,7 +2719,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ae07f86a146473e0"
   },
   "AS-DI-EZ-SCHED1-02": {
    "topic": "CAT DILR",
@@ -2519,7 +2728,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "dcb91dbd10098e8d"
   },
   "AS-DI-EZ-SCHED1-03": {
    "topic": "CAT DILR",
@@ -2527,7 +2737,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "991e987af3072a11"
   },
   "AS-DI-EZ-SCHED1-05": {
    "topic": "CAT DILR",
@@ -2535,7 +2746,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0f5416ee3e67d676"
   },
   "AS-DI-EZ-SCHED2-01": {
    "topic": "CAT DILR",
@@ -2543,7 +2755,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3bc76e35bd87f4bf"
   },
   "AS-DI-EZ-SCHED2-02": {
    "topic": "CAT DILR",
@@ -2551,7 +2764,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bf721b559df885fe"
   },
   "AS-DI-EZ-SCHED2-03": {
    "topic": "CAT DILR",
@@ -2559,7 +2773,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "12ea307ad03ba584"
   },
   "AS-DI-EZ-SCHED2-05": {
    "topic": "CAT DILR",
@@ -2567,7 +2782,8 @@
    "static": [
     "warn: DILR item has no verify_code (answer not computed)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d158694f8d8ac9e3"
   },
   "AS-DI-EZ-TAB1-01": {
    "topic": "CAT DILR",
@@ -2578,7 +2794,8 @@
    "numeric": {
     "final_number": 86.0,
     "derived": null
-   }
+   },
+   "llm_hash": "f18c025b82773856"
   },
   "AS-DI-EZ-TAB1-05": {
    "topic": "CAT DILR",
@@ -2589,7 +2806,8 @@
    "numeric": {
     "final_number": 2023.0,
     "derived": "C"
-   }
+   },
+   "llm_hash": "b41d608099c2e5e1"
   },
   "AS-DI-EZ-TAB2-01": {
    "topic": "CAT DILR",
@@ -2600,7 +2818,8 @@
    "numeric": {
     "final_number": 121.0,
     "derived": null
-   }
+   },
+   "llm_hash": "c8bbf99113643042"
   },
   "AS-DI-EZ-TAB2-05": {
    "topic": "CAT DILR",
@@ -2611,7 +2830,8 @@
    "numeric": {
     "final_number": 121.0,
     "derived": null
-   }
+   },
+   "llm_hash": "af63112e8bf3eb9e"
   },
   "AS-DI-EZ-TAB3-01": {
    "topic": "CAT DILR",
@@ -2622,7 +2842,8 @@
    "numeric": {
     "final_number": 73.0,
     "derived": null
-   }
+   },
+   "llm_hash": "7fca216ea2516d76"
   },
   "AS-DI-EZ-TAB3-05": {
    "topic": "CAT DILR",
@@ -2633,7 +2854,8 @@
    "numeric": {
     "final_number": 73.0,
     "derived": null
-   }
+   },
+   "llm_hash": "ac4d178466817945"
   },
   "AS-DI-EZ-TAB4-01": {
    "topic": "CAT DILR",
@@ -2644,7 +2866,8 @@
    "numeric": {
     "final_number": 134.0,
     "derived": null
-   }
+   },
+   "llm_hash": "5418d9a8950426b1"
   },
   "AS-DI-EZ-TAB4-05": {
    "topic": "CAT DILR",
@@ -2655,7 +2878,8 @@
    "numeric": {
     "final_number": 2.0,
     "derived": null
-   }
+   },
+   "llm_hash": "46216667d2090c81"
   },
   "AS-DI-EZ-TAB5-01": {
    "topic": "CAT DILR",
@@ -2666,7 +2890,8 @@
    "numeric": {
     "final_number": 114.0,
     "derived": null
-   }
+   },
+   "llm_hash": "9ca9c74f56260cec"
   },
   "AS-DI-EZ-TAB5-05": {
    "topic": "CAT DILR",
@@ -2677,187 +2902,218 @@
    "numeric": {
     "final_number": 114.0,
     "derived": null
-   }
+   },
+   "llm_hash": "8d0afc0ec84780ce"
   },
   "AS-VR-CV1": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bcfae40a5a9c5bb6"
   },
   "AS-VR-CV2": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a7e50d073cf0df76"
   },
   "AS-VR-CV3": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c542fb5d428c6ad1"
   },
   "AS-VR-CV4": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ffdd0f1013a6436b"
   },
   "AS-VR-CV5": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "5b0451421aa742c6"
   },
   "AS-VR-CV6": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9d7cec209e67cbe0"
   },
   "AS-VR-CV7": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "969324a902274042"
   },
   "AS-VR-CV8": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2c3e0ebb401a3d86"
   },
   "AS-VR-CV9": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "5b862cfe98a2ed9f"
   },
   "AS-VR-CV10": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b2aafb0585c73bc9"
   },
   "AS-VR-CV11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3775cc143dc2e5ff"
   },
   "AS-VR-CV12": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "caf313b3b48612b3"
   },
   "AS-VR-CV13": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "145f7a11d210258b"
   },
   "AS-VR-CV14": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e6606e45da3ecbb4"
   },
   "AS-VR-CV15": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "18c10cc8d4db00f8"
   },
   "AS-VR-CV16": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "646b85e1a8bfadc2"
   },
   "AS-VR-M1-01": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "97b937133e0cb825"
   },
   "AS-VR-M1-02": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e3db56a475dea203"
   },
   "AS-VR-M1-03": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "cd25e87a0f140f23"
   },
   "AS-VR-M1-04": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6bd1d0c5a188b74d"
   },
   "AS-VR-M1-05": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4870b231553e072f"
   },
   "AS-VR-M1-06": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "37e77baf6738bfa5"
   },
   "AS-VR-M1-07": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9950c2f874d81106"
   },
   "AS-VR-M1-08": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "333a7600c7e6e16d"
   },
   "AS-VR-M1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "fcf13bf152777d87"
   },
   "AS-VR-M1-10": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c843c963a414e8d0"
   },
   "AS-VR-M1-11": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6bf4fa73f71a724f"
   },
   "AS-VR-M1-12": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9c18773cdca894c4"
   },
   "AS-VR-M1-13": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6fe98be00b0d8b32"
   },
   "AS-VR-M1-14": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "889d54dad9bcba87"
   },
   "AS-VR-M1-15": {
    "topic": "CAT VARC RC",
@@ -2865,31 +3121,36 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (20% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "52215cbba3a3b306"
   },
   "AS-VR-M1-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "cfe4e03f584e45e5"
   },
   "AS-VR-M2-01": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "601f17a74043d160"
   },
   "AS-VR-M2-02": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ae95c5b709d1b0d0"
   },
   "AS-VR-M2-03": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bfe425a1227e6260"
   },
   "AS-VR-M2-04": {
    "topic": "CAT VARC RC",
@@ -2897,187 +3158,218 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (0% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a04f9aac87aeffc3"
   },
   "AS-VR-M2-05": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ed04a3d33fb16377"
   },
   "AS-VR-M2-06": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0877d8ddd0706c29"
   },
   "AS-VR-M2-07": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b9bb57d4fbc4cf71"
   },
   "AS-VR-M2-08": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "350e5e03512f7881"
   },
   "AS-VR-M2-09": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "5de96e1283ea3972"
   },
   "AS-VR-M2-10": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1589c04b9d0c5c41"
   },
   "AS-VR-M2-11": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "965e45be0045ba4c"
   },
   "AS-VR-M2-12": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "246124736ef0209a"
   },
   "AS-VR-M2-13": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "14533bd64aed14dc"
   },
   "AS-VR-M2-14": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c4098c1c5be60ab0"
   },
   "AS-VR-M2-15": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "39e0e6d81fec2642"
   },
   "AS-VR-M2-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "55a977836adaa52a"
   },
   "AS-VR-M3-01": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9a643c91907d5887"
   },
   "AS-VR-M3-02": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bbe1aaccc7ca68f0"
   },
   "AS-VR-M3-03": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bc0229d927e1c063"
   },
   "AS-VR-M3-04": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f33ccca72d495969"
   },
   "AS-VR-M3-05": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "18496e2c28c3a665"
   },
   "AS-VR-M3-06": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bbc77ae808a0fe38"
   },
   "AS-VR-M3-07": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d9795af25e0af701"
   },
   "AS-VR-M3-08": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ea06d175f3a1c277"
   },
   "AS-VR-M3-09": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4cf1be6718924563"
   },
   "AS-VR-M3-10": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2950734f0de901e4"
   },
   "AS-VR-M3-11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1fecfb685d6e8cf2"
   },
   "AS-VR-M3-12": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "df233f242d47d48d"
   },
   "AS-VR-M3-13": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "001725794b08bab4"
   },
   "AS-VR-M3-14": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "701d5de697c39f67"
   },
   "AS-VR-M3-15": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6718116cee1f496c"
   },
   "AS-VR-M3-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8e70697bf749f8da"
   },
   "AS-VR-M4-01": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e3f081763147545b"
   },
   "AS-VR-M4-02": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8ae1a30350b2be59"
   },
   "AS-VR-M4-03": {
    "topic": "CAT VARC RC",
@@ -3085,223 +3377,260 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (17% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "bd4ff9f954fec163"
   },
   "AS-VR-M4-04": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "03f7f05f4eabf12d"
   },
   "AS-VR-M4-05": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ec2255849844bcb6"
   },
   "AS-VR-M4-06": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8cc9f4b11748b9dc"
   },
   "AS-VR-M4-07": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "cbdcd91496790c1c"
   },
   "AS-VR-M4-08": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9ba7be77db58062b"
   },
   "AS-VR-M4-09": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3730bccfe3c53476"
   },
   "AS-VR-M4-10": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ee92af869aba3182"
   },
   "AS-VR-M4-11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "0c531992233e2ef3"
   },
   "AS-VR-M4-12": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ac0d6b8e5d998653"
   },
   "AS-VR-M4-13": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3431a0a7033d7c0d"
   },
   "AS-VR-M4-14": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9c96f82445eb7084"
   },
   "AS-VR-M4-15": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7ae7f738afac10ab"
   },
   "AS-VR-M4-16": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "55b45a53ae00b7af"
   },
   "AS-VR-M5-01": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "fa2be724db698515"
   },
   "AS-VR-M5-02": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "abec7ab444d3a158"
   },
   "AS-VR-M5-03": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f330c7a8cb6eba67"
   },
   "AS-VR-M5-04": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4f24369de80a1658"
   },
   "AS-VR-M5-05": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e2d13252148c6f5f"
   },
   "AS-VR-M5-06": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6149605408037c45"
   },
   "AS-VR-M5-07": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "195fdca455d9b5ba"
   },
   "AS-VR-M5-08": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7a8addb06d9467de"
   },
   "AS-VR-M5-09": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "887784f004296f83"
   },
   "AS-VR-M5-10": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "929b00c55602e50b"
   },
   "AS-VR-M5-11": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e35e6c3179946b4b"
   },
   "AS-VR-M5-12": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "329671addf422d34"
   },
   "AS-VR-M5-13": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "af46369253df2f30"
   },
   "AS-VR-M5-14": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1ab3555c9a81ad80"
   },
   "AS-VR-M5-15": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1609c96b12e2766b"
   },
   "AS-VR-M5-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6833e2ee97b3fa30"
   },
   "AS-VR-EZV-01": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e4e7109bb9b4e297"
   },
   "AS-VR-EZV-02": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "938108357f828c04"
   },
   "AS-VR-EZV-03": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "02263ca04797a812"
   },
   "AS-VR-EZV-04": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "10f0a1a20f2d9ee4"
   },
   "AS-VR-EZV-11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e033f149e35f1ecf"
   },
   "AS-VR-EZV-12": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c4eae6f1fb76512e"
   },
   "AS-VR-EZV-13": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d8069a3001abd5bc"
   },
   "AS-VR-EZV-14": {
    "topic": "CAT VARC RC",
@@ -3309,115 +3638,134 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (14% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6774f37f8f301d34"
   },
   "AS-VR-EZV-21": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f0131f3c9b04d6a1"
   },
   "AS-VR-EZV-22": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3226a5bd7470adab"
   },
   "AS-VR-EZV-23": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "132f7f5116df949e"
   },
   "AS-VR-EZV-24": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "539120091a0d5894"
   },
   "AS-VR-EZV-31": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2a532193d2b55d34"
   },
   "AS-VR-EZV-32": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "5801a72ac9668cf7"
   },
   "AS-VR-EZV-33": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d5b652eec5ae3d84"
   },
   "AS-VR-EZV-34": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8944075759aa43de"
   },
   "AS-VR-EZV-41": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "992325d3b6ffa2aa"
   },
   "AS-VR-EZV-42": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c28c29b307b48277"
   },
   "AS-VR-EZV-43": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2c49b696a89357e6"
   },
   "AS-VR-EZV-44": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "8b3a10343d8d2fbb"
   },
   "AS-VR-PR1-01": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3a717e3acdd81fa1"
   },
   "AS-VR-PR1-02": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4bad6fec19afbd57"
   },
   "AS-VR-PR1-03": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6f29dd54e8d1f095"
   },
   "AS-VR-PR1-04": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6c24585894878f30"
   },
   "AS-VR-PR1-05": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6fbf05012ccee0a0"
   },
   "AS-VR-PR1-06": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "93f88101d33c9338"
   },
   "AS-VR-PR1-07": {
    "topic": "CAT VARC RC",
@@ -3425,19 +3773,22 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (18% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6aadfc5cec2befc7"
   },
   "AS-VR-PR1-08": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "46bdc0a695a4df77"
   },
   "AS-VR-PR1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "edac8608a0ea10f5"
   },
   "AS-VR-PR1-10": {
    "topic": "CAT VARC RC",
@@ -3445,121 +3796,141 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (0% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "05430f3144a1d0b2"
   },
   "AS-VR-PR1-11": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1d7dee1858aad7e0"
   },
   "AS-VR-PR1-12": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2670f942dd07330d"
   },
   "AS-VR-PR1-13": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "167c837c7ed14c49"
   },
   "AS-VR-PR1-14": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1b2a901b13abed86"
   },
   "AS-VR-PR1-15": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f7957296780b5b21"
   },
   "AS-VR-PR1-16": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4a46f40d0eeab38e"
   },
   "AS-VR-PR2-01": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "832a59da13970062"
   },
   "AS-VR-PR2-02": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ff3fd177f915a4e6"
   },
   "AS-VR-PR2-03": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6e448ca6b4614702"
   },
   "AS-VR-PR2-04": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3d44af12d07a6421"
   },
   "AS-VR-PR2-05": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "46fb5a99dc94fc45"
   },
   "AS-VR-PR2-06": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e9c1068d345c58ba"
   },
   "AS-VR-PR2-07": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "ce5f13a8ea1a130d"
   },
   "AS-VR-PR2-08": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a4837fd81d6f2798"
   },
   "AS-VR-PR2-09": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f9f183162ea45789"
   },
   "AS-VR-PR2-10": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "eb78bf0d56a71e0e"
   },
   "AS-VR-PR2-11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "293c50c3f5a2ae45"
   },
   "AS-VR-PR2-12": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "52730382b1768c87"
   },
   "AS-VR-PR2-13": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "52aefa14b986b99e"
   },
   "AS-VR-PR2-14": {
    "topic": "CAT VARC RC",
@@ -3567,31 +3938,36 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (12% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6b6e54a9a2af81bd"
   },
   "AS-VR-PR2-15": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "40b895dc133e5dac"
   },
   "AS-VR-PR2-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2e7b55da44b67fbb"
   },
   "AS-VR-PR3-01": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "35bbcc4f082ae79b"
   },
   "AS-VR-PR3-02": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "9dda4f3c5b4f0971"
   },
   "AS-VR-PR3-03": {
    "topic": "CAT VARC RC",
@@ -3599,49 +3975,57 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (23% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6a85373b8220cbe7"
   },
   "AS-VR-PR3-04": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "28461b5f72ac1751"
   },
   "AS-VR-PR3-05": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "69f7bc94f82a59c0"
   },
   "AS-VR-PR3-06": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "1d3c3d03ebed5e9c"
   },
   "AS-VR-PR3-07": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "7ee7a34eee80118e"
   },
   "AS-VR-PR3-08": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "46b044a981a3beb5"
   },
   "AS-VR-PR3-09": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "6f6c5e3503a51b68"
   },
   "AS-VR-PR3-10": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4af1ea708e1d43d5"
   },
   "AS-VR-PR3-11": {
    "topic": "CAT VARC RC",
@@ -3649,43 +4033,50 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (20% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3b49088fd37dc528"
   },
   "AS-VR-PR3-12": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "155435309504bd64"
   },
   "AS-VR-PR3-13": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "86071a6446d9af3a"
   },
   "AS-VR-PR3-14": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3391540cd0f3c305"
   },
   "AS-VR-PR3-15": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "cc9d90890a67a8b0"
   },
   "AS-VR-PR3-16": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "67c4438abc432ed7"
   },
   "AS-VR-S1-01": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "418ffdfffd7db2dc"
   },
   "AS-VR-S1-02": {
    "topic": "CAT VARC RC",
@@ -3693,7 +4084,8 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (21% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3bd59d4efb31c009"
   },
   "AS-VR-S1-03": {
    "topic": "CAT VARC RC",
@@ -3701,19 +4093,22 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (0% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "009fd15d5c45047c"
   },
   "AS-VR-S1-04": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a1ed24a2468b4d28"
   },
   "AS-VR-S1-05": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "fb901205e77575eb"
   },
   "AS-VR-S1-06": {
    "topic": "CAT VARC RC",
@@ -3721,79 +4116,92 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (20% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "009e62f9d2c8b99c"
   },
   "AS-VR-S1-07": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "4f9bb2a8bbff305b"
   },
   "AS-VR-S1-08": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "41817a153c5c36cf"
   },
   "AS-VR-S1-09": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b0a25b43429a9d2d"
   },
   "AS-VR-S1-10": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d468359f18bb83b9"
   },
   "AS-VR-S1-11": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "b76fc3ee5b83ad8b"
   },
   "AS-VR-S1-12": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e86973395331416f"
   },
   "AS-VR-S1-13": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "dbd907ac6980fd0a"
   },
   "AS-VR-S1-14": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "18bcce19ff44f452"
   },
   "AS-VR-S1-15": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "70ec35f990cc8f5f"
   },
   "AS-VR-S1-16": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "be41e11273141a17"
   },
   "AS-VR-S2-01": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "e8c68800d9c54e65"
   },
   "AS-VR-S2-02": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "89db2bf2864b9145"
   },
   "AS-VR-S2-03": {
    "topic": "CAT VARC RC",
@@ -3801,19 +4209,22 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (14% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "c63ca5b602779716"
   },
   "AS-VR-S2-04": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "82a2f0fa9037bf54"
   },
   "AS-VR-S2-05": {
    "topic": "CAT VARC RC",
    "key": "C",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "344425aa798bde0a"
   },
   "AS-VR-S2-06": {
    "topic": "CAT VARC RC",
@@ -3821,55 +4232,64 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (10% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "3c395f98b19b8804"
   },
   "AS-VR-S2-07": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "fecf2a6fe48eea4f"
   },
   "AS-VR-S2-08": {
    "topic": "CAT VARC RC",
    "key": "B",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "49a59256ddfa489a"
   },
   "AS-VR-S2-09": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "2760410ac688a966"
   },
   "AS-VR-S2-10": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "99be53d757b35571"
   },
   "AS-VR-S2-11": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "a5c4a96173c424c1"
   },
   "AS-VR-S2-12": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "572e44ff6397e245"
   },
   "AS-VR-S2-13": {
    "topic": "CAT VARC RC",
    "key": "A",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "d67f6693ff0f191a"
   },
   "AS-VR-S2-14": {
    "topic": "CAT VARC RC",
    "key": "D",
    "static": [],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "f12fa521c4ea18d6"
   },
   "AS-VR-S2-15": {
    "topic": "CAT VARC RC",
@@ -3877,7 +4297,8 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (8% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "af2951c3bf5c951c"
   },
   "AS-VR-S2-16": {
    "topic": "CAT VARC RC",
@@ -3885,7 +4306,8 @@
    "static": [
     "warn: RC correct option's key words are mostly not in the passage (9% found)"
    ],
-   "numeric": null
+   "numeric": null,
+   "llm_hash": "cdf71685196af7b7"
   }
  }
 }
