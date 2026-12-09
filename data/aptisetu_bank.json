@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:44:13.360907+00:00"
+    "updated_at": "2026-12-09T18:44:34.991429+00:00"
   },
   "questions": [
     {
@@ -7610,7 +7610,7 @@
       "options": {
         "A": "acknowledging its consistency while doubting that it fits our moral experience",
         "B": "wholehearted endorsement of it as the only consistent answer to the problem of moral luck",
-        "C": "strict neutrality, setting out the view's claims without evaluating them",
+        "C": "strict neutrality, setting out the view's claims without judging their strengths",
         "D": "dismissive contempt for it as a confused view that no serious philosopher could defend"
       },
       "correct_answer": "A",
@@ -7626,7 +7626,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "313d28777fa2f0cb794bda919b4d35beb6bcb0c011bec4be27a1d61ce4b8671d"
+      "text_hash": "ebf3a7edb8d451f80180757a94e549331faa17737b1e77047c57edd5a6882811"
     },
     {
       "id": "AS-VR-CV8",
@@ -7980,7 +7980,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Forests move, but slowly. After the last glaciation, many tree species in the northern temperate zone expanded their ranges by a few hundred metres a year, carried by birds, rodents and wind. The climate now projected for this century is expected to shift suitable conditions far faster than that, and a growing number of foresters argue that trees will need help. Their proposal, usually called assisted migration, is to plant seed from warmer, lower or more southerly populations in places where the climate is expected to resemble those origins within a few decades.\nThe case in favour is straightforward. A tree planted today may live for a century or more, so it must be suited not to the present climate of its site but to the climates it will meet over its life. Seed collected locally is adapted to a past that will not return. Planting it is, on this view, the riskier choice, though it looks like caution.\nCritics raise two kinds of objection. The first concerns forecasting. Climate models agree on broad trends but differ on regional rainfall, the frequency of late frosts and the timing of droughts, and it is precisely these details that decide whether a seedling survives. A population moved to match a forecast average may be killed by an extreme the forecast smoothed away. The second objection concerns what travels with the seed. Fungi, insects and microbial partners do not always come along, and those that do may meet local relatives with which they have never coexisted.\nProponents reply that the first objection argues for diversity rather than inaction: plant a mixture of origins, so that whatever climate arrives, some fraction is suited to it. This answer is attractive but it quietly changes the goal. A mixed planting is no longer an attempt to put the right tree in the right place; it is a hedge against not knowing which tree is right. That may well be wise, but it means accepting a lower expected growth in exchange for a lower risk of total loss, and it makes the forest an insurance portfolio as much as an ecosystem.\nThe forecasting objection also has a practical edge that is rarely spelled out. Seed moved several hundred kilometres to suit a warmer future must survive the present climate first, including the hard winters that a warming trend does not abolish. A sapling chosen for the conditions of 2080 may be killed by a frost in 2030, long before the climate it was selected for arrives. Foresters thus face a choice between material suited to the start of a tree's life and material suited to its end, and no single origin is likely to be well suited to both.\nThe second objection is harder to answer, because its costs, if they arrive, are not confined to the plantation. A forester can choose to accept risk for her own stand; she cannot easily make that choice on behalf of the surrounding woodland.\n\nAccording to the passage, proponents consider planting locally collected seed risky because:",
       "options": {
-        "A": "local populations grow more slowly than southern ones and would yield less timber",
+        "A": "local populations grow more slowly than southern ones and would yield less timber per hectare",
         "B": "such seed is adapted to climatic conditions that will not persist over the tree's life",
         "C": "local seed is often contaminated with fungi and insects that could spread into the surrounding woodland",
         "D": "climate models are unreliable about the regional rainfall, frosts and droughts that decide a seedling's survival"
@@ -7998,7 +7998,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "df1cdc5e9793925ab53bb3ae8247261456bab72532cc668d8ca98bd103bc99e3"
+      "text_hash": "2e38b35da6d98439d403a712d28e290e0849e1ce0e2f44f630d3c34dda0064c0"
     },
     {
       "id": "AS-VR-M1-06",
@@ -8010,7 +8010,7 @@
       "options": {
         "A": "diversity in plantings increases the expected growth of a forest compared with planting a single well-chosen origin",
         "B": "mixed plantings are a form of deception by which foresters hide their uncertainty from the public",
-        "C": "mixed plantings leave forests more exposed to total loss, which makes the reply unsound",
+        "C": "mixed plantings leave forests more exposed to total loss, which makes the reply unsound in practice",
         "D": "the reply concedes that the precise best match of tree to site cannot be known in advance"
       },
       "correct_answer": "D",
@@ -8026,7 +8026,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "890fb1346417ee348d717885f8fe932986f9cd30fcb6508c7c40853a4d5fd311"
+      "text_hash": "67ff7b4b84619cb19e232e2a384e7d92e4df7d2ab99ef1b65fdabea8f2363807"
     },
     {
       "id": "AS-VR-M1-07",
@@ -8141,7 +8141,7 @@
       "question_text": "Passage: When a restorer cleans a painted ceiling, the public usually expects to be shown something lost: colours brighter than anyone living has seen, figures sharper than the photographs in guidebooks. The unveiling is staged as a recovery. But the restorer's actual decisions are less like recovery and more like editing, because the layer removed is not simply dirt. It contains soot and varnish, certainly, but also the retouchings of earlier restorers, glazes the artist may have added late, and the slow chemical changes of the paint itself.\nSome restorers adopt the rule of removing everything that was not applied by the original hand. The rule sounds objective, yet it requires a judgement about what the original hand applied, and that judgement often rests on the very technical analysis whose interpretation is in dispute. A thin brown layer may be a later varnish or a finishing glaze; the instruments can tell us its composition, not its intention.\nOthers argue for preserving patina, the accumulated surface of age, on the grounds that the work we inherit is a historical object and not merely an artist's plan. On this view a ceiling darkened by three centuries of candles tells the truth about its life, and a cleaned ceiling tells a pleasing story about its birth. This position has its own difficulty. Patina is not neutral either; it can obscure details the artist plainly meant to be seen and can create effects of mood that viewers then attribute to the painter.\nThe difficulty is sharpened by the fact that restorers' own materials age. Retouchings made in one generation to fill losses were often chosen to match the painting as it then appeared, darkened and yellowed; when a later team removes the grime, those retouchings stand out as dull patches and must themselves be removed or redone. Several celebrated campaigns of the last century are now being partly reversed by restorers who regard them as heavy-handed, and it would be naive to suppose that present work will escape the same fate. A cleaning is therefore not a final act but an episode in a sequence, and each episode removes material that later restorers can no longer consult.\nThis has led some institutions to adopt a principle of reversibility: nothing should be added that cannot later be taken away. The principle is sensible for additions but says nothing about removal, which is the more consequential part of any cleaning. Varnish once dissolved, or a glaze mistaken for dirt, cannot be put back. The decisive question in restoration is therefore rarely what to apply, and almost always what to take away, and on that question the available rules give less guidance than their confident language suggests.\nWhat neither rule escapes is that every cleaning produces a new object that has never existed before: not the painting as first seen, which cannot be recovered, nor the painting as last seen, which has been altered. The honest course may be to stop presenting restorations as revelations. A restorer who publishes what was removed, why, and on what evidence turns the unveiling from a claim of truth into an argument that others can examine.\n\nThe author's objection to the patina position is that:",
       "options": {
         "A": "patina is too hard to measure for restorers to tell how much of the surface is the work of age",
-        "B": "patina makes ceilings too dark for modern visitors used to bright colours",
+        "B": "patina makes painted ceilings too dark for modern visitors who are used to bright colours",
         "C": "patina may itself distort the work, so preserving it is also a choice with consequences",
         "D": "a ceiling darkened by candle smoke carries no historical information about the painting's life"
       },
@@ -8158,7 +8158,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "aef841f93d30daa3588500fab7d33dfcd2e577134bbb40f948a3f11a53318094"
+      "text_hash": "2617d73810eed60b8e1d37375dcfb76c07e261d028f64524882d04646949488b"
     },
     {
       "id": "AS-VR-M1-12",
@@ -8380,7 +8380,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Requests to return objects held in museums are often presented as a contest between two simple positions. On one side stand the claimants, who say the objects were taken under conditions that no one would now accept; on the other stand the museums, which are said to cling to their collections out of pride or commercial interest. The real obstacles are usually less dramatic and more stubborn.\nThe first is documentary. A museum may hold an object for a century without knowing exactly how it was acquired. Records were kept for insurance and display, not for the questions now being asked of them, and a single line in a ledger — \"purchased from a dealer, 1911\" — can hide anything from an honest sale to the resale of looted goods. Establishing what happened requires research that is slow, expensive and frequently inconclusive.\nThe second obstacle is legal. In many countries, objects in national museums belong to the state and may be removed from the collection only by an act of the legislature. Curators who are personally persuaded that an object should go home may be forbidden from sending it. Critics who treat every delay as evidence of bad faith misread this situation; the people they are addressing often lack the power to say yes.\nThe third obstacle is the most awkward to state openly. A claim implies a claimant, and it is not always clear who that is. A carving made by a community that later split, moved or was absorbed into a modern state may be sought by more than one party, each with a plausible connection to it. A museum that returns the object to one of them may find that it has taken sides in a dispute it barely understands.\nEach obstacle also interacts with the others. Uncertain records make legislators reluctant to act, since a law authorising a return must name what is being returned and why; and the existence of several plausible claimants gives legislators a respectable reason to wait until the claimants agree among themselves, which they may never do. A museum that wishes to move quickly may therefore find itself waiting on a parliament that is waiting on a dispute it has no power to resolve.\nSome institutions have tried to escape this circle by separating the question of ownership from the question of custody. An object may be legally transferred while remaining on loan to the museum that held it, or physically returned while title remains unresolved. Such arrangements are untidy and satisfy neither side completely, but they allow something to happen while the slower questions are worked out.\nNone of this means that museums should be left to proceed at their own pace. Documentary uncertainty can be used as an excuse for indefinite delay, and legal restrictions are themselves choices that legislatures can revisit. But a debate that treats repatriation as a test of moral courage alone will keep producing frustration, because it directs its pressure at the wrong people and ignores the questions that actually take time to answer.\n\nThe author's attitude towards the critics of museums is best described as:",
       "options": {
-        "A": "dismissive, regarding their demands for return as largely unjustified",
+        "A": "dismissive, regarding their demands for the return of objects as largely unjustified",
         "B": "wholly supportive of their methods as well as of their aim of seeing objects returned home",
         "C": "indifferent to the outcome of the debate, treating repatriation as a matter for legislatures alone",
         "D": "sympathetic to their goal but critical of how they frame and target the issue"
@@ -8398,7 +8398,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "e36132bc4cc59e096b2792b623c9577729d7d2ceaca800e60320cebf1a8fff7a"
+      "text_hash": "5cff1818f3e1a78e6dbf9ee95f084896eed6994e66ef12ac434df3a18d44c98d"
     },
     {
       "id": "AS-VR-M2-05",
@@ -8436,7 +8436,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: A well that has served a village for generations can fail within a few dry years, and the usual explanation is that the rains stopped. Often the rains have merely become less regular, and the failure has more to do with what happened decades earlier. Groundwater responds to change slowly. Water that falls on a hillside today may take years or centuries to reach the aquifer that a distant pump draws upon, so the level in a well is a kind of delayed record of past rainfall and past use.\nThis delay creates a peculiar problem for those who manage water. When pumping begins in a region, the water table may barely move for years, because the aquifer is drawing on stored water that took a long time to accumulate. Officials who watch the level conclude, reasonably enough, that extraction is sustainable. By the time the decline becomes visible, the volume being withdrawn has usually grown, more wells have been sunk, and livelihoods depend on them. Reducing extraction then means imposing a loss on people who were never warned.\nThe same delay works in the other direction. A region that cuts its pumping may see no recovery for years, and the patience required to persist with an unpopular policy that shows no results is rarely available to elected officials. Recharge schemes that slow runoff and let water seep into the ground face the same handicap: their benefits arrive after the people who paid for them have stopped paying attention.\nThe difficulty is compounded by the way groundwater is commonly held. In many places the water beneath a farm is treated as belonging to whoever sinks a well on it, so that each farmer's pumping lowers the water available to every neighbour without any record of who took what. Deeper and more powerful pumps allow the better-capitalised farmers to follow the falling water down, while their neighbours' shallow wells run dry first. The early signs of depletion therefore appear as the misfortune of particular households, attributed to bad luck or poor equipment, rather than as a regional fact that calls for a regional response. By the time the pattern is recognised, the farmers who could afford to dig deeper have every reason to resist limits that would fall on the water only they can still reach.\nHydrologists have tools to estimate these lags, but the estimates are uncertain, and uncertainty tends to be resolved in favour of present use. A projection that the aquifer might fail in twenty years or might last for sixty is read as permission to continue. What is lacking is less information than an institution capable of acting on information whose consequences will fall on a later generation of users. Some regions have experimented with assigning each user a share of the aquifer's estimated safe yield, so that restraint is not a gift to one's neighbours but a protection of one's own entitlement. The results are mixed, but the approach at least aligns the time horizon of the individual with that of the resource.\n\nIt can be inferred that the author regards the \"share of the aquifer's estimated safe yield\" approach as valuable mainly because it:",
       "options": {
-        "A": "lets elected officials avoid imposing unpopular limits on the farmers who pump most",
+        "A": "lets elected officials avoid imposing unpopular limits on the large farmers who pump most",
         "B": "gives individual users a reason to conserve that serves their own long-term interest",
         "C": "removes the need for hydrologists' uncertain estimates of how long the aquifer will last",
         "D": "guarantees that the aquifer will not be depleted, however uncertain the estimates turn out to be"
@@ -8454,7 +8454,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a43b50d6a40faefb4bfc80fadfb9c2d7bfd763a2751d1cf73a73e304a55fabc8"
+      "text_hash": "200df2720e8ccb898221f854ca27c06f3109f95ebff5685afb455b6e76eb5870"
     },
     {
       "id": "AS-VR-M2-07",
@@ -8651,7 +8651,7 @@
         "A": "the collective search adapts methods to regularities specific to the fixed test",
         "B": "researchers falsify their results in order to publish higher scores on the fixed test",
         "C": "benchmarks are replaced too often for results from different laboratories to be compared",
-        "D": "newer benchmarks tend to be easier than the older ones they replace"
+        "D": "newer benchmarks tend to be easier than the older ones they replace in the same field"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -8666,7 +8666,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "e163316d6712dede13ec8bc4313d521dd5cfb615007f1c5a85fb6e9205779000"
+      "text_hash": "afee2b6116a0b71d53b2123e97217b282e42a15ae9eb21abb91f94db9dbb5ae9"
     },
     {
       "id": "AS-VR-M2-15",
@@ -8728,7 +8728,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Reformers who wish to improve public services often propose giving citizens more choice: of school, of hospital, of pension provider. The reasoning is familiar from markets. Providers who must attract users will try harder to please them, and users who can leave a poor provider will push quality upward simply by leaving. In some services the mechanism works roughly as promised. In others it produces results that surprise its advocates.\nThe mechanism depends on three conditions that are easy to assume and hard to secure. Users must be able to judge quality, at least roughly; they must be able to act on their judgement at a tolerable cost; and providers must gain something when users arrive and lose something when they depart. Where any condition fails, choice may still be offered, but it will not discipline anyone.\nConsider each in turn. Many public services are bought rarely and judged only in retrospect. A parent chooses a school once for each child and learns its quality years later, by which time switching is costly and the evidence is mixed with everything else that happened in the child's life. Where users cannot judge, providers compete on what can be seen — buildings, brochures, published scores — rather than on what matters. Second, the cost of acting may fall unevenly. Families with cars and flexible jobs can travel to a better school; others cannot, so choice may sort users by circumstance rather than lifting standards for all. Third, if funding does not follow users, or if a popular provider cannot expand, the arrival of new users brings congestion rather than reward, and the departure of others brings relief rather than pressure.\nEven where all three conditions hold, choice can shift costs in ways its advocates rarely discuss. Providers that compete for users have an incentive to attract the users who are cheapest to serve: the healthy patient, the able pupil, the pension saver with a large and stable balance. Unless funding is adjusted for the needs of each user, competition may improve the service offered to the easy cases while the difficult ones are passed from provider to provider. Regulators can try to prevent such selection, but the rules required to do so are complex, and providers usually understand their own users far better than the regulators who supervise them.\nChoice also has a cost for the users themselves, which is the effort of choosing. Comparing schools or pension funds takes time, information and a certain confidence in dealing with institutions, and these are distributed as unevenly as income. A reform that relies on users to discipline providers will be most effective for those best equipped to choose, and the gap between them and everyone else may widen even as average quality improves.\nNone of this shows that choice is a mistake. It shows that \"choice\" names not a single policy but a family of arrangements whose effects depend on details that are usually settled after the slogan has been adopted. A reform that announces choice without securing the conditions under which it works is likely to deliver the appearance of competition without its substance — and may leave those least able to choose with providers that others have abandoned.\n\nThe author's main point is that:",
       "options": {
-        "A": "choice in public services always harms the poor and should be abandoned",
+        "A": "choice in public services always harms the poor and should be abandoned by reformers",
         "B": "the benefits of choice depend on conditions that reforms often fail to secure",
         "C": "parents' poor judgement of school quality is the main reason school choice has failed",
         "D": "public services should be run like markets, with providers competing for users"
@@ -8746,7 +8746,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8375eeebec9cab58a63c7035559934d9eddb799ee36b2d7aa4413460aec121ec"
+      "text_hash": "81e43b1b018b2d31b6b3826cb0cd61624e7dd3a893cc0b8f83daafe8c5654d9d"
     },
     {
       "id": "AS-VR-M3-02",
@@ -9223,7 +9223,7 @@
         "A": "outright rejection of it on moral grounds, as an excuse for idleness",
         "B": "indifference, treating the question as irrelevant to boredom's real value",
         "C": "sceptical, regarding the evidence as weak and possibly confounded",
-        "D": "complete acceptance of boredom as a proven source of ideas"
+        "D": "complete acceptance of boredom as a proven source of new ideas and inventions"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9238,7 +9238,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "dc0c47b2416b97bab5c382bcfd99ae75df0115f6cbcf72d90a4487d49441dfdf"
+      "text_hash": "c64f57f30377f8cba5c2e3925bbdc1a358675506f54b2182c63d018c2cf40cbc"
     },
     {
       "id": "AS-VR-M4-04",
@@ -9304,7 +9304,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Recipes occupy an odd place in the law of creative work. A novel, a song or a photograph is protected from copying as soon as it is made, but in most legal systems a list of ingredients and a set of cooking steps are treated as functional instructions, like the directions for assembling a bookcase, and may be copied freely. A chef who invents a celebrated dish can watch competitors reproduce it the following week without any legal remedy.\nEconomic theory suggests that this should discourage invention. If creators cannot exclude imitators, why would they invest in creating? Yet restaurant cuisine is notably inventive, and new dishes appear constantly. Researchers who have studied professional kitchens find that chefs rely on informal norms in place of law. Copying a dish exactly without acknowledgement is widely regarded as disreputable, and chefs who do it may find that suppliers, critics and colleagues treat them coolly. Sharing techniques with trusted peers is expected, but passing them on to outsiders without permission is frowned upon.\nThese norms are effective in a small, interconnected community where reputation travels quickly. They work less well across distances, in large chains, or where the copier has no wish to belong to the community whose disapproval would otherwise restrain him. A chain that reproduces a famous chef's dish across hundreds of outlets may never meet the chef's peers and has little to fear from their opinion.\nThe fashion industry offers an instructive comparison. Clothing designs, like recipes, receive limited protection in many legal systems, and copying is rapid and widespread. Here too the field is inventive, and some scholars have argued that copying actually accelerates the cycle of fashion: once a style is widely imitated it loses its distinction, and those who wish to stand out must move on to something new. Whether the same mechanism operates in cooking is unclear. A dish does not lose its pleasure merely because others serve it, and diners who return to a favourite restaurant often want the same meal rather than a novelty. The analogy shows that the absence of protection need not stifle creation, but it does not show that the reasons are the same in every field.\nChefs themselves are divided. Some regard imitation as a tribute and a sign that their influence is spreading; others, particularly those whose reputation rests on a small number of signature dishes, see it as a threat to their livelihood. The division often tracks the chef's position in the profession: established figures can afford generosity, while newcomers who have staked everything on one idea have the most to lose from its free circulation.\nSome observers conclude that the law should be extended to cover recipes. Others argue that the absence of protection is itself a cause of the field's inventiveness: chefs who cannot rest on a single creation must keep producing new ones, and the free circulation of ideas allows each innovation to be built upon quickly. The evidence does not settle the question, but it does show that the relationship between legal protection and creativity is less direct than the simple economic model assumes.\n\nThe passage states that informal norms among chefs are least effective when:",
       "options": {
-        "A": "the dish is newly invented and its creator is not yet known among colleagues",
+        "A": "the dish is newly invented and its creator is not yet known among colleagues in the trade",
         "B": "chefs share techniques with trusted peers who belong to the same small, interconnected community",
         "C": "critics review new dishes and publicise which chefs have copied them without acknowledgement",
         "D": "the copier is a distant or large operation with no interest in the community's opinion"
@@ -9322,7 +9322,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "36c75429970570e41fd38c1c8485faac7606812d336267b2fe09428749e3c77a"
+      "text_hash": "942c8e3fbf0e005e8a35b5c2abbd00e3a24ba6fbf35ec2cce9ff7ce2e94a4885"
     },
     {
       "id": "AS-VR-M4-07",
@@ -9389,7 +9389,7 @@
       "question_text": "Passage: Estimates of the number of species on Earth range from a few million to more than a trillion, a spread that would be embarrassing in almost any other science. The disagreement does not arise because biologists are careless. It arises because the great majority of species have never been described, and the methods for estimating what has not been seen depend heavily on assumptions about it.\nOne method extrapolates from well-studied groups. If, in a thoroughly surveyed region, there are a certain number of insect species for every species of plant, and if this ratio holds elsewhere, the global count of plants can be multiplied to give a global count of insects. The approach is transparent, but its results are only as good as the ratio, and ratios measured in temperate forests may not hold in tropical canopies or deep-sea sediments. Another method looks at the rate at which new species are described over time and projects when the curve will level off. This method assumes that taxonomists' efforts have been spread evenly, when in practice they have concentrated on large, attractive or economically important organisms.\nThe arrival of genetic sequencing has changed the problem rather than solved it. Sampling soil or seawater for DNA reveals vast numbers of distinct genetic sequences, many belonging to microbes that have never been grown in a laboratory. But deciding how different two sequences must be to count as separate species is partly a matter of convention, and different thresholds can change totals by orders of magnitude. The trillion-species estimates depend largely on such counts of microbial diversity.\nThe difficulty is not only practical. Even among well-studied animals, biologists disagree about what a species is. One definition counts as a species any group whose members can interbreed with one another but not with outsiders; another counts any population with a distinct evolutionary history, which can be detected in its genes even when it looks identical to its neighbours. The second definition typically yields more species than the first, and the choice between them is guided as much by the purposes of the classifier as by anything in the organisms. Conservation agencies, for instance, have an interest in recognising distinct populations that would otherwise be grouped with abundant relatives and so denied protection.\nFor organisms that reproduce without sex, as most microbes do, the interbreeding definition does not apply at all, and the genetic threshold is the only practical criterion. Changing that threshold by a small amount can merge thousands of supposed species into one or split one into thousands, which is why the largest estimates are so sensitive to choices that seem, at first sight, merely technical.\nWhat these difficulties show is not that the question is meaningless but that \"how many species are there?\" is several questions at once. For animals and plants, estimates are converging on figures in the low millions. For microbes, the answer depends on definitions that have been designed for other purposes and may not suit the organisms in question. A single headline number conceals these differences more than it reveals them.\n\nAccording to the passage, the wide range of estimates of species numbers arises mainly because:",
       "options": {
         "A": "most species have not been described, and estimating them requires assumptions",
-        "B": "species become extinct faster than taxonomists can describe and name them",
+        "B": "species become extinct faster than taxonomists are able to describe and name them",
         "C": "biologists have been careless in counting the species they have already described",
         "D": "genetic sequencing is too expensive to be used widely in surveys of soil and seawater"
       },
@@ -9406,7 +9406,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "13ce57344958765616dd480339a74c84fc7e48f011259d5e47d6bf5197899116"
+      "text_hash": "ce987f001c525e010446587941c93d771bd7135e75553fd9f65b1d0d8068b124"
     },
     {
       "id": "AS-VR-M4-10",
@@ -9418,7 +9418,7 @@
       "options": {
         "A": "relies on genetic data from microbes that have not been grown in a laboratory",
         "B": "assumes taxonomic effort has been spread evenly, which is not the case",
-        "C": "uses ratios from temperate forests that may not hold in the tropics",
+        "C": "uses ratios from temperate forests that may not hold in tropical canopies",
         "D": "leaves plants out and counts insects described in thoroughly surveyed regions"
       },
       "correct_answer": "B",
@@ -9434,7 +9434,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "e9f7b65877d5e66cae6b9522a0568b9e2643a5909c87c58c798f91e3e280d6cb"
+      "text_hash": "01453083b5a0d5e592a8d56d0a3b20d0848a2ec18b2aa629d437ea37e2ce7b78"
     },
     {
       "id": "AS-VR-M4-11",
@@ -9446,7 +9446,7 @@
       "options": {
         "A": "the threshold of genetic difference chosen to separate microbial species",
         "B": "the number of taxonomists working on large, attractive or economically important animals",
-        "C": "the ratio of insects to plants in thoroughly surveyed tropical forests",
+        "C": "the ratio of insects to plant species in thoroughly surveyed tropical forests",
         "D": "the rate at which species are going extinct in deep-sea sediments and tropical canopies"
       },
       "correct_answer": "A",
@@ -9462,7 +9462,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "48aeed9864c125ed23c8ba28f96b1154842f62769f7519b73820e20a155343b7"
+      "text_hash": "300c38ff308097ea34db457d2c425fad2788c9f44f35d563196ad1a4f77f997b"
     },
     {
       "id": "AS-VR-M4-12",
@@ -9668,7 +9668,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: For several decades the arrangement of keys on the standard typewriter keyboard served economists as the leading example of a market locking in an inferior technology. The story ran as follows. The layout was designed for mechanical reasons that soon ceased to matter; a rival layout allowed faster typing; but because typists trained on the standard and employers bought machines for trained typists, no one could switch alone, and the worse design survived. The example was vivid and widely taught.\nLater historians questioned almost every part of it. The evidence that the rival layout was faster turned out to rest on a few small studies, some conducted by its own inventor, and later comparisons found little difference. Typing speed depends much more on training than on the arrangement of keys. If the rival was not clearly better, then the market had not locked in an inferior product; it had simply kept a perfectly adequate one.\nThe interesting question is why the original story spread so far on so little evidence. Part of the answer is that it illustrated a theoretical possibility that economists wanted to discuss. Models showing that markets could become stuck with worse standards were elegant and plausible, and a concrete case made them easier to teach. Once the example was in textbooks, it was repeated rather than checked, each citation lending authority to the next.\nThe revision did not go unchallenged. Defenders of the original account replied that the absence of clear evidence for the rival layout's superiority did not prove that the two were equal; small studies are weak in both directions, and a layout that had never been widely adopted could not be tested on the large population of experienced typists who would reveal its advantages, if it had any. The point has some force, but it cuts against the original story as much as for it. An example offered as a demonstration of market failure needs evidence that the rejected alternative was better, and a demonstration that rests on the impossibility of testing its central claim is not much of a demonstration.\nOther candidate examples of lock-in have fared similarly when examined closely. Rival formats in recording, competing gauges on early railways and alternative designs for nuclear reactors have each been offered as cases in which an inferior option prevailed through historical accident. In each, historians have found reasons, sometimes technical and sometimes commercial, why the winner was a reasonable choice at the time, and the evidence that the loser was clearly better has usually been thinner than the story required. None of these findings disproves the theory. They suggest only that clean real-world cases are rarer than the theory's popularity would lead one to expect.\nNone of this shows that lock-in never happens. Standards do become entrenched, and switching costs are real. What the episode shows is that a good illustration can outrun its evidence, and that the more neatly an example fits a theory, the less likely it is to be examined. The lesson applies well beyond economics. Disciplines tend to keep a small stock of famous cases, and the fame of a case is not a reliable guide to its accuracy.\n\nThe author suggests that the original story spread widely mainly because:",
       "options": {
-        "A": "its evidence was unusually strong, resting on large studies of experienced typists",
+        "A": "its evidence was unusually strong, resting on large and careful studies of experienced typists",
         "B": "the inventor of the rival layout promoted it in economics textbooks to advertise his keyboard",
         "C": "it gave a teachable concrete case for a theoretical possibility economists wanted to discuss",
         "D": "employers insisted that it be taught to economists because they bought machines for trained typists"
@@ -9686,7 +9686,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "918b87eb104454910a0a721ab48f8465c0af0f27483ff51f87c56723ebee0e97"
+      "text_hash": "e29047293b871af7f71a75c90f234419df4aaf81ab7c2b98177ae8e4f5b5ef8e"
     },
     {
       "id": "AS-VR-M5-04",
@@ -9808,7 +9808,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of punishment. The result, admirers say, is that every crash makes the next one less likely. Hospitals, courts and other institutions are urged to copy the approach.\nThe admiration is deserved, but the lessons are harder to transfer than they appear. Aviation enjoys several advantages that are rarely mentioned in the exhortations. Its failures are dramatic and public, so there is strong pressure to explain them. Its systems are highly standardised: aircraft of the same type are nearly identical, and procedures are written in detail, so a lesson drawn from one incident applies directly to thousands of flights. And the people whose errors are reported — pilots — are themselves at risk when things go wrong, which aligns their interests with safety.\nMany other fields lack these features. A medical error may harm a single patient privately and be noticed, if at all, much later. Patients differ from one another far more than aircraft do, so a lesson from one case may not apply to the next. And the professional who errs is rarely the one who suffers the consequences. Under such conditions, a reporting system modelled on aviation may collect many reports without producing the cumulative improvement it promises.\nThe contrast is visible within medicine itself. Anaesthesia, which resembles aviation more than most specialties do, with standardised equipment, a sequence of well-defined steps and constant monitoring by instruments, adopted checklists and incident reporting early and saw marked improvements in safety. Areas of medicine where each case presents differently, and where judgement rather than procedure governs much of the work, have found the same tools harder to apply. The difference is not that one group of doctors cares more about safety than another. It is that the conditions under which reporting produces learning are present in one setting and largely absent in the other.\nReporting systems also depend on trust, and trust is easier to promise than to secure. A professional who reports an error must believe that the report will be used to improve the system rather than to assign blame, and that belief is fragile. A single case in which a report is used against the person who filed it can undo years of encouragement, and in fields where litigation is common, the fear of such use may never be overcome. Those who praise aviation's openness sometimes forget how much institutional work went into making it safe to be open.\nThis does not mean other fields should ignore aviation's example. It means that what they should borrow is less a procedure than a principle: that errors are signs of weaknesses in systems rather than simply failures of individuals. How to act on that principle will depend on features of each field — how visible its failures are, how standardised its work, how aligned the interests of those involved — that no imported procedure can supply.\n\nThe phrase \"rarely mentioned in the exhortations\" suggests that the author regards those who urge other fields to copy aviation as:",
       "options": {
-        "A": "dishonest, hiding aviation's advantages to win their argument",
+        "A": "dishonest, hiding aviation's advantages from their audience to win the argument",
         "B": "uninterested in safety, caring more about copying procedures than about results",
         "C": "experts in aviation history who assume their audience already knows its advantages",
         "D": "inclined to overlook the conditions that make aviation's approach work"
@@ -9826,7 +9826,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f48e64d239c762dad12dfaef184f788c3a3be5bc587421a6a9775fb095f4f3f8"
+      "text_hash": "7260dbbba17914e7aeae470897844a436638af775441302d5c303050b6dd857b"
     },
     {
       "id": "AS-VR-M5-09",
@@ -10422,7 +10422,7 @@
       "options": {
         "A": "Clearing mangroves affects the land where the trees grew but not the coast or the sea beyond it.",
         "B": "Destroying a mangrove forest can harm people who live and work some distance away from it.",
-        "C": "Replanting seedlings anywhere on the shore succeeds once the trees are protected by law.",
+        "C": "Replanting seedlings anywhere on the shore succeeds once the young trees are protected by law.",
         "D": "Mangroves store most of their carbon in their leaves and trunks rather than in the mud beneath."
       },
       "correct_answer": "B",
@@ -10438,7 +10438,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "de98e3a0015a70b29c9d690ed34014af9d727ced611af34cf3e0612d2dcee4f2"
+      "text_hash": "2b73df235245d939eeeb92e45860954c575b95993bbe1f89b782e15b28528e20"
     },
     {
       "id": "AS-VR-EZV-34",
@@ -11119,7 +11119,7 @@
         "A": "Many tradespeople now hold university degrees, having retrained after finding that office employers valued their qualifications less than promised.",
         "B": "Studies of automation's effects mostly analyse occupations in manufacturing and offices, with little data on local repair and maintenance work.",
         "C": "Office workers consistently report higher job satisfaction than tradespeople, who describe their work as physically demanding and hard to sustain.",
-        "D": "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated with sensors and diagnostic software."
+        "D": "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated with sensors, cameras and specialised diagnostic software."
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -11134,7 +11134,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "70232377f460d439423249d1a8875048e1faa05acecffc414c8e847cf5f12b83"
+      "text_hash": "8ac84dea001d1841e195f01b68a5fefdf2078d96fae5ff0011553e9967ad26f8"
     },
     {
       "id": "AS-VR-PR2-05",
@@ -11285,7 +11285,7 @@
       "question_text": "Passage: A written constitution binds future generations to choices made by people who are no longer alive. This feature has troubled democratic theorists since constitutions were first written down. If the people are sovereign, why should the living be governed by rules they did not make and can change only with great difficulty? One famous answer was that each generation should rewrite its constitution afresh. The proposal has never been adopted, but the objection behind it has never been fully answered.\nDefenders of entrenchment usually make two arguments. The first is that constitutions protect the people from themselves: majorities, in moments of passion or fear, may wish to suppress rights or concentrate power, and rules that are hard to change slow them down. The second is that stable rules allow citizens and governments to plan. A political order in which basic arrangements could be overturned by any passing majority would leave everyone uncertain about what the next election might bring. Investors, minorities and opposition parties alike have reason to value rules that will still be in force after a change of government, and a constitution that offered no such assurance would encourage each faction to seize what it could while it held power.\nBoth arguments have force, but neither shows that entrenchment is democratic in any simple sense. The first frankly limits majorities; it is defensible, but its defence is that some things matter more than majority rule. The second shows that stability is valuable, but not that it should be secured by the decisions of a particular generation rather than by some other means. A constitution could, in principle, be stable without being difficult to amend, if its rules were widely accepted.\nIn practice, the tension is managed less by formal amendment than by interpretation. Courts reading an old text apply its general phrases to circumstances its authors could not have imagined, and in doing so they adjust the constitution to the present without changing a word. This makes the document more flexible than its amendment rules suggest, but it shifts the question of democratic legitimacy from the dead authors to the living judges. Critics who object to the dead hand of the founders may find they have exchanged it for the living hand of an unelected court.\nThe choice is therefore not between a constitution that binds and one that does not, but between different ways of distributing the power to adapt fundamental law. Some systems make amendment relatively easy and expect legislatures to keep the text current; others make it hard and rely on courts; still others hold periodic conventions. Each places the power to change basic rules in different hands, and each carries its own risks: instability, judicial overreach or the capture of conventions by organised minorities. A constitution that does not change at all is not among the realistic options, since circumstances change whether or not the text does.\n\nAccording to the author, the first argument for entrenchment is \"defensible\" but not democratic in a simple sense because:",
       "options": {
         "A": "it makes long-term planning difficult for citizens, investors and governments",
-        "B": "it was proposed by unelected founders who are no longer alive to defend it",
+        "B": "it was proposed by unelected founders who are no longer alive to defend their choices",
         "C": "it is rarely invoked by courts when they interpret the constitution's general phrases",
         "D": "its justification rests on the claim that some values outweigh majority rule"
       },
@@ -11302,7 +11302,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "95f8b86681c58f3c8365234b409567227ff3d3e0a330fe13d2bd584eaeb6a139"
+      "text_hash": "e96570084198417c9271062f7525d4fb62b24aa716ec392de14220b033cb9b92"
     },
     {
       "id": "AS-VR-PR2-11",
@@ -11845,7 +11845,7 @@
       "question_text": "Passage: A script is often thought of as a neutral tool for recording a language, chosen for its convenience and replaceable by any other that does the job. History suggests otherwise. Scripts carry religious, political and cultural associations, and changes of script have frequently been occasions of intense conflict. A single language may be written in different scripts by communities that wish to mark themselves as distinct, and two closely related languages may be kept apart, in their speakers' minds, largely by the fact that they are written differently.\nThe connection between script and identity has practical consequences. A government that changes the official script of a language cuts its citizens off, within a generation, from much of what was written before. Older books, documents and inscriptions become legible only to specialists, and the past is mediated by those who choose what to transcribe. Reformers who have made such changes have sometimes intended exactly this effect, presenting a new script as a break with a past they wished to leave behind. Others have pursued efficiency or literacy and discovered the cultural costs only later.\nArguments about efficiency are themselves less straightforward than they appear. An alphabetic script with a small number of letters is often said to be easier to learn than a script with thousands of characters. In a narrow sense this is true, since a learner can begin reading sooner. But a script that represents meaning more directly may allow speakers of mutually unintelligible varieties to read the same texts, and a script that fits the sound structure of one dialect may serve others poorly. What counts as efficient depends on what the script is expected to do and for whom.\nDigital technology has added a new layer to these questions. A script that is not supported by the standard encoding systems, or for which fonts and keyboards are scarce, is at a disadvantage in a world where much writing happens on screens. Communities whose scripts were poorly supported in the early decades of computing often adopted another script for digital use, or wrote their language in Latin letters in ways that varied from person to person. Support has since improved for many scripts, but habits formed in the interim have proved durable. A generation that learned to send messages in improvised spellings does not easily return to a script it seldom used on a screen.\nThese pressures do not all point in the same direction. Technology can marginalise a script, but it can also revive one, by making it cheap to produce printed materials, fonts and learning tools for communities that could never have supported a traditional publishing industry. Whether a script flourishes may depend less on its intrinsic merits than on the institutions willing to sustain it, and on whether its users regard it as worth the effort of keeping.\n\nThe author suggests that a script that represents meaning directly may be more efficient in some respects because:",
       "options": {
         "A": "it is quicker to learn, letting learners begin reading after mastering a few signs",
-        "B": "it requires fewer characters than an alphabet does to write down the same words",
+        "B": "it requires fewer characters than an alphabet does to write down the same spoken words",
         "C": "it may allow speakers of mutually unintelligible varieties to read the same texts",
         "D": "it is better supported by computers, fonts and keyboards than most alphabetic scripts"
       },
@@ -11862,7 +11862,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "5a9dd065b723e40f2936cc59cdd63f0ad44055228eff2ad1279afc2312003796"
+      "text_hash": "83bf212de1952c3a1ba17d02377240278f46a99e7cb9e8c10109f3e49739c8c4"
     },
     {
       "id": "AS-VR-PR3-15",
@@ -12665,7 +12665,7 @@
       "question_text": "Passage: Musicians have long been wary of explanations of music, and their wariness is often mistaken for anti-intellectualism. It is not. Few performers object to analysis that describes how a piece is built: the key relationships that organise a sonata, the rhythmic patterns that give a dance its character. What they resist is the suggestion that such description accounts for why the music moves us, as though one could understand a joke by diagramming its grammar.\nThe suspicion has some basis. Analysis is good at identifying features that recur, because recurrence is what makes a feature visible. It is less good at the particular moment in a performance where a phrase is held a fraction longer than expected and a listener's breath catches. That effect depends on the expectation the music has built up, on the performer's timing and on the listener's attention at that instant, and a description of the score cannot capture it, because the score does not contain it. Two performances of the same notes can produce entirely different experiences, and the difference lies largely in features that notation leaves undetermined. A composer can mark a pause or a slowing, but not its exact length, and the same marking is realised differently by every performer who has ever played it.\nYet the resistance can be overstated. Listeners who learn to hear the structure of a piece often report that their experience deepens rather than diminishes. Knowing that a theme will return, transformed, after a long departure allows a listener to feel the return as a homecoming rather than as a repetition. Analysis, in such cases, does not explain the emotion so much as prepare the ground for it. It trains the listener to perceive relationships that the untrained ear passes over, and the perception is itself part of what is felt.\nThere is also a more modest role for explanation, which is to make articulate what performers already know. Teachers who can say why a passage should be shaped one way rather than another pass on more than those who can only demonstrate, because the student can carry the reasoning to music the teacher never played. Such reasoning is rarely complete; it typically stops at a point where the teacher says that it simply sounds better. But a partial explanation that guides practice is not worthless merely because it does not reach all the way down.\nThe dispute may thus rest on a confusion about what explanation is for. If it is meant to replace the experience of music with an account that could be understood without listening, it will fail, and musicians are right to resist it. If it is meant to direct attention, refine perception and transmit skill, it has a long and useful history, and the musicians who distrust it most often rely on it, without naming it, every time they teach.\n\nThe author would most likely agree that a teacher's explanation that \"stops at a point where the teacher says that it simply sounds better\":",
       "options": {
         "A": "shows that the teacher does not really understand the music that he or she is teaching",
-        "B": "is worthless because it is incomplete and leaves the reason unexplained",
+        "B": "is worthless because it is incomplete and leaves the deeper reason unexplained",
         "C": "should be replaced by demonstration, which conveys musical judgement better than words",
         "D": "can still be valuable if it helps the student apply the reasoning elsewhere"
       },
@@ -12682,7 +12682,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "94207d6e7fa344e2d0b222f3970badac96dc7ea24e36f77cf1878ef8080a626f"
+      "text_hash": "76360f2a798934fda35f49024a04d40545ffee0758b6c8017aa50dca58867c3d"
     },
     {
       "id": "AS-VR-S2-13",

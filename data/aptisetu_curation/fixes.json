@@ -144,7 +144,7 @@
    "id": "AS-VR-CV7",
    "letter": "D",
    "old": "strict neutrality, offering no evaluation",
-   "new": "strict neutrality, setting out the view's claims without evaluating them",
+   "new": "strict neutrality, setting out the view's claims without judging their strengths",
    "trap": "reversal",
    "why_wrong": "The author evaluates the view, praising its consistency and raising a serious objection."
   },
@@ -240,7 +240,7 @@
    "id": "AS-VR-M1-05",
    "letter": "B",
    "old": "local populations grow more slowly than southern ones",
-   "new": "local populations grow more slowly than southern ones and would yield less timber",
+   "new": "local populations grow more slowly than southern ones and would yield less timber per hectare",
    "trap": "out of scope",
    "why_wrong": "Growth rates of local versus southern trees are never compared."
   },
@@ -272,7 +272,7 @@
    "id": "AS-VR-M1-06",
    "letter": "B",
    "old": "the reply is unsound and should be rejected",
-   "new": "mixed plantings leave forests more exposed to total loss, which makes the reply unsound",
+   "new": "mixed plantings leave forests more exposed to total loss, which makes the reply unsound in practice",
    "trap": "contradiction",
    "why_wrong": "The author says the hedge 'may well be wise' and lowers the risk of total loss."
   },
@@ -336,7 +336,7 @@
    "id": "AS-VR-M1-11",
    "letter": "B",
    "old": "patina makes ceilings too dark for modern visitors",
-   "new": "patina makes ceilings too dark for modern visitors used to bright colours",
+   "new": "patina makes painted ceilings too dark for modern visitors who are used to bright colours",
    "trap": "trivialising",
    "why_wrong": "The objection is that patina distorts the work and is itself a choice, not that visitors find it too dark."
   },
@@ -424,7 +424,7 @@
    "id": "AS-VR-M2-04",
    "letter": "C",
    "old": "dismissive, regarding their demands as unjustified",
-   "new": "dismissive, regarding their demands for return as largely unjustified",
+   "new": "dismissive, regarding their demands for the return of objects as largely unjustified",
    "trap": "contradiction",
    "why_wrong": "The author accepts that museums should not delay indefinitely; only the critics' framing is faulted."
   },
@@ -448,7 +448,7 @@
    "id": "AS-VR-M2-06",
    "letter": "D",
    "old": "allows elected officials to avoid unpopular decisions",
-   "new": "lets elected officials avoid imposing unpopular limits on the farmers who pump most",
+   "new": "lets elected officials avoid imposing unpopular limits on the large farmers who pump most",
    "trap": "out of scope",
    "why_wrong": "Officials' unpopular decisions are not discussed as a merit of the share approach."
   },
@@ -568,7 +568,7 @@
    "id": "AS-VR-M2-14",
    "letter": "D",
    "old": "newer benchmarks are always easier than older ones",
-   "new": "newer benchmarks tend to be easier than the older ones they replace",
+   "new": "newer benchmarks tend to be easier than the older ones they replace in the same field",
    "trap": "out of scope",
    "why_wrong": "The passage never says new benchmarks are easier; the explanation concerns adaptation to one fixed test."
   },
@@ -616,7 +616,7 @@
    "id": "AS-VR-M3-01",
    "letter": "D",
    "old": "choice in public services always harms the poor",
-   "new": "choice in public services always harms the poor and should be abandoned",
+   "new": "choice in public services always harms the poor and should be abandoned by reformers",
    "trap": "extreme",
    "why_wrong": "The author says 'None of this shows that choice is a mistake'."
   },
@@ -816,7 +816,7 @@
    "id": "AS-VR-M4-03",
    "letter": "A",
    "old": "complete acceptance",
-   "new": "complete acceptance of boredom as a proven source of ideas",
+   "new": "complete acceptance of boredom as a proven source of new ideas and inventions",
    "trap": "contradiction",
    "why_wrong": "The author says the evidence 'is thinner than its popularity suggests'."
   },
@@ -904,7 +904,7 @@
    "id": "AS-VR-M4-06",
    "letter": "D",
    "old": "the dish is newly invented",
-   "new": "the dish is newly invented and its creator is not yet known among colleagues",
+   "new": "the dish is newly invented and its creator is not yet known among colleagues in the trade",
    "trap": "not stated",
    "why_wrong": "The passage lists distance, large chains and outsiders as weak points; new dishes are not among them."
   },
@@ -976,7 +976,7 @@
    "id": "AS-VR-M4-09",
    "letter": "C",
    "old": "species become extinct faster than they are described",
-   "new": "species become extinct faster than taxonomists can describe and name them",
+   "new": "species become extinct faster than taxonomists are able to describe and name them",
    "trap": "not stated",
    "why_wrong": "Extinction rates are never offered as the reason for the spread of estimates."
   },
@@ -992,7 +992,7 @@
    "id": "AS-VR-M4-10",
    "letter": "B",
    "old": "uses ratios from temperate forests",
-   "new": "uses ratios from temperate forests that may not hold in the tropics",
+   "new": "uses ratios from temperate forests that may not hold in tropical canopies",
    "trap": "wrong method",
    "why_wrong": "This is the flaw of the ratio-extrapolation method, not of the description-rate method."
   },
@@ -1008,7 +1008,7 @@
    "id": "AS-VR-M4-11",
    "letter": "A",
    "old": "the ratio of insects to plants in tropical forests",
-   "new": "the ratio of insects to plants in thoroughly surveyed tropical forests",
+   "new": "the ratio of insects to plant species in thoroughly surveyed tropical forests",
    "trap": "wrong driver",
    "why_wrong": "The ratio method feeds insect estimates; the trillion-species figures rest on microbial genetic counts."
   },
@@ -1168,7 +1168,7 @@
    "id": "AS-VR-M5-03",
    "letter": "D",
    "old": "its evidence was unusually strong",
-   "new": "its evidence was unusually strong, resting on large studies of experienced typists",
+   "new": "its evidence was unusually strong, resting on large and careful studies of experienced typists",
    "trap": "contradiction",
    "why_wrong": "The story spread 'on so little evidence', resting on 'a few small studies'."
   },
@@ -1248,7 +1248,7 @@
    "id": "AS-VR-M5-08",
    "letter": "A",
    "old": "dishonest",
-   "new": "dishonest, hiding aviation's advantages to win their argument",
+   "new": "dishonest, hiding aviation's advantages from their audience to win the argument",
    "trap": "over-reading",
    "why_wrong": "'Rarely mentioned' implies the advocates overlook the conditions, not that they deliberately hide them."
   },
@@ -1520,7 +1520,7 @@
    "id": "AS-VR-EZV-33",
    "letter": "C",
    "old": "Replanting seedlings anywhere on the shore always succeeds.",
-   "new": "Replanting seedlings anywhere on the shore succeeds once the trees are protected by law.",
+   "new": "Replanting seedlings anywhere on the shore succeeds once the young trees are protected by law.",
    "trap": "contradiction",
    "why_wrong": "Seedlings placed in the wrong part of the shore 'often die'; replanting has had mixed results."
   },
@@ -2008,7 +2008,7 @@
    "id": "AS-VR-PR2-04",
    "letter": "D",
    "old": "Some repair tasks have been successfully automated.",
-   "new": "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated with sensors and diagnostic software.",
+   "new": "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated with sensors, cameras and specialised diagnostic software.",
    "trap": "weakens",
    "why_wrong": "Automation of repair work would cut against the claim that such work resists machines."
   },
@@ -2144,7 +2144,7 @@
    "id": "AS-VR-PR2-10",
    "letter": "B",
    "old": "it was proposed by unelected founders",
-   "new": "it was proposed by unelected founders who are no longer alive to defend it",
+   "new": "it was proposed by unelected founders who are no longer alive to defend their choices",
    "trap": "not stated",
    "why_wrong": "The author's reason is that its defence rests on values outweighing majority rule, not who proposed it."
   },
@@ -2624,7 +2624,7 @@
    "id": "AS-VR-PR3-14",
    "letter": "B",
    "old": "it requires fewer characters",
-   "new": "it requires fewer characters than an alphabet does to write down the same words",
+   "new": "it requires fewer characters than an alphabet does to write down the same spoken words",
    "trap": "reversal",
    "why_wrong": "Meaning-based scripts are those 'with thousands of characters'."
   },
@@ -3200,7 +3200,7 @@
    "id": "AS-VR-S2-12",
    "letter": "B",
    "old": "is worthless because it is incomplete",
-   "new": "is worthless because it is incomplete and leaves the reason unexplained",
+   "new": "is worthless because it is incomplete and leaves the deeper reason unexplained",
    "trap": "contradiction",
    "why_wrong": "'A partial explanation that guides practice is not worthless merely because it does not reach all the way down.'"
   },
