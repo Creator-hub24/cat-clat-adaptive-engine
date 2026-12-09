@@ -98,9 +98,12 @@ create table if not exists public.consumed_payments (
   payment_ref text primary key,
   user_id     text,
   exam_family text not null default 'mgmt_law',
+  plan        text,  -- v0.6b: which plan the payment bought (see supabase/migrations/2026-10-31_launch_offer.sql)
   created_at  timestamptz not null default now()
 );
 create index if not exists consumed_payments_user_idx on public.consumed_payments (user_id);
+alter table public.consumed_payments add column if not exists plan text;  -- for databases created before v0.6b
+create index if not exists consumed_payments_family_plan_idx on public.consumed_payments (exam_family, plan);
 alter table public.consumed_payments enable row level security;
 revoke all on public.consumed_payments from anon, authenticated;
 
@@ -115,3 +118,4 @@ create table if not exists public.app_errors (
 );
 create index if not exists app_errors_created_idx on public.app_errors (created_at desc);
 alter table public.app_errors enable row level security;
+revoke all on public.app_errors from anon, authenticated;

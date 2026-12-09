@@ -328,7 +328,7 @@ def init_state():
     s.setdefault("challenge_done", False)
     s.setdefault("plan", "free")
     s.setdefault("pro_until", None)
-    s.setdefault("topic_levels", {})   # topic -> {level, run_correct, run_wrong}
+    s.setdefault("topic_levels", {})   # topic -> {level, theta, n} (engine.update_level)
     s.setdefault("q_started", None)
     s.setdefault("session_reports", [])
 
@@ -366,15 +366,14 @@ def record_answer(q: dict, choice: str, seconds: float):
     s.last_result = {"seconds": int(seconds), "target": target, "class": tclass}
     s.streak = s.streak + 1 if correct else 0
     s.best_streak = max(s.best_streak, s.streak)
-    # adaptive level only moves on questions served at the topic's current level
+    # rating-based adaptivity: every answer in the topic updates its ability estimate, weighted by how hard
+    # the item was (its calibrated irt_b if the bank has one, else its difficulty band)
     lvl = s.topic_levels.get(q["topic"]) or engine.new_topic_state()
-    if q["difficulty"] == lvl["level"]:
-        before = lvl["level"]
-        s.topic_levels[q["topic"]] = engine.update_level(lvl, correct, tclass == "Right but too slow")
-        after = s.topic_levels[q["topic"]]["level"]
-        s.level_change = None if after == before else f"{q['topic']}: {before} → {after}"
-    else:
-        s.level_change = None
+    before = lvl.get("level", "Easy")
+    s.topic_levels[q["topic"]] = engine.update_level(lvl, correct, tclass == "Right but too slow",
+                                                     difficulty=q["difficulty"], irt_b=q.get("irt_b"))
+    after = s.topic_levels[q["topic"]]["level"]
+    s.level_change = None if after == before else f"{q['topic']}: {before} → {after}"
     n = len(s.attempts)
     if not correct:
         engine.schedule_mistake(s.error_log, q, choice, n)
@@ -428,7 +427,7 @@ with st.sidebar:
     exam = st.radio("Exam", list(SECTIONS), horizontal=True)
     topic = st.selectbox("Section / topic", SECTIONS[exam])
     mode = st.radio("Difficulty mode", ["Adaptive", "Manual"], horizontal=True,
-                    help="Adaptive: per topic, steps up after 2 fast correct answers and down after 2 wrong.")
+                    help="Adaptive: each topic keeps a rating that every answer updates (harder questions count more, slow answers count less). Your level moves up or down when the rating clearly crosses a band.")
     level = (s.topic_levels.get(topic) or engine.new_topic_state())["level"]
     if mode == "Adaptive":
         difficulty = level
@@ -436,8 +435,12 @@ with st.sidebar:
     else:
         difficulty = st.select_slider("Difficulty", DIFFICULTIES, value=level, format_func=lambda d: _lbl.get(d, d))
     with st.expander("My level per topic"):
-        st.dataframe(pd.DataFrame([{"Topic": t, "Level": (s.topic_levels.get(t) or engine.new_topic_state())["level"]}
-                                   for sec in SECTIONS.values() for t in sec]), hide_index=True,
+        st.dataframe(pd.DataFrame([{"Topic": t,
+                                    "Level": _lbl.get(ts["level"], ts["level"]),
+                                    "Rating": engine.rating(ts) if ts.get("n") else "-",
+                                    "Answers": ts.get("n", 0)}
+                                   for sec in SECTIONS.values() for t in sec
+                                   for ts in [s.topic_levels.get(t) or engine.new_topic_state()]]), hide_index=True,
                      width="stretch")
     st.divider()
     st.caption("Serving the verified question bank: today's freshest questions first. "

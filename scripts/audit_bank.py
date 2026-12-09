@@ -1,15 +1,26 @@
 """Read-only audit of an imported question bank (default: data/aptisetu_bank.json).
 
-Never modifies the bank or any 'verified' flag. Writes:
-  data/audit/aptisetu_audit.json   per-question results (resumable)
-  data/audit/aptisetu_audit.md     summary + disagreements
+Never modifies the bank or any 'verified' flag. Writes, per bank (so reports never overwrite each other):
+  data/audit/<bank>_audit.json   per-question results (resumable)
+  data/audit/<bank>_audit.md     summary + disagreements
+where <bank> is the bank file name without ".json" and a trailing "_bank"
+(data/aptisetu_bank.json -> data/audit/aptisetu_audit.json). --out overrides it.
 
-  python scripts/audit_bank.py                 # static + deterministic checks only
+Checks (report only; they flag items for faculty review and never delete or edit anything):
+  * structure, duplicates, explanation-vs-key, DILR verify_code (all topics);
+  * RC topics: the correct option's key words should appear in the passage; the correct option should not
+    be the only much-longer option; answer letters should be spread evenly per topic (bank-level);
+  * GK topics (engine.NO_AI_GENERATION_TOPICS): source_url and as_of must be present; as_of older than
+    12 months is flagged as possibly stale.
+
+  python scripts/audit_bank.py                                 # static + deterministic checks only
+  python scripts/audit_bank.py --bank data/aptisetu_cuet_bank.json
   GEMINI_API_KEY=... python scripts/audit_bank.py --llm   # + independent LLM solve (resumes)
 """
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import os
 import re
@@ -102,7 +113,134 @@ def static_issues(q: dict) -> list[str]:
             if others and key not in others:
                 out.append(f"error: explanation concludes {fn:g}, which is option {others[0]}, but key is {key} ({opts[key]})")
     out += dilr_code_issues(q)
+    out += rc_issues(q)
+    out += gk_issues(q)
     return out
+
+
+# --------------------------------------------------------------- RC / GK checks (report only)
+STOPWORDS = set("""a an the and or but if then than that this these those there their they them it its is are
+was were be been being of to in on at by for with from as into about over under not no nor so such which who whom
+whose what when where why how all any some most more less many much very can could would should may might must
+will shall do does did done has have had he she his her we our you your i me my also only both each other own
+same just because while during before after above below between through again further once here out up down off
+author passage according statement following""".split())
+RC_GROUNDING_MIN = 0.25         # share of the correct option's content words found in the passage
+LONG_OPTION_RATIO, LONG_OPTION_CHARS = 1.5, 20
+LETTER_BALANCE_MIN_ITEMS = 20   # per topic, before the share of a letter is judged
+LETTER_SHARE_MAX, LETTER_SHARE_MIN = 0.40, 0.10
+LETTER_RUN_MAX = 3              # more than this many items in a row with the same key letter is flagged
+GK_MAX_AGE_DAYS = 365
+
+
+def _content_words(text) -> list[str]:
+    words = re.findall(r"[a-z][a-z'-]+", _norm(text))
+    return [w.strip("'-") for w in words if len(w) >= 4 and w not in STOPWORDS]
+
+
+def _stem(w: str) -> str:
+    for suf in ("ingly", "edly", "ing", "ed", "es", "s", "ly"):
+        if w.endswith(suf) and len(w) - len(suf) >= 4:
+            return w[: -len(suf)]
+    return w
+
+
+def rc_passage(q: dict) -> str | None:
+    """The passage of an RC item: the text before the question stem (same split as engine.passage_words)."""
+    text = str(q.get("question_text") or "")
+    if "\n\n" not in text:
+        return None
+    return text.split("\n\n")[0]
+
+
+def rc_issues(q: dict) -> list[str]:
+    """Per-item RC heuristics (warnings only): grounding of the correct option, lone much-longer key."""
+    if q.get("topic") not in engine.RC_TOPICS:
+        return []
+    out = []
+    opts = q.get("options") or {}
+    key = str(q.get("correct_answer") or "").strip().upper()
+    if not isinstance(opts, dict) or key not in opts:
+        return out
+    passage = rc_passage(q)
+    if passage is None:
+        out.append("warn: RC item has no separate passage (no blank line before the question)")
+    else:
+        pstems = {_stem(w) for w in _content_words(passage)}
+        words = _content_words(opts[key])
+        if len(words) >= 3:
+            share = sum(1 for w in words if _stem(w) in pstems) / len(words)
+            if share < RC_GROUNDING_MIN:
+                out.append(f"warn: RC correct option's key words are mostly not in the passage "
+                           f"({share:.0%} found)")
+    lens = {k: len(str(v or "").strip()) for k, v in opts.items()}
+    others = [n for k, n in lens.items() if k != key]
+    if others and lens[key] >= LONG_OPTION_RATIO * max(others) and lens[key] - max(others) >= LONG_OPTION_CHARS:
+        out.append(f"warn: RC correct option is the only much-longer option ({lens[key]} vs {max(others)} chars)")
+    return out
+
+
+def _parse_as_of(value) -> dt.date | None:
+    s = str(value or "").strip()
+    for fmt, size in (("%Y-%m-%d", 10), ("%Y-%m", 7), ("%Y", 4)):
+        try:
+            return dt.datetime.strptime(s[:size], fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def gk_issues(q: dict, today: dt.date | None = None) -> list[str]:
+    """GK items must cite a source (source_url + as_of); flag as_of older than 12 months."""
+    if q.get("topic") not in engine.NO_AI_GENERATION_TOPICS:
+        return []
+    out = []
+    missing = [k for k in engine.GROUNDED_KEYS if not str(q.get(k) or "").strip()]
+    if missing:
+        out.append(f"error: GK item missing {' and '.join(missing)}")
+    url = str(q.get("source_url") or "").strip()
+    if url and not re.match(r"https?://", url, re.I):
+        out.append("warn: GK source_url is not an http(s) link")
+    if q.get("as_of"):
+        d = _parse_as_of(q["as_of"])
+        if d is None:
+            out.append(f"warn: GK as_of '{q['as_of']}' is not a date (YYYY-MM-DD)")
+        elif ((today or dt.date.today()) - d).days > GK_MAX_AGE_DAYS:
+            out.append(f"warn: GK as_of {d.isoformat()} is older than 12 months (fact may be stale)")
+    return out
+
+
+def letter_balance(qs: list[dict]) -> list[str]:
+    """Bank-level RC answer-letter spread per topic (report only)."""
+    out = []
+    by_topic: dict[str, list[str]] = {}
+    for q in qs:
+        if q.get("topic") in engine.RC_TOPICS:
+            by_topic.setdefault(q["topic"], []).append(str(q.get("correct_answer") or "").strip().upper())
+    for topic, keys in sorted(by_topic.items()):
+        n = len(keys)
+        if n >= LETTER_BALANCE_MIN_ITEMS:
+            shares = {L: keys.count(L) / n for L in LETTERS}
+            skew = [f"{L} {v:.0%}" for L, v in shares.items() if v > LETTER_SHARE_MAX or v < LETTER_SHARE_MIN]
+            if skew:
+                out.append(f"{topic}: answer letters unevenly spread over {n} items ("
+                           + ", ".join(f"{L} {shares[L]:.0%}" for L in LETTERS) + ")")
+        run, longest, longest_letter = 1, 1, keys[0] if keys else ""
+        for prev, cur in zip(keys, keys[1:]):
+            run = run + 1 if cur == prev else 1
+            if run > longest:
+                longest, longest_letter = run, cur
+        if longest > LETTER_RUN_MAX:
+            out.append(f"{topic}: {longest} items in a row keyed {longest_letter} (bank order)")
+    return out
+
+
+def default_out(bank: str | Path) -> Path:
+    """Per-bank report path: data/audit/<bank name without .json and a trailing _bank>_audit.json."""
+    name = Path(bank).stem
+    if name.endswith("_bank"):
+        name = name[: -len("_bank")]
+    return ROOT / "data/audit" / f"{name or 'bank'}_audit.json"
 
 
 def dilr_code_issues(q: dict, run: bool = True) -> list[str]:
@@ -148,7 +286,7 @@ def llm_solve(q: dict, client, models) -> dict:
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--bank", default=str(ROOT / "data/aptisetu_bank.json"))
-    ap.add_argument("--out", default=str(ROOT / "data/audit/aptisetu_audit.json"))
+    ap.add_argument("--out", default=None, help="report path (default: data/audit/<bank>_audit.json)")
     ap.add_argument("--llm", action="store_true", help="also run the independent LLM solve (needs GEMINI_API_KEY)")
     ap.add_argument("--sleep", type=float, default=1.0, help="seconds between LLM calls")
     ap.add_argument("--limit", type=int, default=0)
@@ -156,7 +294,7 @@ def main(argv=None):
 
     qs = json.loads(Path(a.bank).read_text())
     qs = qs["questions"] if isinstance(qs, dict) else qs
-    out_path = Path(a.out)
+    out_path = Path(a.out) if a.out else default_out(a.bank)
     prev = json.loads(out_path.read_text()) if out_path.exists() else {}
     results = prev.get("results", {})
 
@@ -194,9 +332,9 @@ def main(argv=None):
             time.sleep(a.sleep)
         results[q["id"]] = r
         if client and done_llm and done_llm % 10 == 0:
-            _write(out_path, results, qs, llm_status)
+            _write(out_path, results, qs, llm_status, bank_name=Path(a.bank).name)
             print(f"{i + 1}/{len(qs)}", flush=True)
-    _write(out_path, results, qs, llm_status)
+    _write(out_path, results, qs, llm_status, bank_name=Path(a.bank).name)
     print(f"wrote {out_path} and {out_path.with_suffix('.md')}")
 
 
@@ -226,7 +364,7 @@ def disagreements(results: dict, qs: list[dict]) -> list[dict]:
     return sorted(rows, key=lambda x: (-x["severity"], x["topic"] or "", x["id"]))
 
 
-def _write(out_path: Path, results: dict, qs: list[dict], llm_status: str):
+def _write(out_path: Path, results: dict, qs: list[dict], llm_status: str, bank_name: str = "AptiSetu bank"):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     rows = disagreements(results, qs)
     llm_n = sum(1 for r in results.values() if (r.get("llm") or {}).get("answer"))
@@ -239,18 +377,23 @@ def _write(out_path: Path, results: dict, qs: list[dict], llm_status: str):
                "llm_solved": llm_n, "llm_errors": llm_err, "llm_disagreements": llm_dis,
                "llm_ambiguous": sum(1 for r in results.values() if (r.get("llm") or {}).get("ambiguous")),
                "flagged": len(rows)}
+    balance = letter_balance(qs)
+    summary["letter_balance_flags"] = len(balance)
     if llm_n:
         llm_status = "run" if llm_n == len(results) else (
             f"partial: {llm_n}/{len(results)} solved; resume with --llm (already-solved items are skipped)")
-    out_path.write_text(json.dumps({"summary": summary, "llm_status": llm_status, "results": results},
+    out_path.write_text(json.dumps({"summary": summary, "llm_status": llm_status, "letter_balance": balance,
+                                    "results": results},
                                    indent=1, ensure_ascii=False))
-    md = ["# AptiSetu bank audit (read-only)", "",
+    md = [f"# {bank_name} audit (read-only)", "",
           "Nothing in the bank was changed. Items listed here need human review.", "",
           f"- LLM pass: {llm_status}"] + [f"- {k.replace('_', ' ')}: {v}" for k, v in summary.items()]
     md += ["", "## Disagreements / issues", "", "| id | topic | stem (last 160 chars) | key | solver | reason |", "|---|---|---|---|---|---|"]
     for r in rows:
         md.append(f"| {r['id']} | {r['topic']} | {r['stem'].replace('|', '/')} | {r['key']} | {r['solver'] or '-'} | "
                   f"{'; '.join(r['reasons']).replace('|', '/')} |")
+    if balance:
+        md += ["", "## RC answer-letter balance (per topic)", ""] + [f"- {b}" for b in balance]
     warn = [(qid, s) for qid, r in results.items() for s in r["static"] if s.startswith("warn")]
     if warn:
         md += ["", "## Static warnings", ""] + [f"- {qid}: {s[6:]}" for qid, s in warn]

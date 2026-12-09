@@ -39,7 +39,7 @@ A practice engine that writes CAT and CLAT questions the way a senior faculty me
 | F5 | Streaks & daily micro-challenge | Correct-answer streak, plus one deterministic challenge question per day. | ✅ |
 | F6 | Freemium meter | Free: 10 questions/day (IST day), served from the verified bank only (scheduled AI questions first). | ✅ (client-side) |
 | F7 | Graceful offline mode | With no API key, or if the model fails, the app serves curated seed questions so the demo always works. | ✅ |
-| F9 | Adaptive difficulty | Per-topic level; up after 2 consecutive on-time correct answers, down after 2 wrong; manual override. | ✅ v0.3 |
+| F9 | Adaptive difficulty | Per-topic ability rating (Elo / 1PL-IRT approximation): every answer updates it, weighted by item difficulty (calibrated `irt_b` or band default), partial credit for slow correct answers, shrinking step size, level bands with hysteresis; manual override. (v0.3 used 2-up / 2-down.) | ✅ v0.4 |
 | F10 | Answer-key verification | Sandboxed `verify_code` for Quant/DILR, an independent solve pass for all sections, max 2 regenerations, then seed fallback; Verified badge; anonymous Report button. | ✅ v0.3 |
 | F11 | Per-question timer | Difficulty-based targets, RC scaled by passage length; "Right but too slow" category. | ✅ v0.3 |
 | F12 | Verified question bank | Offline-generated, verified, deduped bank served by default (seed + AI + AptiSetu + Claude-curated + multi-model Sarkari); faculty approve/reject via CSV; monthly refresh. Cuts per-user inference cost to ~0 and removes API latency/outage risk. | ✅ v0.4 |
@@ -153,7 +153,7 @@ What must hold for >3:1: CAC stays under ~₹1,700, *or* lifetime goes up (e.g. 
 - **v0.3 (shipped):** Adaptive per-topic difficulty, answer-key verification (sandboxed computation + independent solve), anonymous question reports, per-question timer with "Right but too slow", a 45-question seed bank, a daily challenge that cycles the whole bank, and review intervals 3 → 7 → 15.
 - **v0.4 (shipped):** Pre-generated verified AI bank (`scripts/build_bank.py`), faculty review loop (CSV export → approve/reject → apply), bank-first serving with no live API call per question, per-user no-repeat across sessions, live AI only for Pro or once a user exhausts a topic/level. Since v0.4.1 there is no live AI at runtime: questions come only from the bank, topped up daily by a scheduled batch (freshest first). Monthly refresh: top up each topic × level, review, commit.
 - **v0.4.x:** Mentor Meera's test builder: batch generation, edit, PDF export, batch analytics.
-- **v0.5:** Replace the 2-up/2-down rule with an Elo/IRT-style ability estimate per topic and full-length timed sectionals.
+- **v0.5:** ~~Replace the 2-up/2-down rule with an Elo/IRT-style ability estimate per topic~~ (done in v0.4, Dec 2026); full-length timed sectionals.
 - **v1.0:** Payments (Razorpay), mobile-friendly frontend, a ChromaDB corpus of 1,000+ reviewed items.
 
 ## 10. Risks & mitigations
