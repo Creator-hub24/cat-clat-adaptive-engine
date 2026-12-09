@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:34:23.615809+00:00"
+    "updated_at": "2026-12-09T18:36:17.102052+00:00"
   },
   "questions": [
     {
@@ -9661,9 +9661,9 @@
       "question_text": "Passage: Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of punishment. The result, admirers say, is that every crash makes the next one less likely. Hospitals, courts and other institutions are urged to copy the approach.\nThe admiration is deserved, but the lessons are harder to transfer than they appear. Aviation enjoys several advantages that are rarely mentioned in the exhortations. Its failures are dramatic and public, so there is strong pressure to explain them. Its systems are highly standardised: aircraft of the same type are nearly identical, and procedures are written in detail, so a lesson drawn from one incident applies directly to thousands of flights. And the people whose errors are reported — pilots — are themselves at risk when things go wrong, which aligns their interests with safety.\nMany other fields lack these features. A medical error may harm a single patient privately and be noticed, if at all, much later. Patients differ from one another far more than aircraft do, so a lesson from one case may not apply to the next. And the professional who errs is rarely the one who suffers the consequences. Under such conditions, a reporting system modelled on aviation may collect many reports without producing the cumulative improvement it promises.\nThe contrast is visible within medicine itself. Anaesthesia, which resembles aviation more than most specialties do, with standardised equipment, a sequence of well-defined steps and constant monitoring by instruments, adopted checklists and incident reporting early and saw marked improvements in safety. Areas of medicine where each case presents differently, and where judgement rather than procedure governs much of the work, have found the same tools harder to apply. The difference is not that one group of doctors cares more about safety than another. It is that the conditions under which reporting produces learning are present in one setting and largely absent in the other.\nReporting systems also depend on trust, and trust is easier to promise than to secure. A professional who reports an error must believe that the report will be used to improve the system rather than to assign blame, and that belief is fragile. A single case in which a report is used against the person who filed it can undo years of encouragement, and in fields where litigation is common, the fear of such use may never be overcome. Those who praise aviation's openness sometimes forget how much institutional work went into making it safe to be open.\nThis does not mean other fields should ignore aviation's example. It means that what they should borrow is less a procedure than a principle: that errors are signs of weaknesses in systems rather than simply failures of individuals. How to act on that principle will depend on features of each field — how visible its failures are, how standardised its work, how aligned the interests of those involved — that no imported procedure can supply.\n\nThe author's main argument is that:",
       "options": {
         "A": "pilots are more careful than doctors because they themselves are at risk whenever something goes wrong",
-        "B": "aviation's approach to failure is overrated, since its safety record owes more to luck than to its reporting system",
+        "B": "aviation's approach to failure is overrated, and its safety record owes more to luck than to reporting",
         "C": "aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures",
-        "D": "hospitals and courts should adopt aviation's reporting systems unchanged, since every crash investigated makes the next one less likely"
+        "D": "hospitals and courts should copy aviation's reporting procedures unchanged"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9678,7 +9678,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "12470bb01c164968c24abbad09c8f184ad7f902dcb878c3e3707c247bc9e55f6"
+      "text_hash": "e3b59eea83cad9c9fc137c350c010f7727338e93ddb19a59f78d2a36532c16ff"
     },
     {
       "id": "AS-VR-M5-06",
@@ -9712,9 +9712,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of punishment. The result, admirers say, is that every crash makes the next one less likely. Hospitals, courts and other institutions are urged to copy the approach.\nThe admiration is deserved, but the lessons are harder to transfer than they appear. Aviation enjoys several advantages that are rarely mentioned in the exhortations. Its failures are dramatic and public, so there is strong pressure to explain them. Its systems are highly standardised: aircraft of the same type are nearly identical, and procedures are written in detail, so a lesson drawn from one incident applies directly to thousands of flights. And the people whose errors are reported — pilots — are themselves at risk when things go wrong, which aligns their interests with safety.\nMany other fields lack these features. A medical error may harm a single patient privately and be noticed, if at all, much later. Patients differ from one another far more than aircraft do, so a lesson from one case may not apply to the next. And the professional who errs is rarely the one who suffers the consequences. Under such conditions, a reporting system modelled on aviation may collect many reports without producing the cumulative improvement it promises.\nThe contrast is visible within medicine itself. Anaesthesia, which resembles aviation more than most specialties do, with standardised equipment, a sequence of well-defined steps and constant monitoring by instruments, adopted checklists and incident reporting early and saw marked improvements in safety. Areas of medicine where each case presents differently, and where judgement rather than procedure governs much of the work, have found the same tools harder to apply. The difference is not that one group of doctors cares more about safety than another. It is that the conditions under which reporting produces learning are present in one setting and largely absent in the other.\nReporting systems also depend on trust, and trust is easier to promise than to secure. A professional who reports an error must believe that the report will be used to improve the system rather than to assign blame, and that belief is fragile. A single case in which a report is used against the person who filed it can undo years of encouragement, and in fields where litigation is common, the fear of such use may never be overcome. Those who praise aviation's openness sometimes forget how much institutional work went into making it safe to be open.\nThis does not mean other fields should ignore aviation's example. It means that what they should borrow is less a procedure than a principle: that errors are signs of weaknesses in systems rather than simply failures of individuals. How to act on that principle will depend on features of each field — how visible its failures are, how standardised its work, how aligned the interests of those involved — that no imported procedure can supply.\n\nIt can be inferred that the author believes a reporting system in a field without standardised work would:",
       "options": {
-        "A": "be more effective than aviation's system, since each case would teach something new",
+        "A": "learn more than aviation's system does from the variety of its cases",
         "B": "struggle to turn individual lessons into improvements that apply broadly",
-        "C": "produce no reports at all, because professionals would fear blame for their errors",
+        "C": "produce no reports from professionals afraid of blame for their errors",
         "D": "make the professionals who report their errors bear more of the risk themselves"
       },
       "correct_answer": "B",
@@ -9730,7 +9730,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "d1dd734523b22e1bf0678521a59101cc9f33d2e5c8f86fd995ad0dbd5beff65a"
+      "text_hash": "0103972ea096a4498bf604577db320ef2bf6ebb75b847d5ffef44cca98d28018"
     },
     {
       "id": "AS-VR-M5-08",
@@ -9740,7 +9740,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of punishment. The result, admirers say, is that every crash makes the next one less likely. Hospitals, courts and other institutions are urged to copy the approach.\nThe admiration is deserved, but the lessons are harder to transfer than they appear. Aviation enjoys several advantages that are rarely mentioned in the exhortations. Its failures are dramatic and public, so there is strong pressure to explain them. Its systems are highly standardised: aircraft of the same type are nearly identical, and procedures are written in detail, so a lesson drawn from one incident applies directly to thousands of flights. And the people whose errors are reported — pilots — are themselves at risk when things go wrong, which aligns their interests with safety.\nMany other fields lack these features. A medical error may harm a single patient privately and be noticed, if at all, much later. Patients differ from one another far more than aircraft do, so a lesson from one case may not apply to the next. And the professional who errs is rarely the one who suffers the consequences. Under such conditions, a reporting system modelled on aviation may collect many reports without producing the cumulative improvement it promises.\nThe contrast is visible within medicine itself. Anaesthesia, which resembles aviation more than most specialties do, with standardised equipment, a sequence of well-defined steps and constant monitoring by instruments, adopted checklists and incident reporting early and saw marked improvements in safety. Areas of medicine where each case presents differently, and where judgement rather than procedure governs much of the work, have found the same tools harder to apply. The difference is not that one group of doctors cares more about safety than another. It is that the conditions under which reporting produces learning are present in one setting and largely absent in the other.\nReporting systems also depend on trust, and trust is easier to promise than to secure. A professional who reports an error must believe that the report will be used to improve the system rather than to assign blame, and that belief is fragile. A single case in which a report is used against the person who filed it can undo years of encouragement, and in fields where litigation is common, the fear of such use may never be overcome. Those who praise aviation's openness sometimes forget how much institutional work went into making it safe to be open.\nThis does not mean other fields should ignore aviation's example. It means that what they should borrow is less a procedure than a principle: that errors are signs of weaknesses in systems rather than simply failures of individuals. How to act on that principle will depend on features of each field — how visible its failures are, how standardised its work, how aligned the interests of those involved — that no imported procedure can supply.\n\nThe phrase \"rarely mentioned in the exhortations\" suggests that the author regards those who urge other fields to copy aviation as:",
       "options": {
-        "A": "dishonest, deliberately hiding aviation's advantages to win their argument",
+        "A": "dishonest, hiding aviation's advantages to win their argument",
         "B": "uninterested in safety, caring more about copying procedures than about results",
         "C": "experts in aviation history who assume their audience already knows its advantages",
         "D": "inclined to overlook the conditions that make aviation's approach work"
@@ -9758,7 +9758,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "07bfb8278234c9d0096a389fd322a06dbce91301be3cca408db0bd5781589d55"
+      "text_hash": "f48e64d239c762dad12dfaef184f788c3a3be5bc587421a6a9775fb095f4f3f8"
     },
     {
       "id": "AS-VR-M5-09",
@@ -9794,7 +9794,7 @@
       "options": {
         "A": "females in cities cannot hear the lower songs of urban males over the noise of the traffic",
         "B": "traffic noise damages birds' hearing, forcing them to sing at a higher pitch",
-        "C": "the change in song is always genetic, inherited by urban birds from their parents",
+        "C": "the change in song is genetic, inherited by urban birds from their parents",
         "D": "at least some of the change reflects flexible behaviour rather than inherited traits"
       },
       "correct_answer": "D",
@@ -9810,7 +9810,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "da6e2e7daa398eedd3c4c37373d6137b494db98c51866c1d7388d68ca2a5aaf5"
+      "text_hash": "3f49846e9d555bdaea272662a80a994c73ded0917ed73dd5d3b4703b9b5b0661"
     },
     {
       "id": "AS-VR-M5-11",
@@ -9845,7 +9845,7 @@
       "question_text": "Passage: Birds that live in cities sing differently from their rural relatives. In several species, urban males sing at higher pitch, louder, or at different times of day, often starting before dawn traffic begins. The most widely accepted explanation is masking: the low-frequency rumble of traffic drowns out lower notes, so birds that shift upward are heard more easily by mates and rivals.\nThe explanation is plausible, and experiments support part of it. When researchers play recordings of traffic noise near singing birds, some individuals raise their pitch within minutes, which shows that the change can be a flexible response rather than an inherited trait. But other findings complicate the picture. Higher notes do not carry as far as lower ones, so a bird that escapes masking may still be heard over a smaller area. And in some species, females prefer lower songs, which are associated with larger, healthier males. A male that sings higher to be heard may become less attractive to those who hear him.\nThese trade-offs suggest that urban song is not simply an improvement forced by noise but a compromise, whose terms vary with the density of the population, the structure of the habitat and the preferences of the listeners. Where birds live close together, a short-range signal may be enough; where they are sparse, the loss of range may matter more than the gain in clarity.\nTiming offers a different escape from noise. Some urban birds have shifted their singing earlier in the morning, before traffic builds, or later into the evening, and a few have been recorded singing at night near brightly lit roads. Here too the adjustment has costs. Singing in the dark exposes a bird to predators that hunt by sound and may cut into the time it needs to rest and feed, and it may not coincide with the hours when females are most attentive. A shift that solves the problem of masking can thus create problems of its own, just as a shift in pitch does.\nThere is also the question of whether urban populations are diverging from rural ones in ways that go beyond flexible adjustment. Young birds of many species learn their songs by listening to adults, so a population that sings higher may pass the higher song to the next generation through learning alone, without any change in its genes. Over many generations, a learned difference of this kind could make urban and rural birds less responsive to one another's songs, and some researchers have suggested that this may be a first step towards the separation of populations. The evidence for such divergence is still preliminary, and other researchers caution that birds moving between city and countryside would tend to blur any difference that began to form.\nThe study of urban song has broader interest because it shows how quickly behaviour can respond to environments transformed by people. It also shows how misleading a single explanation can be. A change that looks like a straightforward adaptation may involve costs that are hidden unless one asks who is listening, from how far away, and with what preferences.\n\nWhich of the following best expresses the author's central point?",
       "options": {
         "A": "Changes in urban birdsong reflect a compromise among competing pressures, which a single explanation can obscure.",
-        "B": "The masking explanation is completely wrong, since higher notes do not carry as far as lower ones.",
+        "B": "The masking explanation is completely wrong about why urban birds sing higher.",
         "C": "Rural birds sing better than urban birds, whose higher songs carry less far and attract fewer mates.",
         "D": "Urban birds have successfully adapted to traffic noise by singing higher and earlier, at no real cost to themselves."
       },
@@ -9862,7 +9862,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "343049ff080b5c598553dbbb818428cea53c2e7608d3435cf6ff8fa36108b28b"
+      "text_hash": "236b6c8aa4d523c8f8c99c6e2243569ec57b5693d80d91caaa0d4bf84d1a524d"
     },
     {
       "id": "AS-VR-M5-13",
@@ -9903,7 +9903,7 @@
         "A": "the storage of signed documents by notaries so that later disputes can be settled",
         "B": "the legal penalty for forging a signature, which deters people from signing rashly",
         "C": "requirements that slow people down so that they notice they are committing to something",
-        "D": "the practice of reading documents aloud before witnesses so that their terms are understood"
+        "D": "the practice of reading documents aloud before witnesses who confirm the terms"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9918,7 +9918,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4cf17d805357e876ad39cbb72d367fa37d8023b8fcf2806f1f852b680e1c08ad"
+      "text_hash": "08f98fdfe447bcbfcc37e26f2cc8f840214d84a0f1fd1a2c44c377a644f75115"
     },
     {
       "id": "AS-VR-M5-15",
@@ -9983,7 +9983,7 @@
         "A": "Local station clocks were usually broken, and the railway companies could not afford to repair them.",
         "B": "Stations in different towns showed different times, which confused timetables and endangered trains on shared track.",
         "C": "Astronomers would not allow towns to change their clocks away from the time set by the local sun.",
-        "D": "Farmers refused to travel by train at all unless the trains ran to the same local time that their own market towns kept."
+        "D": "Farmers refused to travel by train unless the trains ran to the same local time that their own market towns kept."
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -9998,7 +9998,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "d5c04cd0e65306b28681e3d52847a186d0a1ea837326cce720ee50a5fe9eadfb"
+      "text_hash": "d9ecf88f8840fb07f5e9b2b71c6f75c89b0dd7257d5c31bd450d3b3f3fd0658a"
     },
     {
       "id": "AS-VR-EZV-02",
@@ -10035,7 +10035,7 @@
         "A": "Most people today still set their clocks by the moment the sun stands highest over their town.",
         "B": "Astronomers invented time zones in order to make scientific measurements of time more accurate.",
         "C": "A time zone may show noon slightly before or after the sun is actually highest at a given place.",
-        "D": "Time zones were designed mainly to make every town's clocks match the position of the local sun more closely."
+        "D": "Time zones were designed mainly to make each town's clocks match the position of the local sun more closely."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -10050,7 +10050,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "2a2667c23316c8093385d2b5bec015997abdcc3fec1ac201d2f4564cd199fd4a"
+      "text_hash": "457d4e17a305917b3d4fabd85a703f7518512607b8c76acffcdcec0237831a9a"
     },
     {
       "id": "AS-VR-EZV-04",
@@ -10132,7 +10132,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Walk down a city street on a hot afternoon and you can feel the difference a row of trees makes. Measurements in many cities show that shaded pavements can be several degrees cooler than exposed ones, and the air under a dense canopy is noticeably more comfortable. Trees cool a street in two ways. Their leaves block sunlight before it can heat the road and walls, and they release water vapour, which carries heat away as it evaporates.\nThe benefits do not stop at temperature. Tree roots and the soil around them soak up rainwater that would otherwise rush into drains, which helps during heavy storms. Leaves trap some dust from traffic. Studies of shopping streets have found that people tend to linger longer where there is greenery, which is good news for small shops. There is also evidence that residents of leafy neighbourhoods report less stress, though such findings are harder to measure precisely. Birds and insects also find food and shelter in street trees, so a well-planted avenue can link small parks into a chain of green space across the city.\nYet street trees lead difficult lives. Their roots are squeezed between pipes, cables and foundations, and the soil beneath a pavement is often packed so hard that water and air cannot reach them. Many young trees planted with great ceremony die within a few years because nobody waters them during their first dry seasons. Others are cut back severely when they grow into overhead wires or block shop signs. A tree that survives all this may still be removed when a road is widened.\nFor these reasons, experts increasingly argue that the number of trees planted is a poor measure of success. A city that plants a thousand saplings and loses most of them has achieved little. What matters is how many trees reach maturity, because a large old tree provides many times the shade and water absorption of a young one. This shifts attention from planting days to less glamorous work: preparing good soil pits, choosing species that suit local conditions, and paying crews to water and inspect trees for years afterwards.\nNone of this is especially costly compared with other city spending, but it requires patience. The rewards of a tree arrive slowly, often after the officials who planted it have left office. Cities that have built lasting canopies tend to be those that treated trees as long-term public infrastructure, like water pipes or roads, rather than as decorations to be added for a ribbon-cutting.\n\nWhy does the author say that the number of trees planted is 'a poor measure of success'?",
       "options": {
-        "A": "Because residents generally prefer streets without trees, so many new trees are later removed.",
+        "A": "Because residents generally prefer streets without trees and have many new trees removed.",
         "B": "Because most of the benefit comes from trees that survive to maturity, and many saplings die.",
         "C": "Because young trees provide more shade and absorb more rainwater than large old ones do.",
         "D": "Because planting trees is too expensive for most cities to do on a scale that would matter."
@@ -10150,7 +10150,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "86d85c75b747ce990be78911d2dcb22477433058f9509a688e854f33798db0ef"
+      "text_hash": "2a93a02e9d6a4e1b9c86a46a3fa215df8f978ea111fa7599cbd3b510fb8490ac"
     },
     {
       "id": "AS-VR-EZV-14",
@@ -10233,7 +10233,7 @@
       "question_text": "Passage: When home internet connections became common, many people predicted that public libraries would fade away. If any fact could be found on a phone in seconds, why would anyone visit a building full of books? Some local governments acted on this belief and cut library budgets, shortened opening hours or closed branches altogether. The prediction seemed reasonable. It turned out to misunderstand what libraries actually do.\nLibraries have never been only stores of information. They are also among the few indoor public places where a person can stay for hours without being expected to buy anything. Students without a quiet room at home use them to study. Elderly residents come for newspapers and company. Parents bring small children to story sessions, often the child's first experience of a group activity outside the family. Job seekers use library computers and printers to prepare applications, and many people still need help from a librarian to fill in an online form. On a cold or very hot day, a library may also be the only comfortable public room nearby. For people living alone, a short conversation at the front desk can be the main social contact of the week.\nIn fact, the internet has created new reasons to visit. Government services, banking and even school homework have moved online, but not everyone has a reliable connection, a working computer or the confidence to use them. For these people the library is the bridge. Librarians in many towns report that they spend less time finding books and more time helping visitors with passwords, email accounts and digital forms.\nLibraries that have thrived tend to be those that recognised this shift. They have rearranged their spaces, adding study rooms, meeting areas and workshops alongside the shelves. Some lend tools, musical instruments or laptops. Others host classes in everything from basic computing to tax filing. Books remain central, and borrowing figures for children's books in particular have held up well, but they are no longer the whole story.\nNone of this means that libraries are safe. They depend on public funding, and their benefits are spread across many people in small amounts, which makes them easy to cut when budgets are tight. But the early prediction of their disappearance was based on a narrow view of their purpose. A library is less a warehouse of books than a shared room open to everyone, and the need for such rooms has not gone away.\n\nWhat does the author mean by calling the library 'the bridge' in the third paragraph?",
       "options": {
         "A": "Librarians act as translators for visitors who speak languages other than the one used in online forms.",
-        "B": "Libraries link one town's book collection to another's, so that visitors can borrow from both.",
+        "B": "Libraries link one town's book collection to another's for visitors to borrow from both.",
         "C": "Libraries are usually built near rivers, with bridges that make them easy for visitors to reach.",
         "D": "The library connects people who lack internet access or skills to services that have moved online."
       },
@@ -10250,7 +10250,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f13a29e42aa033f9486a0017f421b9ceaf0df18095ab9c163f611fb8b981216f"
+      "text_hash": "a31d6fec7cf69fe9860356a5c0f2bd128255aac2aed5e21e349a2c7194e57203"
     },
     {
       "id": "AS-VR-EZV-24",
@@ -10260,10 +10260,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: When home internet connections became common, many people predicted that public libraries would fade away. If any fact could be found on a phone in seconds, why would anyone visit a building full of books? Some local governments acted on this belief and cut library budgets, shortened opening hours or closed branches altogether. The prediction seemed reasonable. It turned out to misunderstand what libraries actually do.\nLibraries have never been only stores of information. They are also among the few indoor public places where a person can stay for hours without being expected to buy anything. Students without a quiet room at home use them to study. Elderly residents come for newspapers and company. Parents bring small children to story sessions, often the child's first experience of a group activity outside the family. Job seekers use library computers and printers to prepare applications, and many people still need help from a librarian to fill in an online form. On a cold or very hot day, a library may also be the only comfortable public room nearby. For people living alone, a short conversation at the front desk can be the main social contact of the week.\nIn fact, the internet has created new reasons to visit. Government services, banking and even school homework have moved online, but not everyone has a reliable connection, a working computer or the confidence to use them. For these people the library is the bridge. Librarians in many towns report that they spend less time finding books and more time helping visitors with passwords, email accounts and digital forms.\nLibraries that have thrived tend to be those that recognised this shift. They have rearranged their spaces, adding study rooms, meeting areas and workshops alongside the shelves. Some lend tools, musical instruments or laptops. Others host classes in everything from basic computing to tax filing. Books remain central, and borrowing figures for children's books in particular have held up well, but they are no longer the whole story.\nNone of this means that libraries are safe. They depend on public funding, and their benefits are spread across many people in small amounts, which makes them easy to cut when budgets are tight. But the early prediction of their disappearance was based on a narrow view of their purpose. A library is less a warehouse of books than a shared room open to everyone, and the need for such rooms has not gone away.\n\nWhich of the following statements would the author most likely agree with?",
       "options": {
-        "A": "The internet has made libraries unnecessary for most people, since any fact can now be found on a phone in seconds.",
+        "A": "The internet has made libraries unnecessary for most people now that facts can be found on a phone in seconds.",
         "B": "The usefulness of libraries comes largely from being free public spaces, not only from their books.",
-        "C": "Libraries should stop lending books altogether and focus only on computers and digital help.",
-        "D": "Public libraries no longer need government funding, because their benefits reach so many people."
+        "C": "Libraries should stop lending books and focus on computers and digital help.",
+        "D": "Public libraries can now manage without government funding."
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -10278,7 +10278,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a50b546c6e7bc77f9c099365afecc33a9e0501ac3dd7d388d69b3fef422800c1"
+      "text_hash": "983eba2524b88134af83132feb9c93a8ebd06e7b81f6851a91d9cc5d7906772e"
     },
     {
       "id": "AS-VR-EZV-31",
@@ -10336,9 +10336,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Along many tropical coasts, the boundary between land and sea is not a beach but a forest. Mangroves are trees that have adapted to grow in salty, waterlogged mud that would kill most plants. Some send up small breathing roots from the mud, because the soil itself contains so little oxygen. Others stand on arching roots that look like stilts, holding the trunk above the rising and falling tide. Twice a day, the sea flows in among their roots and drains out again. Their leaves can get rid of extra salt, and some species simply keep it out at the roots. These adaptations let mangroves live where few other trees can compete with them.\nFor a long time, mangroves were treated as wasteland. They were difficult to walk through, full of mosquitoes and of little obvious use, so they were cleared for shrimp ponds, ports and housing. Large areas disappeared in the second half of the twentieth century. Only gradually did people come to see what had been lost.\nThe tangled roots that make mangroves hard to cross are exactly what makes them valuable. They slow down waves and trap mud, so the coast behind them erodes more slowly. During storms, a wide belt of mangroves can reduce the height and force of the water that reaches villages further inland. The calm, shaded water among the roots is also a nursery for young fish, crabs and prawns, many of which later move out to sea, where fishermen catch them. In this way, cutting a mangrove forest can reduce fish catches far from the place where the trees once stood.\nMangroves also store large amounts of carbon, mostly in the deep mud beneath them rather than in the trees themselves. Because the mud is waterlogged, dead plant material breaks down very slowly and can stay buried for centuries. When mangroves are cleared and the mud dries out, much of this carbon is released into the air.\nMany countries now protect their remaining mangroves and try to replant lost ones. Replanting has had mixed results. Seedlings placed in the wrong part of the shore, where the tide is too deep or too shallow, often die. The most successful projects tend to start by restoring the natural flow of water, after which mangroves often return on their own. The lesson is a familiar one in conservation: it is usually easier and cheaper to keep a healthy ecosystem than to rebuild one.\n\nWhich of the following can be inferred from the passage?",
       "options": {
-        "A": "Clearing mangroves affects only the land where the trees grew, not the coast or the sea beyond it.",
+        "A": "Clearing mangroves affects the land where the trees grew but not the coast or the sea beyond it.",
         "B": "Destroying a mangrove forest can harm people who live and work some distance away from it.",
-        "C": "Replanting seedlings anywhere on the shore always succeeds once the trees are protected by law.",
+        "C": "Replanting seedlings anywhere on the shore succeeds once the trees are protected by law.",
         "D": "Mangroves store most of their carbon in their leaves and trunks rather than in the mud beneath."
       },
       "correct_answer": "B",
@@ -10354,7 +10354,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "ee0175f31205e87c4756228c5f1767b0f12e1fbc0fc5b219be44a13bd9e7a9a6"
+      "text_hash": "de98e3a0015a70b29c9d690ed34014af9d727ced611af34cf3e0612d2dcee4f2"
     },
     {
       "id": "AS-VR-EZV-34",
@@ -10388,9 +10388,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Most households keep a spare key somewhere: with a neighbour, under a flowerpot, or in a drawer at a relative's house. The spare is rarely used. Yet people who lose their only key, and spend an evening waiting for a locksmith, tend to make a spare the very next day. The spare key is a small example of a larger idea that engineers call redundancy: having more than one way of doing something important, so that a single failure does not stop everything.\nRedundancy is everywhere in systems that must not fail. Aircraft have more than one engine and several independent ways of controlling the wings. Hospitals keep generators in case the electricity supply is cut. Large websites copy their data onto machines in different cities. In each case, the extra part sits idle most of the time, and an accountant looking only at everyday costs might call it waste. The value of the spare shows only in the rare moment when the main part fails. Then the backup takes over, often so smoothly that passengers, patients or users never notice that anything went wrong.\nThat is exactly the temptation organisations face. When budgets are tight, spare capacity is an easy target. A factory can save money by holding less stock in its warehouse and relying on deliveries arriving just in time. A team can work with no extra staff, so that everyone is fully busy. In normal times these choices look efficient. The cost appears only when something goes wrong: a delivery is delayed, a worker falls ill, and there is nothing in reserve to absorb the shock.\nThis does not mean that more redundancy is always better. Every spare costs money, takes space and must be maintained. A spare generator that has never been tested may fail on the one day it is needed. The skill lies in deciding which failures would be serious enough to justify a backup, and in checking that the backup really works.\nThe spare key captures this balance well. It is cheap, and the trouble it saves is large, so almost everyone agrees it is worth having. But it only helps if someone remembers where it is and if it still fits the lock. Good redundancy, in a household or a hospital, is not just a matter of owning a spare. It means keeping that spare ready for the day it is needed.\n\nAccording to the passage, what is 'redundancy' as engineers use the term?",
       "options": {
-        "A": "Repeating the same instruction several times over, so that no one can misunderstand what must be done.",
+        "A": "Repeating the same instruction several times over to make sure it is understood.",
         "B": "Having more than one way of doing something important so that one failure does not stop everything.",
-        "C": "Removing parts of a system that are rarely used, so that nothing sits idle and wastes money.",
+        "C": "Removing rarely used parts of a system to stop them sitting idle and wasting money.",
         "D": "Dismissing workers when a factory closes or no longer has enough work to keep them busy."
       },
       "correct_answer": "B",
@@ -10406,7 +10406,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "b63a10945c88e6676e27d5fac2c38c5e610801c1a861499ce67b48ab202bf345"
+      "text_hash": "b96d4a8c6bb561f29f14e7fbc89c233e333c6409018918d89923fa44ac5fc0f4"
     },
     {
       "id": "AS-VR-EZV-42",
@@ -10465,9 +10465,9 @@
       "question_text": "Passage: Most households keep a spare key somewhere: with a neighbour, under a flowerpot, or in a drawer at a relative's house. The spare is rarely used. Yet people who lose their only key, and spend an evening waiting for a locksmith, tend to make a spare the very next day. The spare key is a small example of a larger idea that engineers call redundancy: having more than one way of doing something important, so that a single failure does not stop everything.\nRedundancy is everywhere in systems that must not fail. Aircraft have more than one engine and several independent ways of controlling the wings. Hospitals keep generators in case the electricity supply is cut. Large websites copy their data onto machines in different cities. In each case, the extra part sits idle most of the time, and an accountant looking only at everyday costs might call it waste. The value of the spare shows only in the rare moment when the main part fails. Then the backup takes over, often so smoothly that passengers, patients or users never notice that anything went wrong.\nThat is exactly the temptation organisations face. When budgets are tight, spare capacity is an easy target. A factory can save money by holding less stock in its warehouse and relying on deliveries arriving just in time. A team can work with no extra staff, so that everyone is fully busy. In normal times these choices look efficient. The cost appears only when something goes wrong: a delivery is delayed, a worker falls ill, and there is nothing in reserve to absorb the shock.\nThis does not mean that more redundancy is always better. Every spare costs money, takes space and must be maintained. A spare generator that has never been tested may fail on the one day it is needed. The skill lies in deciding which failures would be serious enough to justify a backup, and in checking that the backup really works.\nThe spare key captures this balance well. It is cheap, and the trouble it saves is large, so almost everyone agrees it is worth having. But it only helps if someone remembers where it is and if it still fits the lock. Good redundancy, in a household or a hospital, is not just a matter of owning a spare. It means keeping that spare ready for the day it is needed.\n\nWhich of the following best summarises the passage?",
       "options": {
         "A": "Spare capacity can look wasteful in normal times but protects against failure, provided it is chosen sensibly and kept ready.",
-        "B": "Spare keys are the most important safety measure in a household, since losing a key wastes a whole evening.",
-        "C": "Organisations should always cut spare capacity to save money, because spare parts sit idle most of the time.",
-        "D": "Every system should have as many backups as it can possibly afford, since the value of a spare shows only when the main part fails."
+        "B": "Spare keys are the most important safety measure a household can have.",
+        "C": "Organisations should cut spare capacity to save money on parts that sit idle most of the time.",
+        "D": "Every system should have as many backups as it can possibly afford."
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -10482,7 +10482,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4df24cff46c46986e9439b1837930fd805424cef021870d0704a6726c929a285"
+      "text_hash": "fdd815d06611a7cc9d3c41760c7a85c9a60824db3d4507129abc063045376f4c"
     },
     {
       "id": "AS-VR-PR1-01",
@@ -10492,10 +10492,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: When a large collaboration of psychologists attempted to repeat a hundred published experiments, fewer than half produced results resembling the originals. The finding was widely reported as a scandal, and in part it was one. Some of the original studies had relied on small samples, flexible analyses and the selective reporting of outcomes that happened to reach statistical significance. Practices that had seemed harmless individually, such as trying several ways of measuring an effect and reporting the one that worked, combined to fill the literature with results that were unlikely to be true.\nYet a failure to replicate is not, by itself, proof that the original result was false. An experiment is never repeated exactly. The participants differ, the setting differs, and small changes in procedure that seemed irrelevant to the replicating team may turn out to matter. Defenders of some original findings argued that their effects depended on conditions that the replications had not reproduced, and in a few cases later work supported them. In others the appeal to hidden conditions looked more like a refusal to accept bad news, since the conditions were specified only after the replication had failed.\nThe difficulty is that both kinds of response sound alike. A researcher who says that an effect appears only under certain circumstances may be describing a genuine feature of the phenomenon or protecting a cherished result, and there is no way to tell from the claim alone. What distinguishes the two is whether the circumstances were stated in advance and whether they generate new predictions that can be tested. An effect that is said to depend on the time of day, the mood of participants and the wording of instructions, with each condition named only after a failure, has become too flexible to be refuted, and a claim that cannot be refuted has ceased to tell us much about the world.\nThe episode has led to reforms. Many journals now encourage researchers to register their hypotheses and analysis plans before collecting data, so that the distinction between predictions and post hoc explanations is visible. Large collaborative studies, run across many laboratories at once, test whether an effect survives the variation that any single laboratory would miss. These reforms do not guarantee truth, but they make it harder for a field to deceive itself, which is perhaps the most that method can achieve.\nThere is a further lesson, less often drawn. The original findings that failed to replicate were not hidden; they were published in respected journals, cited widely and taught to students. The problem was not that the field lacked a mechanism for correction but that the mechanism worked slowly, because there was little reward for checking what had already been accepted. A science corrects itself only when some of its members are paid, promoted or praised for doing the correcting, and for much of the period in question they were not.\n\nWhich of the following best expresses the main idea of the passage?",
       "options": {
-        "A": "Pre-registration of hypotheses and analysis plans guarantees that research findings are true, so the replication crisis has now been resolved.",
-        "B": "Most published psychology experiments are false, because the field relied on small samples, flexible analyses and selective reporting for decades.",
+        "A": "Pre-registration of hypotheses and analysis plans has resolved the replication crisis by making published findings reliable.",
+        "B": "Most published psychology experiments are false, the product of small samples, flexible analyses and selective reporting.",
         "C": "Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.",
-        "D": "Replications are usually flawed, since no experiment can ever be repeated exactly with the same participants and setting, so their failures should not be trusted as evidence against original findings."
+        "D": "Replications differ from the original experiments in participants, setting and many small details of procedure too much for their failures to count as evidence against the findings."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -10510,7 +10510,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "69263871dadf2d8b0347becec4bd3d543b56b45a813b51ce7bdb5ff6707aae97"
+      "text_hash": "5a98f76c3b9103ec812d230b6f383b518751fd20e14c6234661797d5e34ca4b6"
     },
     {
       "id": "AS-VR-PR1-02",
@@ -10548,9 +10548,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: When a large collaboration of psychologists attempted to repeat a hundred published experiments, fewer than half produced results resembling the originals. The finding was widely reported as a scandal, and in part it was one. Some of the original studies had relied on small samples, flexible analyses and the selective reporting of outcomes that happened to reach statistical significance. Practices that had seemed harmless individually, such as trying several ways of measuring an effect and reporting the one that worked, combined to fill the literature with results that were unlikely to be true.\nYet a failure to replicate is not, by itself, proof that the original result was false. An experiment is never repeated exactly. The participants differ, the setting differs, and small changes in procedure that seemed irrelevant to the replicating team may turn out to matter. Defenders of some original findings argued that their effects depended on conditions that the replications had not reproduced, and in a few cases later work supported them. In others the appeal to hidden conditions looked more like a refusal to accept bad news, since the conditions were specified only after the replication had failed.\nThe difficulty is that both kinds of response sound alike. A researcher who says that an effect appears only under certain circumstances may be describing a genuine feature of the phenomenon or protecting a cherished result, and there is no way to tell from the claim alone. What distinguishes the two is whether the circumstances were stated in advance and whether they generate new predictions that can be tested. An effect that is said to depend on the time of day, the mood of participants and the wording of instructions, with each condition named only after a failure, has become too flexible to be refuted, and a claim that cannot be refuted has ceased to tell us much about the world.\nThe episode has led to reforms. Many journals now encourage researchers to register their hypotheses and analysis plans before collecting data, so that the distinction between predictions and post hoc explanations is visible. Large collaborative studies, run across many laboratories at once, test whether an effect survives the variation that any single laboratory would miss. These reforms do not guarantee truth, but they make it harder for a field to deceive itself, which is perhaps the most that method can achieve.\nThere is a further lesson, less often drawn. The original findings that failed to replicate were not hidden; they were published in respected journals, cited widely and taught to students. The problem was not that the field lacked a mechanism for correction but that the mechanism worked slowly, because there was little reward for checking what had already been accepted. A science corrects itself only when some of its members are paid, promoted or praised for doing the correcting, and for much of the period in question they were not.\n\nThe final paragraph's argument relies on which of the following assumptions?",
       "options": {
-        "A": "Students are taught only findings that have already been replicated by independent laboratories.",
-        "B": "Scientists are generally dishonest and will check other researchers' published results only when they are paid to do so.",
-        "C": "Respected journals never publish false results, so only obscure studies need to be checked again.",
+        "A": "Students are taught findings once independent laboratories have replicated them.",
+        "B": "Scientists are generally dishonest and check other researchers' results when they are paid to do so.",
+        "C": "Respected journals do not publish false results, leaving obscure studies as the ones to check again.",
         "D": "The rate at which errors are corrected depends substantially on whether checking existing results is rewarded."
       },
       "correct_answer": "D",
@@ -10566,7 +10566,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "5da598f0cc8dbfef0fa2b3479fad34d45238009218b32d0cf84c83e874d48646"
+      "text_hash": "34b6771f9d7d4d5a83cbc84a67dd1d7d50536155098790ab2054f81a8e762e97"
     },
     {
       "id": "AS-VR-PR1-04",
@@ -10632,10 +10632,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Insurance works by pooling risks that are individually unpredictable but collectively stable. No one knows whether a particular house will burn down this year, but an insurer covering a million houses can estimate with some confidence how many will, and set premiums accordingly. The arrangement depends on two conditions: that the past is a reasonable guide to the near future, and that losses in one place are not too closely linked to losses in another. A changing climate threatens both.\nThe first condition is weakened when the frequency of floods, fires and storms shifts faster than the records used to price them. An insurer relying on fifty years of claims data will underestimate risks that have grown in the last ten, and the error will be largest precisely where change is fastest. Models that project future hazards can correct for this in principle, but they carry uncertainty of their own, and insurers who price according to them may find themselves charging more than competitors who rely on the past. In a competitive market, the firm that is right too early can lose its customers to firms that are wrong.\nThe second condition is threatened when disasters grow larger. A wildfire that destroys an entire town, or a hurricane that floods a region, produces losses that are correlated rather than independent. Pooling offers less protection against such events, because the many policies in the pool suffer together. Insurers manage correlated risk by buying reinsurance and by holding capital in reserve, but both become more expensive as the scale of possible losses rises, and the cost is passed on to policyholders.\nIn the most exposed areas, the result has been a familiar sequence. Premiums rise, coverage narrows, and eventually some insurers withdraw. Homeowners who cannot obtain private insurance turn to state-backed schemes, which were usually designed as a last resort for a small number of hard cases and now find themselves covering a growing share of the market. Such schemes often charge less than the risk would justify, because raising prices sharply is politically difficult, and the shortfall is borne by taxpayers or by surcharges on policies elsewhere.\nThis has a consequence that is easy to overlook. A premium is not merely a cost; it is a signal. A rising premium tells a homeowner, a buyer and a local government that a place has become more dangerous, and it creates an incentive to build differently, to move or to invest in protection. When public schemes suppress that signal, they also blunt the incentive, and development may continue in places where the risk has outgrown it. Keeping insurance affordable is a reasonable aim, but pursued by holding prices down, it can encourage the very exposure that makes insurance unaffordable in the first place.\n\nWhy, according to the passage, does pooling offer less protection against very large disasters?",
       "options": {
-        "A": "Reinsurance does not cover large disasters, so insurers must bear those losses on their own.",
+        "A": "Reinsurance does not cover large disasters, leaving insurers to bear those losses alone.",
         "B": "Losses from such events strike many policies in the pool at once, rather than independently.",
-        "C": "Large disasters are inherently unpredictable, so no amount of past data can be used to price them.",
-        "D": "Homeowners in disaster-prone areas do not buy insurance, so the pool contains too few policies."
+        "C": "Large disasters are inherently unpredictable from past data on claims.",
+        "D": "Homeowners in disaster-prone areas do not buy insurance, leaving too few policies in the pool."
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -10650,7 +10650,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "025142d5a1e58ddab414a44231e02e137abf04a6b5e11a280e9147ac5e608429"
+      "text_hash": "b7b27900e3e04a9ac7972289002c926010dd6a4fb0b12639535241d5dddd7090"
     },
     {
       "id": "AS-VR-PR1-07",
@@ -10687,7 +10687,7 @@
         "A": "explain how insurers calculate premiums from fifty years of claims data and projected hazards",
         "B": "introduce the idea that suppressing premiums can weaken incentives to reduce exposure to risk",
         "C": "show that homeowners ignore the price of insurance when deciding where to build or buy a house",
-        "D": "argue that premiums should always be as high as possible so that people move away from danger"
+        "D": "argue that premiums should be as high as possible to push people away from danger"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -10702,7 +10702,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "466a9aece92972109bf2369a00963cd45ff75201c4ebc1a184bab41b0a01c0a9"
+      "text_hash": "47c96bbc6c0cde50c57a179dfd90b88513f90f632b7c01feb0c768f5ba6f6975"
     },
     {
       "id": "AS-VR-PR1-09",

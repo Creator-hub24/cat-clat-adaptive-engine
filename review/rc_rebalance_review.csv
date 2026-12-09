@@ -443,24 +443,24 @@ AS-VR-M5-05,"Commercial aviation is often held up as a model of learning from fa
 B) aviation's approach to failure is overrated
 C) aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures
 D) hospitals should adopt aviation's reporting systems unchanged","A) pilots are more careful than doctors because they themselves are at risk whenever something goes wrong
-B) aviation's approach to failure is overrated, since its safety record owes more to luck than to its reporting system
+B) aviation's approach to failure is overrated, and its safety record owes more to luck than to reporting
 C) aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures
-D) hospitals and courts should adopt aviation's reporting systems unchanged, since every crash investigated makes the next one less likely","C) aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures","A) [not claimed] Pilots' personal risk aligns interests with safety; the author says the difference is not that one group 'cares more'.
+D) hospitals and courts should copy aviation's reporting procedures unchanged","C) aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures","A) [not claimed] Pilots' personal risk aligns interests with safety; the author says the difference is not that one group 'cares more'.
 B) [contradiction] The author says the admiration 'is deserved'.
-D) [reversal] The author warns that imported procedures may not work and recommends borrowing a principle instead.",pending
+D) [reversal] The author says other fields should borrow aviation's principle rather than its procedures.",pending
 AS-VR-M5-07,"Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of ... || Q: It can be inferred that the author believes a reporting system in a field without standardised work would:","A) be more effective than aviation's system
 B) struggle to turn individual lessons into improvements that apply broadly
 C) produce no reports at all
-D) make professionals bear more risk","A) be more effective than aviation's system, since each case would teach something new
+D) make professionals bear more risk","A) learn more than aviation's system does from the variety of its cases
 B) struggle to turn individual lessons into improvements that apply broadly
-C) produce no reports at all, because professionals would fear blame for their errors
-D) make the professionals who report their errors bear more of the risk themselves",B) struggle to turn individual lessons into improvements that apply broadly,"A) [reversal] Because cases differ, 'a lesson from one case may not apply to the next', so such a system would be less effective.
+C) produce no reports from professionals afraid of blame for their errors
+D) make the professionals who report their errors bear more of the risk themselves",B) struggle to turn individual lessons into improvements that apply broadly,"A) [reversal] Without standardised work, lessons from one case do not generalise, so such a system would learn less, not more.
 C) [contradiction] Paragraph 3 says such a system 'may collect many reports' without producing improvement.
 D) [unsupported] The passage says professionals in such fields rarely bear the consequences; nothing says reporting would change that.",pending
 AS-VR-M5-08,"Commercial aviation is often held up as a model of learning from failure. Accidents are investigated by independent bodies whose findings are published, and pilots are encouraged to report their own errors and near misses without fear of ... || Q: The phrase ""rarely mentioned in the exhortations"" suggests that the author regards those who urge other fields to copy aviation as:","A) dishonest
 B) uninterested in safety
 C) experts in aviation history
-D) inclined to overlook the conditions that make aviation's approach work","A) dishonest, deliberately hiding aviation's advantages to win their argument
+D) inclined to overlook the conditions that make aviation's approach work","A) dishonest, hiding aviation's advantages to win their argument
 B) uninterested in safety, caring more about copying procedures than about results
 C) experts in aviation history who assume their audience already knows its advantages
 D) inclined to overlook the conditions that make aviation's approach work",D) inclined to overlook the conditions that make aviation's approach work,"A) [over-reading] 'Rarely mentioned' implies the advocates overlook the conditions, not that they deliberately hide them.
@@ -471,7 +471,7 @@ B) traffic noise damages birds' hearing
 C) the change in song is always genetic
 D) at least some of the change reflects flexible behaviour rather than inherited traits","A) females in cities cannot hear the lower songs of urban males over the noise of the traffic
 B) traffic noise damages birds' hearing, forcing them to sing at a higher pitch
-C) the change in song is always genetic, inherited by urban birds from their parents
+C) the change in song is genetic, inherited by urban birds from their parents
 D) at least some of the change reflects flexible behaviour rather than inherited traits",D) at least some of the change reflects flexible behaviour rather than inherited traits,"A) [overstatement] Masking makes low notes harder to hear; the experiment shows flexibility, not that females cannot hear low songs.
 B) [unsupported] Hearing damage is never mentioned; the shift is explained by masking.
 C) [contradiction] A change within minutes shows it 'can be a flexible response rather than an inherited trait'.",pending
@@ -479,7 +479,7 @@ AS-VR-M5-12,"Birds that live in cities sing differently from their rural relativ
 B) The masking explanation is completely wrong.
 C) Rural birds sing better than urban birds.
 D) Urban birds have successfully adapted to noise with no cost.","A) Changes in urban birdsong reflect a compromise among competing pressures, which a single explanation can obscure.
-B) The masking explanation is completely wrong, since higher notes do not carry as far as lower ones.
+B) The masking explanation is completely wrong about why urban birds sing higher.
 C) Rural birds sing better than urban birds, whose higher songs carry less far and attract fewer mates.
 D) Urban birds have successfully adapted to traffic noise by singing higher and earlier, at no real cost to themselves.","A) Changes in urban birdsong reflect a compromise among competing pressures, which a single explanation can obscure.","B) [extreme] Masking is 'plausible' and partly supported by experiments; it is incomplete, not wrong.
 C) [value judgement] The passage never ranks rural song above urban song; it describes trade-offs.
@@ -499,7 +499,7 @@ C) requirements that slow people down so that they notice they are committing to
 D) the practice of reading documents aloud","A) the storage of signed documents by notaries so that later disputes can be settled
 B) the legal penalty for forging a signature, which deters people from signing rashly
 C) requirements that slow people down so that they notice they are committing to something
-D) the practice of reading documents aloud before witnesses so that their terms are understood",C) requirements that slow people down so that they notice they are committing to something,"A) [not stated] Storage of documents is not part of the definition given in paragraph 2.
+D) the practice of reading documents aloud before witnesses who confirm the terms",C) requirements that slow people down so that they notice they are committing to something,"A) [not stated] Storage of documents is not part of the definition given in paragraph 2.
 B) [not stated] The cautionary function concerns slowing the signer down, not penalties for forgery.
 D) [not stated] Reading aloud is never mentioned; the term is defined as requirements that slow people down.",pending
 AS-VR-M5-16,"Signatures were once the chief way of binding a person to a document. A name written by hand was hard to forge convincingly, and its presence on a page signalled that the signer had seen and accepted what was written there. Today most ... || Q: The observation that ""the click that binds her is identical to the click that dismisses an advertisement"" is used to:","A) prove that digital agreements are legally invalid
@@ -517,7 +517,7 @@ C) Astronomers would not allow towns to change their clocks.
 D) Farmers refused to travel by train unless trains followed local time.","A) Local station clocks were usually broken, and the railway companies could not afford to repair them.
 B) Stations in different towns showed different times, which confused timetables and endangered trains on shared track.
 C) Astronomers would not allow towns to change their clocks away from the time set by the local sun.
-D) Farmers refused to travel by train at all unless the trains ran to the same local time that their own market towns kept.","B) Stations in different towns showed different times, which confused timetables and endangered trains on shared track.","A) [not stated] Nothing says clocks were broken; the problem was that correct local clocks disagreed with each other.
+D) Farmers refused to travel by train unless the trains ran to the same local time that their own market towns kept.","B) Stations in different towns showed different times, which confused timetables and endangered trains on shared track.","A) [not stated] Nothing says clocks were broken; the problem was that correct local clocks disagreed with each other.
 C) [unsupported] Astronomers play no such role; the passage says time zones were 'not handed down by astronomers'.
 D) [contradiction] Paragraph 1 says the farmer 'did not care' whether his clock agreed with a distant city's.",pending
 AS-VR-EZV-03,"Until the middle of the nineteenth century, every town kept its own time. Noon was the moment the sun stood highest over the local church or town hall, and clocks were set by it. Because the sun appears to move from east to west, a town a ... || Q: Which of the following can be inferred from the final paragraph?","A) Most people today still set their clocks by the local sun.
@@ -526,13 +526,13 @@ C) A time zone may show noon slightly before or after the sun is actually highes
 D) Time zones were designed to make clocks match the sun more closely.","A) Most people today still set their clocks by the moment the sun stands highest over their town.
 B) Astronomers invented time zones in order to make scientific measurements of time more accurate.
 C) A time zone may show noon slightly before or after the sun is actually highest at a given place.
-D) Time zones were designed mainly to make every town's clocks match the position of the local sun more closely.",C) A time zone may show noon slightly before or after the sun is actually highest at a given place.,"A) [contradiction] The passage says local solar time gave way to railway time and then to time zones.
+D) Time zones were designed mainly to make each town's clocks match the position of the local sun more closely.",C) A time zone may show noon slightly before or after the sun is actually highest at a given place.,"A) [contradiction] The passage says local solar time gave way to railway time and then to time zones.
 B) [contradiction] The zones 'were not handed down by astronomers seeking accuracy'.
 D) [reversal] The zones made clocks 'less faithful to the local sun'.",pending
 AS-VR-EZV-13,"Walk down a city street on a hot afternoon and you can feel the difference a row of trees makes. Measurements in many cities show that shaded pavements can be several degrees cooler than exposed ones, and the air under a dense canopy is ... || Q: Why does the author say that the number of trees planted is 'a poor measure of success'?","A) Because residents prefer streets without trees.
 B) Because most of the benefit comes from trees that survive to maturity, and many saplings die.
 C) Because young trees provide more shade than old ones.
-D) Because planting trees is too expensive for most cities.","A) Because residents generally prefer streets without trees, so many new trees are later removed.
+D) Because planting trees is too expensive for most cities.","A) Because residents generally prefer streets without trees and have many new trees removed.
 B) Because most of the benefit comes from trees that survive to maturity, and many saplings die.
 C) Because young trees provide more shade and absorb more rainwater than large old ones do.
 D) Because planting trees is too expensive for most cities to do on a scale that would matter.","B) Because most of the benefit comes from trees that survive to maturity, and many saplings die.","A) [contradiction] Paragraph 2 says people linger longer near greenery and report less stress in leafy areas.
@@ -542,7 +542,7 @@ AS-VR-EZV-23,"When home internet connections became common, many people predicte
 B) Libraries link one town's book collection to another's.
 C) Libraries are usually built near rivers.
 D) The library connects people who lack internet access or skills to services that have moved online.","A) Librarians act as translators for visitors who speak languages other than the one used in online forms.
-B) Libraries link one town's book collection to another's, so that visitors can borrow from both.
+B) Libraries link one town's book collection to another's for visitors to borrow from both.
 C) Libraries are usually built near rivers, with bridges that make them easy for visitors to reach.
 D) The library connects people who lack internet access or skills to services that have moved online.",D) The library connects people who lack internet access or skills to services that have moved online.,"A) [literal misreading] The passage mentions no languages; the 'bridge' links people without access or skills to online services.
 B) [out of scope] Inter-library lending is never mentioned; the paragraph is about help with online services.
@@ -550,27 +550,27 @@ C) [literal misreading] 'Bridge' is a metaphor here; nothing is said about where
 AS-VR-EZV-24,"When home internet connections became common, many people predicted that public libraries would fade away. If any fact could be found on a phone in seconds, why would anyone visit a building full of books? Some local governments acted on ... || Q: Which of the following statements would the author most likely agree with?","A) The internet has made libraries unnecessary for most people.
 B) The usefulness of libraries comes largely from being free public spaces, not only from their books.
 C) Libraries should stop lending books and focus only on computers.
-D) Public libraries no longer need government funding.","A) The internet has made libraries unnecessary for most people, since any fact can now be found on a phone in seconds.
+D) Public libraries no longer need government funding.","A) The internet has made libraries unnecessary for most people now that facts can be found on a phone in seconds.
 B) The usefulness of libraries comes largely from being free public spaces, not only from their books.
-C) Libraries should stop lending books altogether and focus only on computers and digital help.
-D) Public libraries no longer need government funding, because their benefits reach so many people.","B) The usefulness of libraries comes largely from being free public spaces, not only from their books.","A) [rejected view] This is the early prediction the author says 'turned out to misunderstand what libraries actually do'.
+C) Libraries should stop lending books and focus on computers and digital help.
+D) Public libraries can now manage without government funding.","B) The usefulness of libraries comes largely from being free public spaces, not only from their books.","A) [rejected view] This is the early prediction the author says 'turned out to misunderstand what libraries actually do'.
 C) [contradiction] The author says 'Books remain central'.
-D) [contradiction] Libraries 'depend on public funding', and their spread-out benefits make them easy to cut.",pending
+D) [contradiction] Libraries 'depend on public funding', which makes them easy to cut when budgets are tight.",pending
 AS-VR-EZV-33,"Along many tropical coasts, the boundary between land and sea is not a beach but a forest. Mangroves are trees that have adapted to grow in salty, waterlogged mud that would kill most plants. Some send up small breathing roots from the ... || Q: Which of the following can be inferred from the passage?","A) Clearing mangroves affects only the land where the trees grew.
 B) Destroying a mangrove forest can harm people who live and work some distance away from it.
 C) Replanting seedlings anywhere on the shore always succeeds.
-D) Mangroves store most of their carbon in their leaves.","A) Clearing mangroves affects only the land where the trees grew, not the coast or the sea beyond it.
+D) Mangroves store most of their carbon in their leaves.","A) Clearing mangroves affects the land where the trees grew but not the coast or the sea beyond it.
 B) Destroying a mangrove forest can harm people who live and work some distance away from it.
-C) Replanting seedlings anywhere on the shore always succeeds once the trees are protected by law.
+C) Replanting seedlings anywhere on the shore succeeds once the trees are protected by law.
 D) Mangroves store most of their carbon in their leaves and trunks rather than in the mud beneath.",B) Destroying a mangrove forest can harm people who live and work some distance away from it.,"A) [reversal] Cutting mangroves can reduce fish catches 'far from the place where the trees once stood'.
 C) [contradiction] Seedlings placed in the wrong part of the shore 'often die'; replanting has had mixed results.
 D) [reversal] Paragraph 4: carbon is stored 'mostly in the deep mud beneath them rather than in the trees themselves'.",pending
 AS-VR-EZV-41,"Most households keep a spare key somewhere: with a neighbour, under a flowerpot, or in a drawer at a relative's house. The spare is rarely used. Yet people who lose their only key, and spend an evening waiting for a locksmith, tend to make ... || Q: According to the passage, what is 'redundancy' as engineers use the term?","A) Repeating the same instruction several times.
 B) Having more than one way of doing something important so that one failure does not stop everything.
 C) Removing parts of a system that are rarely used.
-D) Dismissing workers when a factory closes.","A) Repeating the same instruction several times over, so that no one can misunderstand what must be done.
+D) Dismissing workers when a factory closes.","A) Repeating the same instruction several times over to make sure it is understood.
 B) Having more than one way of doing something important so that one failure does not stop everything.
-C) Removing parts of a system that are rarely used, so that nothing sits idle and wastes money.
+C) Removing rarely used parts of a system to stop them sitting idle and wasting money.
 D) Dismissing workers when a factory closes or no longer has enough work to keep them busy.",B) Having more than one way of doing something important so that one failure does not stop everything.,"A) [wrong sense] This is an everyday meaning of redundancy, not the engineers' sense defined in paragraph 1.
 C) [reversal] Engineers' redundancy means keeping extra parts that sit idle most of the time.
 D) [wrong sense] This is the employment meaning of redundancy, not the engineering one.",pending
@@ -578,20 +578,20 @@ AS-VR-EZV-44,"Most households keep a spare key somewhere: with a neighbour, unde
 B) Spare keys are the most important safety measure in a household.
 C) Organisations should always cut spare capacity to save money.
 D) Every system should have as many backups as possible.","A) Spare capacity can look wasteful in normal times but protects against failure, provided it is chosen sensibly and kept ready.
-B) Spare keys are the most important safety measure in a household, since losing a key wastes a whole evening.
-C) Organisations should always cut spare capacity to save money, because spare parts sit idle most of the time.
-D) Every system should have as many backups as it can possibly afford, since the value of a spare shows only when the main part fails.","A) Spare capacity can look wasteful in normal times but protects against failure, provided it is chosen sensibly and kept ready.","B) [overstatement] The spare key is an illustration of redundancy, not ranked as the most important safety measure.
+B) Spare keys are the most important safety measure a household can have.
+C) Organisations should cut spare capacity to save money on parts that sit idle most of the time.
+D) Every system should have as many backups as it can possibly afford.","A) Spare capacity can look wasteful in normal times but protects against failure, provided it is chosen sensibly and kept ready.","B) [overstatement] The spare key is an illustration of redundancy, not ranked as the most important safety measure.
 C) [reversal] Cutting spare capacity is the temptation the author warns against.
 D) [extreme] Paragraph 4: 'more redundancy is not always better'; backups should be chosen for serious failures.",pending
 AS-VR-PR1-01,"When a large collaboration of psychologists attempted to repeat a hundred published experiments, fewer than half produced results resembling the originals. The finding was widely reported as a scandal, and in part it was one. Some of the ... || Q: Which of the following best expresses the main idea of the passage?","A) Pre-registration guarantees that research findings are true.
 B) Most published psychology experiments are false.
 C) Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.
-D) Replications are usually flawed and should not be trusted.","A) Pre-registration of hypotheses and analysis plans guarantees that research findings are true, so the replication crisis has now been resolved.
-B) Most published psychology experiments are false, because the field relied on small samples, flexible analyses and selective reporting for decades.
+D) Replications are usually flawed and should not be trusted.","A) Pre-registration of hypotheses and analysis plans has resolved the replication crisis by making published findings reliable.
+B) Most published psychology experiments are false, the product of small samples, flexible analyses and selective reporting.
 C) Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.
-D) Replications are usually flawed, since no experiment can ever be repeated exactly with the same participants and setting, so their failures should not be trusted as evidence against original findings.","C) Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.","A) [contradiction] The author says 'These reforms do not guarantee truth'.
+D) Replications differ from the original experiments in participants, setting and many small details of procedure too much for their failures to count as evidence against the findings.","C) Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.","A) [contradiction] The author says 'These reforms do not guarantee truth'; they make self-deception harder, nothing more.
 B) [overstatement] Fewer than half of one set of studies replicated, and a failed replication 'is not, by itself, proof' of falsehood.
-D) [contradiction] The author accepts the episode was 'in part' a scandal and criticises appeals to hidden conditions made after a failure.",pending
+D) [contradiction] The author accepts the episode was 'in part' a scandal; differences between experiments justify caution about one failure, not dismissing replications.",pending
 AS-VR-PR1-02,"When a large collaboration of psychologists attempted to repeat a hundred published experiments, fewer than half produced results resembling the originals. The finding was widely reported as a scandal, and in part it was one. Some of the ... || Q: According to the author, an appeal to ""hidden conditions"" becomes suspect when:","A) the conditions are specified only after a failure and yield no new testable predictions
 B) the conditions concern the mood of participants
 C) the replication was conducted in a different country
@@ -604,9 +604,9 @@ D) [not stated] Large multi-laboratory samples are a reform, not a sign that an 
 AS-VR-PR1-03,"When a large collaboration of psychologists attempted to repeat a hundred published experiments, fewer than half produced results resembling the originals. The finding was widely reported as a scandal, and in part it was one. Some of the ... || Q: The final paragraph's argument relies on which of the following assumptions?","A) Students are taught only replicated findings.
 B) Scientists are generally dishonest.
 C) Respected journals never publish false results.
-D) The rate at which errors are corrected depends substantially on whether checking existing results is rewarded.","A) Students are taught only findings that have already been replicated by independent laboratories.
-B) Scientists are generally dishonest and will check other researchers' published results only when they are paid to do so.
-C) Respected journals never publish false results, so only obscure studies need to be checked again.
+D) The rate at which errors are corrected depends substantially on whether checking existing results is rewarded.","A) Students are taught findings once independent laboratories have replicated them.
+B) Scientists are generally dishonest and check other researchers' results when they are paid to do so.
+C) Respected journals do not publish false results, leaving obscure studies as the ones to check again.
 D) The rate at which errors are corrected depends substantially on whether checking existing results is rewarded.",D) The rate at which errors are corrected depends substantially on whether checking existing results is rewarded.,"A) [contradiction] The paragraph says findings that failed to replicate had been 'taught to students'.
 B) [unsupported] The argument needs only that rewards affect how much checking happens, not that scientists are dishonest.
 C) [contradiction] The paragraph says the failed findings 'were published in respected journals'.",pending
@@ -631,10 +631,10 @@ C) [not stated] No regulatory ban is mentioned; the risk is losing customers to 
 AS-VR-PR1-06,"Insurance works by pooling risks that are individually unpredictable but collectively stable. No one knows whether a particular house will burn down this year, but an insurer covering a million houses can estimate with some confidence how ... || Q: Why, according to the passage, does pooling offer less protection against very large disasters?","A) Reinsurance does not cover large disasters.
 B) Losses from such events strike many policies in the pool at once, rather than independently.
 C) Large disasters are unpredictable.
-D) Homeowners in disaster areas do not buy insurance.","A) Reinsurance does not cover large disasters, so insurers must bear those losses on their own.
+D) Homeowners in disaster areas do not buy insurance.","A) Reinsurance does not cover large disasters, leaving insurers to bear those losses alone.
 B) Losses from such events strike many policies in the pool at once, rather than independently.
-C) Large disasters are inherently unpredictable, so no amount of past data can be used to price them.
-D) Homeowners in disaster-prone areas do not buy insurance, so the pool contains too few policies.","B) Losses from such events strike many policies in the pool at once, rather than independently.","A) [contradiction] Insurers manage correlated risk 'by buying reinsurance'; it becomes more expensive, not unavailable.
+C) Large disasters are inherently unpredictable from past data on claims.
+D) Homeowners in disaster-prone areas do not buy insurance, leaving too few policies in the pool.","B) Losses from such events strike many policies in the pool at once, rather than independently.","A) [contradiction] Insurers manage correlated risk 'by buying reinsurance'; it becomes more expensive, not unavailable.
 C) [wrong reason] The stated reason is that losses are correlated, so the policies in the pool suffer together.
 D) [unsupported] Nothing says such homeowners do not buy insurance; many turn to state-backed schemes when private cover goes.",pending
 AS-VR-PR1-08,"Insurance works by pooling risks that are individually unpredictable but collectively stable. No one knows whether a particular house will burn down this year, but an insurer covering a million houses can estimate with some confidence how ... || Q: The statement ""A premium is not merely a cost; it is a signal"" serves to:","A) explain how insurers calculate premiums
@@ -643,7 +643,7 @@ C) show that homeowners ignore the price of insurance
 D) argue that premiums should always be as high as possible","A) explain how insurers calculate premiums from fifty years of claims data and projected hazards
 B) introduce the idea that suppressing premiums can weaken incentives to reduce exposure to risk
 C) show that homeowners ignore the price of insurance when deciding where to build or buy a house
-D) argue that premiums should always be as high as possible so that people move away from danger",B) introduce the idea that suppressing premiums can weaken incentives to reduce exposure to risk,"A) [not its subject] The sentence opens an argument about incentives, not about how premiums are calculated.
+D) argue that premiums should be as high as possible to push people away from danger",B) introduce the idea that suppressing premiums can weaken incentives to reduce exposure to risk,"A) [not its subject] The sentence opens an argument about incentives, not about how premiums are calculated.
 C) [reversal] The point is that a premium creates an incentive to 'build differently, to move or to invest in protection'.
 D) [extreme] The author calls affordability 'a reasonable aim' and objects only to suppressing the price signal.",pending
 AS-VR-PR1-09,"Literary history is often written as a sequence of influences. A poet reads an older poet, absorbs his manner and then transforms it; the younger writer's achievement is measured by the distance travelled from the model. The scheme is ... || Q: The central claim of the passage is that:","A) later writers are always better than earlier ones

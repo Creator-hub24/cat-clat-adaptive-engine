@@ -1200,7 +1200,7 @@
    "id": "AS-VR-M5-05",
    "letter": "B",
    "old": "aviation's approach to failure is overrated",
-   "new": "aviation's approach to failure is overrated, since its safety record owes more to luck than to its reporting system",
+   "new": "aviation's approach to failure is overrated, and its safety record owes more to luck than to reporting",
    "trap": "contradiction",
    "why_wrong": "The author says the admiration 'is deserved'."
   },
@@ -1208,9 +1208,9 @@
    "id": "AS-VR-M5-05",
    "letter": "C",
    "old": "hospitals should adopt aviation's reporting systems unchanged",
-   "new": "hospitals and courts should adopt aviation's reporting systems unchanged, since every crash investigated makes the next one less likely",
+   "new": "hospitals and courts should copy aviation's reporting procedures unchanged",
    "trap": "reversal",
-   "why_wrong": "The author warns that imported procedures may not work and recommends borrowing a principle instead."
+   "why_wrong": "The author says other fields should borrow aviation's principle rather than its procedures."
   },
   {
    "id": "AS-VR-M5-05",
@@ -1232,15 +1232,15 @@
    "id": "AS-VR-M5-07",
    "letter": "B",
    "old": "be more effective than aviation's system",
-   "new": "be more effective than aviation's system, since each case would teach something new",
+   "new": "learn more than aviation's system does from the variety of its cases",
    "trap": "reversal",
-   "why_wrong": "Because cases differ, 'a lesson from one case may not apply to the next', so such a system would be less effective."
+   "why_wrong": "Without standardised work, lessons from one case do not generalise, so such a system would learn less, not more."
   },
   {
    "id": "AS-VR-M5-07",
    "letter": "D",
    "old": "produce no reports at all",
-   "new": "produce no reports at all, because professionals would fear blame for their errors",
+   "new": "produce no reports from professionals afraid of blame for their errors",
    "trap": "contradiction",
    "why_wrong": "Paragraph 3 says such a system 'may collect many reports' without producing improvement."
   },
@@ -1248,7 +1248,7 @@
    "id": "AS-VR-M5-08",
    "letter": "A",
    "old": "dishonest",
-   "new": "dishonest, deliberately hiding aviation's advantages to win their argument",
+   "new": "dishonest, hiding aviation's advantages to win their argument",
    "trap": "over-reading",
    "why_wrong": "'Rarely mentioned' implies the advocates overlook the conditions, not that they deliberately hide them."
   },
@@ -1272,7 +1272,7 @@
    "id": "AS-VR-M5-10",
    "letter": "A",
    "old": "the change in song is always genetic",
-   "new": "the change in song is always genetic, inherited by urban birds from their parents",
+   "new": "the change in song is genetic, inherited by urban birds from their parents",
    "trap": "contradiction",
    "why_wrong": "A change within minutes shows it 'can be a flexible response rather than an inherited trait'."
   },
@@ -1312,7 +1312,7 @@
    "id": "AS-VR-M5-12",
    "letter": "D",
    "old": "The masking explanation is completely wrong.",
-   "new": "The masking explanation is completely wrong, since higher notes do not carry as far as lower ones.",
+   "new": "The masking explanation is completely wrong about why urban birds sing higher.",
    "trap": "extreme",
    "why_wrong": "Masking is 'plausible' and partly supported by experiments; it is incomplete, not wrong."
   },
@@ -1344,7 +1344,7 @@
    "id": "AS-VR-M5-14",
    "letter": "B",
    "old": "the practice of reading documents aloud",
-   "new": "the practice of reading documents aloud before witnesses so that their terms are understood",
+   "new": "the practice of reading documents aloud before witnesses who confirm the terms",
    "trap": "not stated",
    "why_wrong": "Reading aloud is never mentioned; the term is defined as requirements that slow people down."
   },
@@ -1408,7 +1408,7 @@
    "id": "AS-VR-EZV-01",
    "letter": "D",
    "old": "Farmers refused to travel by train unless trains followed local time.",
-   "new": "Farmers refused to travel by train at all unless the trains ran to the same local time that their own market towns kept.",
+   "new": "Farmers refused to travel by train unless the trains ran to the same local time that their own market towns kept.",
    "trap": "contradiction",
    "why_wrong": "Paragraph 1 says the farmer 'did not care' whether his clock agreed with a distant city's."
   },
@@ -1432,7 +1432,7 @@
    "id": "AS-VR-EZV-03",
    "letter": "D",
    "old": "Time zones were designed to make clocks match the sun more closely.",
-   "new": "Time zones were designed mainly to make every town's clocks match the position of the local sun more closely.",
+   "new": "Time zones were designed mainly to make each town's clocks match the position of the local sun more closely.",
    "trap": "reversal",
    "why_wrong": "The zones made clocks 'less faithful to the local sun'."
   },
@@ -1440,7 +1440,7 @@
    "id": "AS-VR-EZV-13",
    "letter": "A",
    "old": "Because residents prefer streets without trees.",
-   "new": "Because residents generally prefer streets without trees, so many new trees are later removed.",
+   "new": "Because residents generally prefer streets without trees and have many new trees removed.",
    "trap": "contradiction",
    "why_wrong": "Paragraph 2 says people linger longer near greenery and report less stress in leafy areas."
   },
@@ -1472,7 +1472,7 @@
    "id": "AS-VR-EZV-23",
    "letter": "B",
    "old": "Libraries link one town's book collection to another's.",
-   "new": "Libraries link one town's book collection to another's, so that visitors can borrow from both.",
+   "new": "Libraries link one town's book collection to another's for visitors to borrow from both.",
    "trap": "out of scope",
    "why_wrong": "Inter-library lending is never mentioned; the paragraph is about help with online services."
   },
@@ -1488,7 +1488,7 @@
    "id": "AS-VR-EZV-24",
    "letter": "A",
    "old": "The internet has made libraries unnecessary for most people.",
-   "new": "The internet has made libraries unnecessary for most people, since any fact can now be found on a phone in seconds.",
+   "new": "The internet has made libraries unnecessary for most people now that facts can be found on a phone in seconds.",
    "trap": "rejected view",
    "why_wrong": "This is the early prediction the author says 'turned out to misunderstand what libraries actually do'."
   },
@@ -1496,7 +1496,7 @@
    "id": "AS-VR-EZV-24",
    "letter": "C",
    "old": "Libraries should stop lending books and focus only on computers.",
-   "new": "Libraries should stop lending books altogether and focus only on computers and digital help.",
+   "new": "Libraries should stop lending books and focus on computers and digital help.",
    "trap": "contradiction",
    "why_wrong": "The author says 'Books remain central'."
   },
@@ -1504,15 +1504,15 @@
    "id": "AS-VR-EZV-24",
    "letter": "D",
    "old": "Public libraries no longer need government funding.",
-   "new": "Public libraries no longer need government funding, because their benefits reach so many people.",
+   "new": "Public libraries can now manage without government funding.",
    "trap": "contradiction",
-   "why_wrong": "Libraries 'depend on public funding', and their spread-out benefits make them easy to cut."
+   "why_wrong": "Libraries 'depend on public funding', which makes them easy to cut when budgets are tight."
   },
   {
    "id": "AS-VR-EZV-33",
    "letter": "A",
    "old": "Clearing mangroves affects only the land where the trees grew.",
-   "new": "Clearing mangroves affects only the land where the trees grew, not the coast or the sea beyond it.",
+   "new": "Clearing mangroves affects the land where the trees grew but not the coast or the sea beyond it.",
    "trap": "reversal",
    "why_wrong": "Cutting mangroves can reduce fish catches 'far from the place where the trees once stood'."
   },
@@ -1520,7 +1520,7 @@
    "id": "AS-VR-EZV-33",
    "letter": "C",
    "old": "Replanting seedlings anywhere on the shore always succeeds.",
-   "new": "Replanting seedlings anywhere on the shore always succeeds once the trees are protected by law.",
+   "new": "Replanting seedlings anywhere on the shore succeeds once the trees are protected by law.",
    "trap": "contradiction",
    "why_wrong": "Seedlings placed in the wrong part of the shore 'often die'; replanting has had mixed results."
   },
@@ -1536,7 +1536,7 @@
    "id": "AS-VR-EZV-41",
    "letter": "A",
    "old": "Repeating the same instruction several times.",
-   "new": "Repeating the same instruction several times over, so that no one can misunderstand what must be done.",
+   "new": "Repeating the same instruction several times over to make sure it is understood.",
    "trap": "wrong sense",
    "why_wrong": "This is an everyday meaning of redundancy, not the engineers' sense defined in paragraph 1."
   },
@@ -1544,7 +1544,7 @@
    "id": "AS-VR-EZV-41",
    "letter": "C",
    "old": "Removing parts of a system that are rarely used.",
-   "new": "Removing parts of a system that are rarely used, so that nothing sits idle and wastes money.",
+   "new": "Removing rarely used parts of a system to stop them sitting idle and wasting money.",
    "trap": "reversal",
    "why_wrong": "Engineers' redundancy means keeping extra parts that sit idle most of the time."
   },
@@ -1560,7 +1560,7 @@
    "id": "AS-VR-EZV-44",
    "letter": "B",
    "old": "Spare keys are the most important safety measure in a household.",
-   "new": "Spare keys are the most important safety measure in a household, since losing a key wastes a whole evening.",
+   "new": "Spare keys are the most important safety measure a household can have.",
    "trap": "overstatement",
    "why_wrong": "The spare key is an illustration of redundancy, not ranked as the most important safety measure."
   },
@@ -1568,7 +1568,7 @@
    "id": "AS-VR-EZV-44",
    "letter": "C",
    "old": "Organisations should always cut spare capacity to save money.",
-   "new": "Organisations should always cut spare capacity to save money, because spare parts sit idle most of the time.",
+   "new": "Organisations should cut spare capacity to save money on parts that sit idle most of the time.",
    "trap": "reversal",
    "why_wrong": "Cutting spare capacity is the temptation the author warns against."
   },
@@ -1576,7 +1576,7 @@
    "id": "AS-VR-EZV-44",
    "letter": "D",
    "old": "Every system should have as many backups as possible.",
-   "new": "Every system should have as many backups as it can possibly afford, since the value of a spare shows only when the main part fails.",
+   "new": "Every system should have as many backups as it can possibly afford.",
    "trap": "extreme",
    "why_wrong": "Paragraph 4: 'more redundancy is not always better'; backups should be chosen for serious failures."
   },
@@ -1584,15 +1584,15 @@
    "id": "AS-VR-PR1-01",
    "letter": "A",
    "old": "Pre-registration guarantees that research findings are true.",
-   "new": "Pre-registration of hypotheses and analysis plans guarantees that research findings are true, so the replication crisis has now been resolved.",
+   "new": "Pre-registration of hypotheses and analysis plans has resolved the replication crisis by making published findings reliable.",
    "trap": "contradiction",
-   "why_wrong": "The author says 'These reforms do not guarantee truth'."
+   "why_wrong": "The author says 'These reforms do not guarantee truth'; they make self-deception harder, nothing more."
   },
   {
    "id": "AS-VR-PR1-01",
    "letter": "B",
    "old": "Most published psychology experiments are false.",
-   "new": "Most published psychology experiments are false, because the field relied on small samples, flexible analyses and selective reporting for decades.",
+   "new": "Most published psychology experiments are false, the product of small samples, flexible analyses and selective reporting.",
    "trap": "overstatement",
    "why_wrong": "Fewer than half of one set of studies replicated, and a failed replication 'is not, by itself, proof' of falsehood."
   },
@@ -1600,9 +1600,9 @@
    "id": "AS-VR-PR1-01",
    "letter": "D",
    "old": "Replications are usually flawed and should not be trusted.",
-   "new": "Replications are usually flawed, since no experiment can ever be repeated exactly with the same participants and setting, so their failures should not be trusted as evidence against original findings.",
+   "new": "Replications differ from the original experiments in participants, setting and many small details of procedure too much for their failures to count as evidence against the findings.",
    "trap": "contradiction",
-   "why_wrong": "The author accepts the episode was 'in part' a scandal and criticises appeals to hidden conditions made after a failure."
+   "why_wrong": "The author accepts the episode was 'in part' a scandal; differences between experiments justify caution about one failure, not dismissing replications."
   },
   {
    "id": "AS-VR-PR1-02",
@@ -1632,7 +1632,7 @@
    "id": "AS-VR-PR1-03",
    "letter": "A",
    "old": "Students are taught only replicated findings.",
-   "new": "Students are taught only findings that have already been replicated by independent laboratories.",
+   "new": "Students are taught findings once independent laboratories have replicated them.",
    "trap": "contradiction",
    "why_wrong": "The paragraph says findings that failed to replicate had been 'taught to students'."
   },
@@ -1640,7 +1640,7 @@
    "id": "AS-VR-PR1-03",
    "letter": "B",
    "old": "Scientists are generally dishonest.",
-   "new": "Scientists are generally dishonest and will check other researchers' published results only when they are paid to do so.",
+   "new": "Scientists are generally dishonest and check other researchers' results when they are paid to do so.",
    "trap": "unsupported",
    "why_wrong": "The argument needs only that rewards affect how much checking happens, not that scientists are dishonest."
   },
@@ -1648,7 +1648,7 @@
    "id": "AS-VR-PR1-03",
    "letter": "C",
    "old": "Respected journals never publish false results.",
-   "new": "Respected journals never publish false results, so only obscure studies need to be checked again.",
+   "new": "Respected journals do not publish false results, leaving obscure studies as the ones to check again.",
    "trap": "contradiction",
    "why_wrong": "The paragraph says the failed findings 'were published in respected journals'."
   },
@@ -1704,7 +1704,7 @@
    "id": "AS-VR-PR1-06",
    "letter": "A",
    "old": "Reinsurance does not cover large disasters.",
-   "new": "Reinsurance does not cover large disasters, so insurers must bear those losses on their own.",
+   "new": "Reinsurance does not cover large disasters, leaving insurers to bear those losses alone.",
    "trap": "contradiction",
    "why_wrong": "Insurers manage correlated risk 'by buying reinsurance'; it becomes more expensive, not unavailable."
   },
@@ -1712,7 +1712,7 @@
    "id": "AS-VR-PR1-06",
    "letter": "C",
    "old": "Large disasters are unpredictable.",
-   "new": "Large disasters are inherently unpredictable, so no amount of past data can be used to price them.",
+   "new": "Large disasters are inherently unpredictable from past data on claims.",
    "trap": "wrong reason",
    "why_wrong": "The stated reason is that losses are correlated, so the policies in the pool suffer together."
   },
@@ -1720,7 +1720,7 @@
    "id": "AS-VR-PR1-06",
    "letter": "D",
    "old": "Homeowners in disaster areas do not buy insurance.",
-   "new": "Homeowners in disaster-prone areas do not buy insurance, so the pool contains too few policies.",
+   "new": "Homeowners in disaster-prone areas do not buy insurance, leaving too few policies in the pool.",
    "trap": "unsupported",
    "why_wrong": "Nothing says such homeowners do not buy insurance; many turn to state-backed schemes when private cover goes."
   },
@@ -1744,7 +1744,7 @@
    "id": "AS-VR-PR1-08",
    "letter": "D",
    "old": "argue that premiums should always be as high as possible",
-   "new": "argue that premiums should always be as high as possible so that people move away from danger",
+   "new": "argue that premiums should be as high as possible to push people away from danger",
    "trap": "extreme",
    "why_wrong": "The author calls affordability 'a reasonable aim' and objects only to suppressing the price signal."
   },
