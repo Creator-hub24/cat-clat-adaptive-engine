@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:32:36.804266+00:00"
+    "updated_at": "2026-12-09T18:34:23.615809+00:00"
   },
   "questions": [
     {
@@ -8696,10 +8696,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Reformers who wish to improve public services often propose giving citizens more choice: of school, of hospital, of pension provider. The reasoning is familiar from markets. Providers who must attract users will try harder to please them, and users who can leave a poor provider will push quality upward simply by leaving. In some services the mechanism works roughly as promised. In others it produces results that surprise its advocates.\nThe mechanism depends on three conditions that are easy to assume and hard to secure. Users must be able to judge quality, at least roughly; they must be able to act on their judgement at a tolerable cost; and providers must gain something when users arrive and lose something when they depart. Where any condition fails, choice may still be offered, but it will not discipline anyone.\nConsider each in turn. Many public services are bought rarely and judged only in retrospect. A parent chooses a school once for each child and learns its quality years later, by which time switching is costly and the evidence is mixed with everything else that happened in the child's life. Where users cannot judge, providers compete on what can be seen — buildings, brochures, published scores — rather than on what matters. Second, the cost of acting may fall unevenly. Families with cars and flexible jobs can travel to a better school; others cannot, so choice may sort users by circumstance rather than lifting standards for all. Third, if funding does not follow users, or if a popular provider cannot expand, the arrival of new users brings congestion rather than reward, and the departure of others brings relief rather than pressure.\nEven where all three conditions hold, choice can shift costs in ways its advocates rarely discuss. Providers that compete for users have an incentive to attract the users who are cheapest to serve: the healthy patient, the able pupil, the pension saver with a large and stable balance. Unless funding is adjusted for the needs of each user, competition may improve the service offered to the easy cases while the difficult ones are passed from provider to provider. Regulators can try to prevent such selection, but the rules required to do so are complex, and providers usually understand their own users far better than the regulators who supervise them.\nChoice also has a cost for the users themselves, which is the effort of choosing. Comparing schools or pension funds takes time, information and a certain confidence in dealing with institutions, and these are distributed as unevenly as income. A reform that relies on users to discipline providers will be most effective for those best equipped to choose, and the gap between them and everyone else may widen even as average quality improves.\nNone of this shows that choice is a mistake. It shows that \"choice\" names not a single policy but a family of arrangements whose effects depend on details that are usually settled after the slogan has been adopted. A reform that announces choice without securing the conditions under which it works is likely to deliver the appearance of competition without its substance — and may leave those least able to choose with providers that others have abandoned.\n\nThe author's main point is that:",
       "options": {
-        "A": "choice in public services always harms the poor and should therefore be abandoned",
+        "A": "choice in public services always harms the poor and should be abandoned",
         "B": "the benefits of choice depend on conditions that reforms often fail to secure",
-        "C": "parents are unable to judge the quality of schools, so school choice should be withdrawn",
-        "D": "public services should be run exactly like markets, with providers competing for every user"
+        "C": "parents' poor judgement of school quality is the main reason school choice has failed",
+        "D": "public services should be run like markets, with providers competing for users"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -8714,7 +8714,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c65995623e9fb6d4b9b36fa0959f80999c7a595a40f615aab836c8f2845aefc8"
+      "text_hash": "8375eeebec9cab58a63c7035559934d9eddb799ee36b2d7aa4413460aec121ec"
     },
     {
       "id": "AS-VR-M3-02",
@@ -8748,9 +8748,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Reformers who wish to improve public services often propose giving citizens more choice: of school, of hospital, of pension provider. The reasoning is familiar from markets. Providers who must attract users will try harder to please them, and users who can leave a poor provider will push quality upward simply by leaving. In some services the mechanism works roughly as promised. In others it produces results that surprise its advocates.\nThe mechanism depends on three conditions that are easy to assume and hard to secure. Users must be able to judge quality, at least roughly; they must be able to act on their judgement at a tolerable cost; and providers must gain something when users arrive and lose something when they depart. Where any condition fails, choice may still be offered, but it will not discipline anyone.\nConsider each in turn. Many public services are bought rarely and judged only in retrospect. A parent chooses a school once for each child and learns its quality years later, by which time switching is costly and the evidence is mixed with everything else that happened in the child's life. Where users cannot judge, providers compete on what can be seen — buildings, brochures, published scores — rather than on what matters. Second, the cost of acting may fall unevenly. Families with cars and flexible jobs can travel to a better school; others cannot, so choice may sort users by circumstance rather than lifting standards for all. Third, if funding does not follow users, or if a popular provider cannot expand, the arrival of new users brings congestion rather than reward, and the departure of others brings relief rather than pressure.\nEven where all three conditions hold, choice can shift costs in ways its advocates rarely discuss. Providers that compete for users have an incentive to attract the users who are cheapest to serve: the healthy patient, the able pupil, the pension saver with a large and stable balance. Unless funding is adjusted for the needs of each user, competition may improve the service offered to the easy cases while the difficult ones are passed from provider to provider. Regulators can try to prevent such selection, but the rules required to do so are complex, and providers usually understand their own users far better than the regulators who supervise them.\nChoice also has a cost for the users themselves, which is the effort of choosing. Comparing schools or pension funds takes time, information and a certain confidence in dealing with institutions, and these are distributed as unevenly as income. A reform that relies on users to discipline providers will be most effective for those best equipped to choose, and the gap between them and everyone else may widen even as average quality improves.\nNone of this shows that choice is a mistake. It shows that \"choice\" names not a single policy but a family of arrangements whose effects depend on details that are usually settled after the slogan has been adopted. A reform that announces choice without securing the conditions under which it works is likely to deliver the appearance of competition without its substance — and may leave those least able to choose with providers that others have abandoned.\n\nThe author would most likely agree that a school-choice scheme in which funding follows pupils but only families with cars can reach the better schools would:",
       "options": {
-        "A": "be preferable to having no choice at all in every case, whatever its effect on how pupils are sorted",
-        "B": "fail only because parents cannot judge school quality until years after they have chosen",
-        "C": "satisfy all three conditions for choice to work, since funding follows each pupil it attracts",
+        "A": "be preferable to having no choice, whatever its effect on how pupils are sorted",
+        "B": "fail mainly because parents judge school quality years after they have chosen",
+        "C": "meet the conditions for choice to work by letting funding follow each pupil it attracts",
         "D": "risk sorting pupils by circumstance even if providers are rewarded for attracting them"
       },
       "correct_answer": "D",
@@ -8766,7 +8766,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "ae20dfdef821fc49dfb3b6d3c4fa38d3869745551041ef7f58b9097f6888928c"
+      "text_hash": "f5235525bb0306b9a1effd3d170ae0cc8105493c014b9d857fb7fcb19294773f"
     },
     {
       "id": "AS-VR-M3-04",
@@ -8776,8 +8776,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Reformers who wish to improve public services often propose giving citizens more choice: of school, of hospital, of pension provider. The reasoning is familiar from markets. Providers who must attract users will try harder to please them, and users who can leave a poor provider will push quality upward simply by leaving. In some services the mechanism works roughly as promised. In others it produces results that surprise its advocates.\nThe mechanism depends on three conditions that are easy to assume and hard to secure. Users must be able to judge quality, at least roughly; they must be able to act on their judgement at a tolerable cost; and providers must gain something when users arrive and lose something when they depart. Where any condition fails, choice may still be offered, but it will not discipline anyone.\nConsider each in turn. Many public services are bought rarely and judged only in retrospect. A parent chooses a school once for each child and learns its quality years later, by which time switching is costly and the evidence is mixed with everything else that happened in the child's life. Where users cannot judge, providers compete on what can be seen — buildings, brochures, published scores — rather than on what matters. Second, the cost of acting may fall unevenly. Families with cars and flexible jobs can travel to a better school; others cannot, so choice may sort users by circumstance rather than lifting standards for all. Third, if funding does not follow users, or if a popular provider cannot expand, the arrival of new users brings congestion rather than reward, and the departure of others brings relief rather than pressure.\nEven where all three conditions hold, choice can shift costs in ways its advocates rarely discuss. Providers that compete for users have an incentive to attract the users who are cheapest to serve: the healthy patient, the able pupil, the pension saver with a large and stable balance. Unless funding is adjusted for the needs of each user, competition may improve the service offered to the easy cases while the difficult ones are passed from provider to provider. Regulators can try to prevent such selection, but the rules required to do so are complex, and providers usually understand their own users far better than the regulators who supervise them.\nChoice also has a cost for the users themselves, which is the effort of choosing. Comparing schools or pension funds takes time, information and a certain confidence in dealing with institutions, and these are distributed as unevenly as income. A reform that relies on users to discipline providers will be most effective for those best equipped to choose, and the gap between them and everyone else may widen even as average quality improves.\nNone of this shows that choice is a mistake. It shows that \"choice\" names not a single policy but a family of arrangements whose effects depend on details that are usually settled after the slogan has been adopted. A reform that announces choice without securing the conditions under which it works is likely to deliver the appearance of competition without its substance — and may leave those least able to choose with providers that others have abandoned.\n\nThe final clause, \"may leave those least able to choose with providers that others have abandoned\", primarily serves to:",
       "options": {
-        "A": "introduce an entirely new argument against choice, one that the passage has not raised at any earlier point",
-        "B": "show that providers abandoned by others always improve once the pressure of competition is removed",
+        "A": "introduce a new argument against choice that the passage has not raised before",
+        "B": "show that providers abandoned by others tend to improve once competitive pressure is removed",
         "C": "point out a distributional cost that can arise when choice is introduced without its supporting conditions",
         "D": "suggest that choice should be limited to wealthy families who are best equipped to choose well"
       },
@@ -8794,7 +8794,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "93f71a1bf251e2793261db66a9386a2597405393353bed694ba03f4a3815c9db"
+      "text_hash": "65cf05e0669f1e1b54d182d2f191f396b4dbd5ccd1e58a84a290a4b0021beb14"
     },
     {
       "id": "AS-VR-M3-05",
@@ -8829,8 +8829,8 @@
       "question_text": "Passage: On a handful of nights each year, many corals on a reef release their eggs and sperm into the water within the same hour or two. The synchrony is remarkable because corals have no nervous system in the usual sense and no means of seeing one another. Each colony must read the same environmental cues and respond to them in the same way. For decades researchers have tried to work out which cues matter.\nTemperature sets the season. As water warms in spring, colonies mature their gametes, so that by early summer they are ready to spawn. But a season is too broad a window: if colonies released their gametes on any warm night, the chance that eggs and sperm from different colonies would meet would be small. The moon appears to narrow the window to a few nights. Experiments in which corals were kept under artificial moonlight showed that shifting the lunar cycle shifted spawning. Finally, the hour is set by the onset of darkness after sunset, which corals detect through light-sensitive proteins in their tissues.\nThis layered system has an elegance that invites admiration, but it also has a vulnerability. Each cue is reliable only because its relationship to the others has been stable over long periods. Warming oceans may advance the maturation of gametes so that they are ready before the usual lunar window, or are past their best by the time it arrives. Artificial light near coasts may blur the darkness cue. A colony that spawns on the wrong night does not fail completely; it simply releases gametes into water where few others are present, which for a species that depends on cross-fertilisation amounts to the same thing.\nThe cues are not equally well understood. The role of temperature has been studied for longest, and the role of darkness has been traced to particular light-sensitive proteins, but the means by which a colony registers the phase of the moon remains partly obscure. Moonlight differs from the dark of a cloudy night by a very small quantity of light, and a colony must distinguish the gradual waxing of that light over several nights from the random variation caused by weather and turbidity. Some researchers suspect that the colonies integrate the cue over many nights rather than responding to any single one, which would make the system robust to an overcast evening but slow to adjust if the relationship between the cues were disturbed.\nThat slowness matters because the cues are no longer changing together. The moon keeps its schedule regardless of what happens on Earth, and sunset arrives at the same time it always has; it is the temperature cue, and with it the ripening of gametes, that is moving.\nSome observers have reported that spawning on certain reefs has become less tightly synchronised in recent years, with different colonies of the same species releasing on different nights. The data are patchy and the causes debated. But if the trend is real, it illustrates a general point: a system that coordinates without communication can lose its coordination without anything visibly breaking.\n\nThe statement that spawning on the wrong night \"amounts to the same thing\" as failing completely implies that:",
       "options": {
         "A": "fertilisation success depends on the presence of gametes from other colonies at the same time",
-        "B": "the eggs released on the wrong night are biologically defective and so cannot develop into larvae at all",
-        "C": "corals can self-fertilise if necessary, so a mistimed release does little real harm",
+        "B": "the eggs released on the wrong night are biologically defective and unable to develop into larvae",
+        "C": "corals can self-fertilise if needed, and a mistimed release does little real harm",
         "D": "artificial light near the coast destroys coral gametes before they can be fertilised"
       },
       "correct_answer": "A",
@@ -8846,7 +8846,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "55da98cbf6ac13a20461df358f8f9a3aa3bd481b293332c2675a357454849f41"
+      "text_hash": "a3ee57dd993b4916366f372c4cc52b47785e194793200c0a8e8966d825364fb9"
     },
     {
       "id": "AS-VR-M3-07",
@@ -8857,9 +8857,9 @@
       "question_text": "Passage: On a handful of nights each year, many corals on a reef release their eggs and sperm into the water within the same hour or two. The synchrony is remarkable because corals have no nervous system in the usual sense and no means of seeing one another. Each colony must read the same environmental cues and respond to them in the same way. For decades researchers have tried to work out which cues matter.\nTemperature sets the season. As water warms in spring, colonies mature their gametes, so that by early summer they are ready to spawn. But a season is too broad a window: if colonies released their gametes on any warm night, the chance that eggs and sperm from different colonies would meet would be small. The moon appears to narrow the window to a few nights. Experiments in which corals were kept under artificial moonlight showed that shifting the lunar cycle shifted spawning. Finally, the hour is set by the onset of darkness after sunset, which corals detect through light-sensitive proteins in their tissues.\nThis layered system has an elegance that invites admiration, but it also has a vulnerability. Each cue is reliable only because its relationship to the others has been stable over long periods. Warming oceans may advance the maturation of gametes so that they are ready before the usual lunar window, or are past their best by the time it arrives. Artificial light near coasts may blur the darkness cue. A colony that spawns on the wrong night does not fail completely; it simply releases gametes into water where few others are present, which for a species that depends on cross-fertilisation amounts to the same thing.\nThe cues are not equally well understood. The role of temperature has been studied for longest, and the role of darkness has been traced to particular light-sensitive proteins, but the means by which a colony registers the phase of the moon remains partly obscure. Moonlight differs from the dark of a cloudy night by a very small quantity of light, and a colony must distinguish the gradual waxing of that light over several nights from the random variation caused by weather and turbidity. Some researchers suspect that the colonies integrate the cue over many nights rather than responding to any single one, which would make the system robust to an overcast evening but slow to adjust if the relationship between the cues were disturbed.\nThat slowness matters because the cues are no longer changing together. The moon keeps its schedule regardless of what happens on Earth, and sunset arrives at the same time it always has; it is the temperature cue, and with it the ripening of gametes, that is moving.\nSome observers have reported that spawning on certain reefs has become less tightly synchronised in recent years, with different colonies of the same species releasing on different nights. The data are patchy and the causes debated. But if the trend is real, it illustrates a general point: a system that coordinates without communication can lose its coordination without anything visibly breaking.\n\nThe author's concern about warming oceans relies on the assumption that:",
       "options": {
         "A": "the lunar cycle itself will shift as the oceans warm, carrying the spawning window along with the ripening of gametes",
-        "B": "corals will stop responding to darkness altogether once coastal waters become warmer",
+        "B": "corals will stop responding to darkness once coastal waters become warmer",
         "C": "maturation timing and the lunar cue may shift relative to each other because only one responds to temperature",
-        "D": "all coral species on a reef spawn on exactly the same night, whatever the water temperature"
+        "D": "the coral species on a reef spawn on the same night in warm and cool years alike"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -8874,7 +8874,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "ede73f072e15f33f1474e63403b9b11dd94e0a1402a1c5f4d87a302043c25495"
+      "text_hash": "5b21a4e3d9d173a0602bc07556e50e9ccd6e4f10af177c975594dd310df830f3"
     },
     {
       "id": "AS-VR-M3-08",
@@ -8908,8 +8908,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Legal systems are built to remember. Statutes, judgments and contracts are recorded so that later disputes can be settled by reference to what was decided before. Yet every mature legal system also contains devices for forgetting: limitation periods after which a claim cannot be brought, the expunging of certain criminal records, the discharge of debts in bankruptcy. These devices are sometimes described as concessions to practicality — evidence decays and witnesses die — but that description misses much of their purpose.\nConsider the limitation period. If its only rationale were the decay of evidence, one would expect its length to vary with the kind of evidence involved: short where claims rest on memory, long where they rest on documents. Some systems do make such distinctions, but most limitation rules are surprisingly uniform, and many apply even where the evidence is perfectly preserved. The better explanation is that limitation also protects a different interest: the ability of people to organise their lives on the assumption that old matters are settled. A business that has not been sued for a decade invests, hires and borrows as if it will not be. Allowing ancient claims would make that assumption unsafe for everyone, including those who will never face such a claim.\nThe discharge of debt rests on a similar logic. A debtor who could never escape her obligations would have little reason to earn more, since every gain would pass to her creditors. Forgiving the remainder may cost those creditors little in practice and gives the debtor a reason to return to productive life. Here forgetting is not a reluctant tolerance of imperfect records but a deliberate design for the future.\nThe device of expungement shows the same purpose from another angle. A criminal record that follows a person indefinitely makes it hard for her to find work or housing, and those difficulties are themselves associated with reoffending. A rule that clears certain records after a period without further offences therefore serves the public as well as the offender: it removes an obstacle to the very behaviour the criminal law hopes to encourage. The rule does not pretend that the offence did not happen. It declares that, for most purposes, the offence should no longer count.\nEach of these devices thus involves a judgement about when the value of remembering is outweighed by the value of allowing people to act as if a matter were closed. The judgement varies by society and by period, and it is often contested, but the existence of such devices in almost every legal tradition suggests that law has always treated forgetting as one of its tools rather than as a defect in its memory.\nThe rise of permanent digital records has made such forgetting harder to achieve. A conviction expunged from the official register may survive indefinitely in a newspaper archive or a search index. The law can still forget; the wider society increasingly cannot. Whether legal forgetting can retain its purpose when its effects are confined to the courtroom is one of the more interesting questions facing legal systems today.\n\nThe passage argues primarily that legal devices for forgetting:",
       "options": {
-        "A": "should be abolished in the digital age, since permanent records make them pointless",
-        "B": "are unique to modern legal systems, having appeared only with permanent digital records",
+        "A": "have been made pointless by permanent digital records and should be abolished",
+        "B": "are unique to modern legal systems and arose with permanent digital records",
         "C": "exist mainly because evidence becomes unreliable over time, as memories fade, witnesses die and documents decay",
         "D": "serve a forward-looking purpose of allowing people to rely on settled matters and rebuild their lives"
       },
@@ -8926,7 +8926,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "6ce0927592b43986d5242541b813eba0af40c404bb7d491ae3feed06be8d3d99"
+      "text_hash": "6b8e72d4413f80c5b6ba12168696f4bcea4a8892cd8a1deca6f82c25f0d193ad"
     },
     {
       "id": "AS-VR-M3-10",
@@ -8936,10 +8936,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Legal systems are built to remember. Statutes, judgments and contracts are recorded so that later disputes can be settled by reference to what was decided before. Yet every mature legal system also contains devices for forgetting: limitation periods after which a claim cannot be brought, the expunging of certain criminal records, the discharge of debts in bankruptcy. These devices are sometimes described as concessions to practicality — evidence decays and witnesses die — but that description misses much of their purpose.\nConsider the limitation period. If its only rationale were the decay of evidence, one would expect its length to vary with the kind of evidence involved: short where claims rest on memory, long where they rest on documents. Some systems do make such distinctions, but most limitation rules are surprisingly uniform, and many apply even where the evidence is perfectly preserved. The better explanation is that limitation also protects a different interest: the ability of people to organise their lives on the assumption that old matters are settled. A business that has not been sued for a decade invests, hires and borrows as if it will not be. Allowing ancient claims would make that assumption unsafe for everyone, including those who will never face such a claim.\nThe discharge of debt rests on a similar logic. A debtor who could never escape her obligations would have little reason to earn more, since every gain would pass to her creditors. Forgiving the remainder may cost those creditors little in practice and gives the debtor a reason to return to productive life. Here forgetting is not a reluctant tolerance of imperfect records but a deliberate design for the future.\nThe device of expungement shows the same purpose from another angle. A criminal record that follows a person indefinitely makes it hard for her to find work or housing, and those difficulties are themselves associated with reoffending. A rule that clears certain records after a period without further offences therefore serves the public as well as the offender: it removes an obstacle to the very behaviour the criminal law hopes to encourage. The rule does not pretend that the offence did not happen. It declares that, for most purposes, the offence should no longer count.\nEach of these devices thus involves a judgement about when the value of remembering is outweighed by the value of allowing people to act as if a matter were closed. The judgement varies by society and by period, and it is often contested, but the existence of such devices in almost every legal tradition suggests that law has always treated forgetting as one of its tools rather than as a defect in its memory.\nThe rise of permanent digital records has made such forgetting harder to achieve. A conviction expunged from the official register may survive indefinitely in a newspaper archive or a search index. The law can still forget; the wider society increasingly cannot. Whether legal forgetting can retain its purpose when its effects are confined to the courtroom is one of the more interesting questions facing legal systems today.\n\nThe author uses the observation that limitation rules apply \"even where the evidence is perfectly preserved\" to:",
       "options": {
-        "A": "argue that limitation periods should be lengthened wherever the evidence is well preserved",
+        "A": "argue that limitation periods should be longer for claims whose evidence is well preserved",
         "B": "prove that evidence decay is wholly irrelevant to how the law sets limitation periods",
         "C": "show that evidence decay cannot be the whole rationale for limitation periods",
-        "D": "criticise legal systems for applying limitation rules inconsistently across kinds of claim"
+        "D": "criticise legal systems for applying limitation rules unevenly"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -8954,7 +8954,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "39b87fd1d563341f1e66febdf4dd0382f7052c99066653bf630f29e927f13ef0"
+      "text_hash": "cfc2ba6e895fedddd7d320e77491dcbe2498a617741409aabd47839b5d8b1b10"
     },
     {
       "id": "AS-VR-M3-11",
@@ -8988,7 +8988,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Legal systems are built to remember. Statutes, judgments and contracts are recorded so that later disputes can be settled by reference to what was decided before. Yet every mature legal system also contains devices for forgetting: limitation periods after which a claim cannot be brought, the expunging of certain criminal records, the discharge of debts in bankruptcy. These devices are sometimes described as concessions to practicality — evidence decays and witnesses die — but that description misses much of their purpose.\nConsider the limitation period. If its only rationale were the decay of evidence, one would expect its length to vary with the kind of evidence involved: short where claims rest on memory, long where they rest on documents. Some systems do make such distinctions, but most limitation rules are surprisingly uniform, and many apply even where the evidence is perfectly preserved. The better explanation is that limitation also protects a different interest: the ability of people to organise their lives on the assumption that old matters are settled. A business that has not been sued for a decade invests, hires and borrows as if it will not be. Allowing ancient claims would make that assumption unsafe for everyone, including those who will never face such a claim.\nThe discharge of debt rests on a similar logic. A debtor who could never escape her obligations would have little reason to earn more, since every gain would pass to her creditors. Forgiving the remainder may cost those creditors little in practice and gives the debtor a reason to return to productive life. Here forgetting is not a reluctant tolerance of imperfect records but a deliberate design for the future.\nThe device of expungement shows the same purpose from another angle. A criminal record that follows a person indefinitely makes it hard for her to find work or housing, and those difficulties are themselves associated with reoffending. A rule that clears certain records after a period without further offences therefore serves the public as well as the offender: it removes an obstacle to the very behaviour the criminal law hopes to encourage. The rule does not pretend that the offence did not happen. It declares that, for most purposes, the offence should no longer count.\nEach of these devices thus involves a judgement about when the value of remembering is outweighed by the value of allowing people to act as if a matter were closed. The judgement varies by society and by period, and it is often contested, but the existence of such devices in almost every legal tradition suggests that law has always treated forgetting as one of its tools rather than as a defect in its memory.\nThe rise of permanent digital records has made such forgetting harder to achieve. A conviction expunged from the official register may survive indefinitely in a newspaper archive or a search index. The law can still forget; the wider society increasingly cannot. Whether legal forgetting can retain its purpose when its effects are confined to the courtroom is one of the more interesting questions facing legal systems today.\n\nWhich of the following situations most closely reflects the problem described in the final paragraph?",
       "options": {
-        "A": "A court refuses to hear a claim that was filed after the limitation period expired, even though every document relating to it survives.",
+        "A": "A court refuses to hear a claim filed after the limitation period expired, though the documents relating to it survive.",
         "B": "A man whose minor conviction was legally expunged keeps losing job offers because employers find old news reports about it online.",
         "C": "A debtor is discharged from bankruptcy, starts a new business and borrows money from a bank to expand it.",
         "D": "A company destroys its old financial records after ten years, as the law permits it to do."
@@ -9006,7 +9006,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "90a5d93d71330fcabac6f81abe223555f4bad9ba21a388b7ddb1a3cd0e564e7a"
+      "text_hash": "94fc3be86ff88b427ef5320e908c68f35a831710af3d41d33073b28ff7fa5f01"
     },
     {
       "id": "AS-VR-M3-13",
@@ -9064,10 +9064,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Most countries produce detailed maps of where their wealthiest citizens live. Property registers, tax records and commercial surveys locate expensive housing and valuable land with precision, because someone has an interest in knowing. The places where the poorest people live are often mapped far less carefully, if at all. Informal settlements may appear on official maps as blank spaces or as land designated for some purpose it has never served.\nThis neglect is not merely a technical gap. A settlement that does not appear on the map is hard to provide with water, drainage or schools, because those services are planned by reference to mapped streets and registered addresses. Residents without an address may struggle to open bank accounts, receive post or prove where they live when applying for help. Invisibility on paper becomes exclusion in practice.\nIn recent decades, residents of some settlements have begun mapping their own neighbourhoods, counting households, tracing paths and recording which homes lack toilets or water. The results have sometimes persuaded authorities to extend services that had been denied for years. Advocates celebrate these projects as a form of empowerment, and with reason. Yet mapping is not neutral, and becoming visible carries risks as well as benefits. A precise map of an informal settlement is also a precise map for anyone who wishes to clear it. Residents who count themselves may be counted by others for purposes they did not intend.\nSelf-mapping has a further complication: maps fix what is fluid. An informal settlement changes constantly as families arrive, extend their homes, rent rooms to newcomers or leave. A survey that records the settlement as it stood on a particular day can quickly become an instrument for deciding who belongs and who does not. Households that arrived after the count may find themselves excluded from any services or compensation that follow, and some communities have responded by insisting that their maps be updated regularly or treated as a starting point for negotiation rather than as a final register.\nThere is also the question of what the map is allowed to show. Residents may wish to record flooding, the absence of toilets or the distance to the nearest clinic, because these are the facts that support their claims. They may be less eager to record the informal businesses, unregistered rentals and improvised electricity connections on which many households depend, and which authorities could treat as grounds for penalties. The content of a community map is thus itself negotiated, and its makers must decide what visibility is worth the risk.\nThe experience of such projects suggests that the value of being mapped depends less on the map itself than on who controls its use. Where communities retain a say in how their data are shared and acted upon, visibility has tended to bring services. Where data pass straight into the hands of authorities with other priorities, the same information has occasionally hastened eviction. The question is not whether the poor should be on the map, but on whose terms.\n\nThe sentence \"A precise map of an informal settlement is also a precise map for anyone who wishes to clear it\" serves to:",
       "options": {
-        "A": "argue that mapping projects should stop, since visibility brings more risks than benefits",
-        "B": "show that maps of informal settlements are usually inaccurate and quickly fall out of date",
+        "A": "argue that the risks of mapping settlements outweigh its benefits and that projects should stop",
+        "B": "show that maps of informal settlements are usually inaccurate",
         "C": "illustrate how the same information can be used against the people it describes",
-        "D": "prove that authorities always intend to evict the residents of any settlement they map"
+        "D": "prove that authorities always intend to evict the residents of settlements they map"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9082,7 +9082,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "197c125939cba104804a8fb572bbc660874785617feb6f89045e4c43e68f47a3"
+      "text_hash": "fbc34fa57cf2467cd808a3eb3373ff8fe33cb96b0180cc9659cd2ebe856b030b"
     },
     {
       "id": "AS-VR-M3-16",
@@ -9165,9 +9165,9 @@
       "question_text": "Passage: Boredom has a poor reputation. It is treated as a problem to be solved, by entertainment for the young and by productivity tools for adults, and the devices most of us carry are designed to ensure that we need never experience it. Yet psychologists who study boredom increasingly describe it not as an absence of feeling but as a signal, comparable to hunger or pain, that tells us something about our situation.\nWhat boredom signals, on this account, is a mismatch between the attention we have available and the demands our circumstances make on it. When a task is too easy, too repetitive or too disconnected from anything we value, attention has nowhere useful to go, and the resulting discomfort pushes us to look for something else. Like hunger, the signal is unpleasant precisely so that it will be acted upon. A person who never felt bored would have no reason to leave an unrewarding activity.\nIf this is right, the habit of silencing boredom the moment it appears has a hidden cost. The signal is answered, but by the nearest available stimulus rather than by a change in what one is doing. A worker who checks her phone whenever a meeting drags has relieved the discomfort without asking whether the meeting, or her role in it, should change. Repeated often enough, such relief may weaken the link between the signal and the reflection it is supposed to prompt.\nPsychologists who study boredom have found that people do not experience it uniformly. Some report it rarely even in dull circumstances, while others find it oppressive in situations that their companions consider pleasant enough. The difference does not seem to lie in how much stimulation each person requires so much as in how well each can direct attention: those who struggle to concentrate find it harder to engage with a task that offers little, and so experience its emptiness more acutely. On this view boredom is less a property of situations than a relation between a situation and a mind's capacity to take hold of it.\nThis helps explain why boredom is unpleasant rather than merely neutral. An empty hour is not in itself painful; what hurts is the sense that one's attention is idling while something else ought to be happening. Boredom thus contains a kind of judgement, however vague, that the present activity is not worth the attention it demands, and its discomfort is the pressure of that judgement towards a change.\nSome writers go further and claim that boredom is the mother of creativity: that the mind, left without stimulation, turns inward and produces new ideas. The evidence for this stronger claim is thinner than its popularity suggests. Studies that induce boredom before a creative task have found modest effects at best, and it is unclear whether they reflect boredom itself or merely the relief of being given something to do. The more defensible position is that boredom is useful as information, not as a source of inspiration — and information is valuable only to those who pause long enough to read it.\n\nThe author's attitude to the claim that boredom is \"the mother of creativity\" is best described as:",
       "options": {
         "A": "outright rejection of it on moral grounds, as an excuse for idleness",
-        "B": "indifference, since the question has no bearing on boredom's real value",
+        "B": "indifference, treating the question as irrelevant to boredom's real value",
         "C": "sceptical, regarding the evidence as weak and possibly confounded",
-        "D": "complete acceptance, treating boredom as a proven source of new ideas"
+        "D": "complete acceptance of boredom as a proven source of ideas"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9182,7 +9182,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c97bed2cd2e1f42f05c23b6f7fdf3fef23ce70f6b926bda94260688a073fb49f"
+      "text_hash": "dc0c47b2416b97bab5c382bcfd99ae75df0115f6cbcf72d90a4487d49441dfdf"
     },
     {
       "id": "AS-VR-M4-04",
@@ -9220,8 +9220,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Recipes occupy an odd place in the law of creative work. A novel, a song or a photograph is protected from copying as soon as it is made, but in most legal systems a list of ingredients and a set of cooking steps are treated as functional instructions, like the directions for assembling a bookcase, and may be copied freely. A chef who invents a celebrated dish can watch competitors reproduce it the following week without any legal remedy.\nEconomic theory suggests that this should discourage invention. If creators cannot exclude imitators, why would they invest in creating? Yet restaurant cuisine is notably inventive, and new dishes appear constantly. Researchers who have studied professional kitchens find that chefs rely on informal norms in place of law. Copying a dish exactly without acknowledgement is widely regarded as disreputable, and chefs who do it may find that suppliers, critics and colleagues treat them coolly. Sharing techniques with trusted peers is expected, but passing them on to outsiders without permission is frowned upon.\nThese norms are effective in a small, interconnected community where reputation travels quickly. They work less well across distances, in large chains, or where the copier has no wish to belong to the community whose disapproval would otherwise restrain him. A chain that reproduces a famous chef's dish across hundreds of outlets may never meet the chef's peers and has little to fear from their opinion.\nThe fashion industry offers an instructive comparison. Clothing designs, like recipes, receive limited protection in many legal systems, and copying is rapid and widespread. Here too the field is inventive, and some scholars have argued that copying actually accelerates the cycle of fashion: once a style is widely imitated it loses its distinction, and those who wish to stand out must move on to something new. Whether the same mechanism operates in cooking is unclear. A dish does not lose its pleasure merely because others serve it, and diners who return to a favourite restaurant often want the same meal rather than a novelty. The analogy shows that the absence of protection need not stifle creation, but it does not show that the reasons are the same in every field.\nChefs themselves are divided. Some regard imitation as a tribute and a sign that their influence is spreading; others, particularly those whose reputation rests on a small number of signature dishes, see it as a threat to their livelihood. The division often tracks the chef's position in the profession: established figures can afford generosity, while newcomers who have staked everything on one idea have the most to lose from its free circulation.\nSome observers conclude that the law should be extended to cover recipes. Others argue that the absence of protection is itself a cause of the field's inventiveness: chefs who cannot rest on a single creation must keep producing new ones, and the free circulation of ideas allows each innovation to be built upon quickly. The evidence does not settle the question, but it does show that the relationship between legal protection and creativity is less direct than the simple economic model assumes.\n\nThe central point of the passage is that:",
       "options": {
-        "A": "chain restaurants are the main threat to culinary creativity, since they copy famous dishes across hundreds of outlets",
-        "B": "economic theory accurately predicts behaviour in professional kitchens, where copying has steadily discouraged invention",
+        "A": "chain restaurants that copy famous dishes across hundreds of outlets are the main threat to culinary creativity",
+        "B": "economic theory accurately predicts behaviour in professional kitchens, where copying has discouraged invention",
         "C": "recipes should be protected by copyright, just as novels, songs and photographs are as soon as they are made",
         "D": "creativity in cuisine persists without legal protection, sustained partly by informal norms whose reach is limited"
       },
@@ -9238,7 +9238,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "d010e25859174c9a8ef46d1d5f28badf3d33782e98a0159121350445cf957408"
+      "text_hash": "586e0b94afd2b1c01d5ee7f7e3df3e8897b2741350d6715fb4f0153bcf52299e"
     },
     {
       "id": "AS-VR-M4-06",
@@ -9248,7 +9248,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Recipes occupy an odd place in the law of creative work. A novel, a song or a photograph is protected from copying as soon as it is made, but in most legal systems a list of ingredients and a set of cooking steps are treated as functional instructions, like the directions for assembling a bookcase, and may be copied freely. A chef who invents a celebrated dish can watch competitors reproduce it the following week without any legal remedy.\nEconomic theory suggests that this should discourage invention. If creators cannot exclude imitators, why would they invest in creating? Yet restaurant cuisine is notably inventive, and new dishes appear constantly. Researchers who have studied professional kitchens find that chefs rely on informal norms in place of law. Copying a dish exactly without acknowledgement is widely regarded as disreputable, and chefs who do it may find that suppliers, critics and colleagues treat them coolly. Sharing techniques with trusted peers is expected, but passing them on to outsiders without permission is frowned upon.\nThese norms are effective in a small, interconnected community where reputation travels quickly. They work less well across distances, in large chains, or where the copier has no wish to belong to the community whose disapproval would otherwise restrain him. A chain that reproduces a famous chef's dish across hundreds of outlets may never meet the chef's peers and has little to fear from their opinion.\nThe fashion industry offers an instructive comparison. Clothing designs, like recipes, receive limited protection in many legal systems, and copying is rapid and widespread. Here too the field is inventive, and some scholars have argued that copying actually accelerates the cycle of fashion: once a style is widely imitated it loses its distinction, and those who wish to stand out must move on to something new. Whether the same mechanism operates in cooking is unclear. A dish does not lose its pleasure merely because others serve it, and diners who return to a favourite restaurant often want the same meal rather than a novelty. The analogy shows that the absence of protection need not stifle creation, but it does not show that the reasons are the same in every field.\nChefs themselves are divided. Some regard imitation as a tribute and a sign that their influence is spreading; others, particularly those whose reputation rests on a small number of signature dishes, see it as a threat to their livelihood. The division often tracks the chef's position in the profession: established figures can afford generosity, while newcomers who have staked everything on one idea have the most to lose from its free circulation.\nSome observers conclude that the law should be extended to cover recipes. Others argue that the absence of protection is itself a cause of the field's inventiveness: chefs who cannot rest on a single creation must keep producing new ones, and the free circulation of ideas allows each innovation to be built upon quickly. The evidence does not settle the question, but it does show that the relationship between legal protection and creativity is less direct than the simple economic model assumes.\n\nThe passage states that informal norms among chefs are least effective when:",
       "options": {
-        "A": "the dish is newly invented and its creator has not yet become well known among colleagues",
+        "A": "the dish is newly invented and its creator is not yet known among colleagues",
         "B": "chefs share techniques with trusted peers who belong to the same small, interconnected community",
         "C": "critics review new dishes and publicise which chefs have copied them without acknowledgement",
         "D": "the copier is a distant or large operation with no interest in the community's opinion"
@@ -9266,7 +9266,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "cc12cb5d8da0dbbd56c497b4c8e5655b8b671059c67a2ca0f42268b16783b743"
+      "text_hash": "36c75429970570e41fd38c1c8485faac7606812d336267b2fe09428749e3c77a"
     },
     {
       "id": "AS-VR-M4-07",
@@ -9277,8 +9277,8 @@
       "question_text": "Passage: Recipes occupy an odd place in the law of creative work. A novel, a song or a photograph is protected from copying as soon as it is made, but in most legal systems a list of ingredients and a set of cooking steps are treated as functional instructions, like the directions for assembling a bookcase, and may be copied freely. A chef who invents a celebrated dish can watch competitors reproduce it the following week without any legal remedy.\nEconomic theory suggests that this should discourage invention. If creators cannot exclude imitators, why would they invest in creating? Yet restaurant cuisine is notably inventive, and new dishes appear constantly. Researchers who have studied professional kitchens find that chefs rely on informal norms in place of law. Copying a dish exactly without acknowledgement is widely regarded as disreputable, and chefs who do it may find that suppliers, critics and colleagues treat them coolly. Sharing techniques with trusted peers is expected, but passing them on to outsiders without permission is frowned upon.\nThese norms are effective in a small, interconnected community where reputation travels quickly. They work less well across distances, in large chains, or where the copier has no wish to belong to the community whose disapproval would otherwise restrain him. A chain that reproduces a famous chef's dish across hundreds of outlets may never meet the chef's peers and has little to fear from their opinion.\nThe fashion industry offers an instructive comparison. Clothing designs, like recipes, receive limited protection in many legal systems, and copying is rapid and widespread. Here too the field is inventive, and some scholars have argued that copying actually accelerates the cycle of fashion: once a style is widely imitated it loses its distinction, and those who wish to stand out must move on to something new. Whether the same mechanism operates in cooking is unclear. A dish does not lose its pleasure merely because others serve it, and diners who return to a favourite restaurant often want the same meal rather than a novelty. The analogy shows that the absence of protection need not stifle creation, but it does not show that the reasons are the same in every field.\nChefs themselves are divided. Some regard imitation as a tribute and a sign that their influence is spreading; others, particularly those whose reputation rests on a small number of signature dishes, see it as a threat to their livelihood. The division often tracks the chef's position in the profession: established figures can afford generosity, while newcomers who have staked everything on one idea have the most to lose from its free circulation.\nSome observers conclude that the law should be extended to cover recipes. Others argue that the absence of protection is itself a cause of the field's inventiveness: chefs who cannot rest on a single creation must keep producing new ones, and the free circulation of ideas allows each innovation to be built upon quickly. The evidence does not settle the question, but it does show that the relationship between legal protection and creativity is less direct than the simple economic model assumes.\n\nWhich of the following, if true, would most strengthen the argument that the absence of protection itself fosters inventiveness?",
       "options": {
         "A": "Large chains copy famous dishes more often than small restaurants do, and rarely acknowledge the chefs who first created them.",
-        "B": "Most diners cannot tell whether a dish they are served has been copied from another restaurant or invented in its own kitchen.",
-        "C": "Chefs working in countries that protect recipes by law produce new dishes just as often as chefs working in countries that leave their recipes entirely unprotected.",
+        "B": "Few diners can tell whether a dish they are served was copied from another restaurant or invented in its own kitchen.",
+        "C": "Chefs in countries that protect recipes by law produce new dishes as often as chefs in countries that leave recipes unprotected.",
         "D": "In a region that briefly granted legal protection to recipes, the rate of new dishes fell as leading chefs relied on their protected signature dishes."
       },
       "correct_answer": "D",
@@ -9294,7 +9294,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "1cfee641c56f3f2f607b8329d32cd7c659e11590d7331b72d76e3e7f85fc5137"
+      "text_hash": "8bc856912b50b8d3f9704c60bc303505cab8ecfd710f0bd60e6d55abccc6b4cf"
     },
     {
       "id": "AS-VR-M4-08",
@@ -9307,7 +9307,7 @@
         "A": "show that cookbooks are poorly written, setting out cooking steps as flatly as furniture instructions",
         "B": "criticise the law for undervaluing chefs by treating their dishes no better than flat-pack furniture",
         "C": "explain the legal reasoning by which recipes are treated as functional rather than expressive",
-        "D": "suggest that recipes are less creative than furniture design, since both are merely functional"
+        "D": "suggest that recipes are no more creative than furniture design"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9322,7 +9322,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "15acaf338f93a8c51740cb1ef6c9e1d6d869f5370c18cf81bc9be57e19175573"
+      "text_hash": "8181b955cdfdf6136ef6b0c343c118b8d81986db575436d67a6122fe2959d58c"
     },
     {
       "id": "AS-VR-M4-09",
@@ -9360,10 +9360,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Estimates of the number of species on Earth range from a few million to more than a trillion, a spread that would be embarrassing in almost any other science. The disagreement does not arise because biologists are careless. It arises because the great majority of species have never been described, and the methods for estimating what has not been seen depend heavily on assumptions about it.\nOne method extrapolates from well-studied groups. If, in a thoroughly surveyed region, there are a certain number of insect species for every species of plant, and if this ratio holds elsewhere, the global count of plants can be multiplied to give a global count of insects. The approach is transparent, but its results are only as good as the ratio, and ratios measured in temperate forests may not hold in tropical canopies or deep-sea sediments. Another method looks at the rate at which new species are described over time and projects when the curve will level off. This method assumes that taxonomists' efforts have been spread evenly, when in practice they have concentrated on large, attractive or economically important organisms.\nThe arrival of genetic sequencing has changed the problem rather than solved it. Sampling soil or seawater for DNA reveals vast numbers of distinct genetic sequences, many belonging to microbes that have never been grown in a laboratory. But deciding how different two sequences must be to count as separate species is partly a matter of convention, and different thresholds can change totals by orders of magnitude. The trillion-species estimates depend largely on such counts of microbial diversity.\nThe difficulty is not only practical. Even among well-studied animals, biologists disagree about what a species is. One definition counts as a species any group whose members can interbreed with one another but not with outsiders; another counts any population with a distinct evolutionary history, which can be detected in its genes even when it looks identical to its neighbours. The second definition typically yields more species than the first, and the choice between them is guided as much by the purposes of the classifier as by anything in the organisms. Conservation agencies, for instance, have an interest in recognising distinct populations that would otherwise be grouped with abundant relatives and so denied protection.\nFor organisms that reproduce without sex, as most microbes do, the interbreeding definition does not apply at all, and the genetic threshold is the only practical criterion. Changing that threshold by a small amount can merge thousands of supposed species into one or split one into thousands, which is why the largest estimates are so sensitive to choices that seem, at first sight, merely technical.\nWhat these difficulties show is not that the question is meaningless but that \"how many species are there?\" is several questions at once. For animals and plants, estimates are converging on figures in the low millions. For microbes, the answer depends on definitions that have been designed for other purposes and may not suit the organisms in question. A single headline number conceals these differences more than it reveals them.\n\nThe author's criticism of the method based on rates of description is that it:",
       "options": {
-        "A": "relies on genetic data drawn from microbes that have never been grown in a laboratory",
+        "A": "relies on genetic data from microbes that have not been grown in a laboratory",
         "B": "assumes taxonomic effort has been spread evenly, which is not the case",
-        "C": "uses ratios from temperate forests that may not hold in tropical canopies",
-        "D": "ignores plants entirely, counting only insects described in thoroughly surveyed regions"
+        "C": "uses ratios from temperate forests that may not hold in the tropics",
+        "D": "leaves plants out and counts insects described in thoroughly surveyed regions"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -9378,7 +9378,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "40246b23cd16c2804549d4c04bfd4cb72e3905c554a29090af53e889da4c43ed"
+      "text_hash": "e9f7b65877d5e66cae6b9522a0568b9e2643a5909c87c58c798f91e3e280d6cb"
     },
     {
       "id": "AS-VR-M4-11",
@@ -9390,7 +9390,7 @@
       "options": {
         "A": "the threshold of genetic difference chosen to separate microbial species",
         "B": "the number of taxonomists working on large, attractive or economically important animals",
-        "C": "the ratio of insects to plants measured in thoroughly surveyed tropical forests",
+        "C": "the ratio of insects to plants in thoroughly surveyed tropical forests",
         "D": "the rate at which species are going extinct in deep-sea sediments and tropical canopies"
       },
       "correct_answer": "A",
@@ -9406,7 +9406,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "6623f5bb1ff249a67462d42d8aff09b6052d67f9ee20b7583ad1070600cf46e9"
+      "text_hash": "48aeed9864c125ed23c8ba28f96b1154842f62769f7519b73820e20a155343b7"
     },
     {
       "id": "AS-VR-M4-12",
@@ -9416,10 +9416,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Estimates of the number of species on Earth range from a few million to more than a trillion, a spread that would be embarrassing in almost any other science. The disagreement does not arise because biologists are careless. It arises because the great majority of species have never been described, and the methods for estimating what has not been seen depend heavily on assumptions about it.\nOne method extrapolates from well-studied groups. If, in a thoroughly surveyed region, there are a certain number of insect species for every species of plant, and if this ratio holds elsewhere, the global count of plants can be multiplied to give a global count of insects. The approach is transparent, but its results are only as good as the ratio, and ratios measured in temperate forests may not hold in tropical canopies or deep-sea sediments. Another method looks at the rate at which new species are described over time and projects when the curve will level off. This method assumes that taxonomists' efforts have been spread evenly, when in practice they have concentrated on large, attractive or economically important organisms.\nThe arrival of genetic sequencing has changed the problem rather than solved it. Sampling soil or seawater for DNA reveals vast numbers of distinct genetic sequences, many belonging to microbes that have never been grown in a laboratory. But deciding how different two sequences must be to count as separate species is partly a matter of convention, and different thresholds can change totals by orders of magnitude. The trillion-species estimates depend largely on such counts of microbial diversity.\nThe difficulty is not only practical. Even among well-studied animals, biologists disagree about what a species is. One definition counts as a species any group whose members can interbreed with one another but not with outsiders; another counts any population with a distinct evolutionary history, which can be detected in its genes even when it looks identical to its neighbours. The second definition typically yields more species than the first, and the choice between them is guided as much by the purposes of the classifier as by anything in the organisms. Conservation agencies, for instance, have an interest in recognising distinct populations that would otherwise be grouped with abundant relatives and so denied protection.\nFor organisms that reproduce without sex, as most microbes do, the interbreeding definition does not apply at all, and the genetic threshold is the only practical criterion. Changing that threshold by a small amount can merge thousands of supposed species into one or split one into thousands, which is why the largest estimates are so sensitive to choices that seem, at first sight, merely technical.\nWhat these difficulties show is not that the question is meaningless but that \"how many species are there?\" is several questions at once. For animals and plants, estimates are converging on figures in the low millions. For microbes, the answer depends on definitions that have been designed for other purposes and may not suit the organisms in question. A single headline number conceals these differences more than it reveals them.\n\nThe author's concluding view is best summarised as:",
       "options": {
-        "A": "microbial species should not be counted at all, since the definitions applied to them were designed for quite different kinds of organisms",
+        "A": "microbial species should be left out of counts that rely on definitions designed for other kinds of organisms",
         "B": "the question of species numbers divides into sub-questions with different degrees of uncertainty, which a single figure obscures",
-        "C": "estimates for animals and plants are just as uncertain as those for microbes, since all of them depend on definitions",
-        "D": "the number of species on Earth can never be estimated, because every method depends on unverifiable assumptions"
+        "C": "estimates for animals and plants carry the same uncertainty as estimates for microbes",
+        "D": "no method can produce a usable estimate of the number of species on Earth"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -9434,7 +9434,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "505fdbbaf873fe2ed06e2121f44c09b2b1d3096ba47c5b9b3590a9a12f280a82"
+      "text_hash": "991d28336459e37245796d4c23ceffd79e23ffdf19a832976ae2987e1ad2741e"
     },
     {
       "id": "AS-VR-M4-13",
@@ -9445,9 +9445,9 @@
       "question_text": "Passage: Waiting rooms are among the most widely experienced and least considered spaces in modern life. Clinics, government offices and railway stations all require people to spend time in rooms whose design rarely receives the attention given to the spaces where the main business happens. The assumption seems to be that waiting is dead time, and that a room for dead time needs only seats and perhaps a clock.\nYet a waiting room shapes how people experience the service that follows. Studies in clinics have found that patients who wait in crowded, windowless rooms with no indication of how long they will wait rate their consultations less favourably, even when the consultation itself is identical. Uncertainty seems to matter more than duration: a predictable twenty-minute wait is often reported as less irritating than an unpredictable ten-minute one. Information about queue length, and a sense that the order of service is fair, can do more to improve satisfaction than shortening the wait itself.\nDesign also communicates status. Rows of fixed seating facing a counter suggest that those waiting are to be processed; movable chairs, natural light and somewhere to put one's belongings suggest that they are guests. People read these signals quickly and adjust their expectations and behaviour accordingly. Staff in offices with hostile waiting areas report more confrontations, though whether the design causes the hostility or merely reflects an institution that already treats visitors poorly is difficult to establish.\nMany of the improvements that matter cost little. A screen that shows the number of people ahead in line, or an announcement that the clinic is running thirty minutes late, gives people the means to plan: to make a phone call, fetch a coffee or simply stop watching the door. Seating arranged in small clusters rather than long rows allows families to sit together and strangers to keep their distance. Even the placement of the reception desk matters; a counter behind glass, raised above the level of a seated visitor, tells people something different from a desk at which they can sit down and speak face to face.\nSome institutions have gone further and abolished the waiting room altogether, sending visitors a message when their turn approaches so that they can wait wherever they please. Such systems are welcome where they work, but they assume that visitors have phones, can read the messages and have somewhere else to go. For many people who use public services, the waiting room remains the only place available, and its design continues to shape what the visit feels like.\nArchitects who have worked on such spaces note that the brief they receive rarely mentions waiting at all. Budgets and attention are allocated to the consulting room, the counter or the platform, and the waiting area is whatever space is left over once those have been placed.\nImproving waiting rooms is cheap compared with improving the services they precede, which makes it tempting to dismiss such improvements as cosmetic. But a service is experienced as a whole, and an institution that respects people's time before they reach the counter has already begun to deliver part of what they came for.\n\nThe passage argues primarily that:",
       "options": {
         "A": "waiting rooms should be abolished everywhere and replaced by systems that message visitors when their turn approaches",
-        "B": "clinics are the worst-designed public buildings, since their waiting rooms are crowded and windowless",
+        "B": "clinics are the worst-designed public buildings, with crowded and windowless waiting rooms",
         "C": "the design of waiting rooms significantly affects how people experience a service and deserves more attention",
-        "D": "shorter waits always matter more to visitors than better information about how long the wait will last"
+        "D": "shorter waits matter more to visitors than better information about how long the wait will last"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9462,7 +9462,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "3874279685ebe6c7f09db1a5e934a3e9424614c9b12fd1230d48b64ab911ac44"
+      "text_hash": "7c3fff6c3de29968472205f8f35484f9fcd7bece3f62da764683a14bde7d5412"
     },
     {
       "id": "AS-VR-M4-14",
@@ -9527,7 +9527,7 @@
         "A": "recommend that institutions spend less on their services and more on the rooms where people wait",
         "B": "summarise the research showing that patients rate consultations lower after crowded, windowless waits",
         "C": "anticipate the objection that such improvements are trivial and respond that they form part of the service itself",
-        "D": "concede that waiting-room improvements are merely cosmetic, since they cost so little compared with improving the services"
+        "D": "concede that waiting-room improvements are merely cosmetic compared with improving the services themselves"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -9542,7 +9542,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "23a97990e5d23979868ad25f7bf36860f8c8d6d2017fbdede309b3e7b5f782bd"
+      "text_hash": "c71ec816411cf425db8905644622aa9d97b49f3fe5144b08da774010648eb7c5"
     },
     {
       "id": "AS-VR-M5-01",
@@ -9552,7 +9552,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: For several decades the arrangement of keys on the standard typewriter keyboard served economists as the leading example of a market locking in an inferior technology. The story ran as follows. The layout was designed for mechanical reasons that soon ceased to matter; a rival layout allowed faster typing; but because typists trained on the standard and employers bought machines for trained typists, no one could switch alone, and the worse design survived. The example was vivid and widely taught.\nLater historians questioned almost every part of it. The evidence that the rival layout was faster turned out to rest on a few small studies, some conducted by its own inventor, and later comparisons found little difference. Typing speed depends much more on training than on the arrangement of keys. If the rival was not clearly better, then the market had not locked in an inferior product; it had simply kept a perfectly adequate one.\nThe interesting question is why the original story spread so far on so little evidence. Part of the answer is that it illustrated a theoretical possibility that economists wanted to discuss. Models showing that markets could become stuck with worse standards were elegant and plausible, and a concrete case made them easier to teach. Once the example was in textbooks, it was repeated rather than checked, each citation lending authority to the next.\nThe revision did not go unchallenged. Defenders of the original account replied that the absence of clear evidence for the rival layout's superiority did not prove that the two were equal; small studies are weak in both directions, and a layout that had never been widely adopted could not be tested on the large population of experienced typists who would reveal its advantages, if it had any. The point has some force, but it cuts against the original story as much as for it. An example offered as a demonstration of market failure needs evidence that the rejected alternative was better, and a demonstration that rests on the impossibility of testing its central claim is not much of a demonstration.\nOther candidate examples of lock-in have fared similarly when examined closely. Rival formats in recording, competing gauges on early railways and alternative designs for nuclear reactors have each been offered as cases in which an inferior option prevailed through historical accident. In each, historians have found reasons, sometimes technical and sometimes commercial, why the winner was a reasonable choice at the time, and the evidence that the loser was clearly better has usually been thinner than the story required. None of these findings disproves the theory. They suggest only that clean real-world cases are rarer than the theory's popularity would lead one to expect.\nNone of this shows that lock-in never happens. Standards do become entrenched, and switching costs are real. What the episode shows is that a good illustration can outrun its evidence, and that the more neatly an example fits a theory, the less likely it is to be examined. The lesson applies well beyond economics. Disciplines tend to keep a small stock of famous cases, and the fame of a case is not a reliable guide to its accuracy.\n\nThe passage is mainly concerned with:",
       "options": {
-        "A": "proving that markets never lock in inferior technologies, whatever the switching costs involved",
+        "A": "proving that markets never lock in inferior technologies, even with high switching costs",
         "B": "showing how a famous example of lock-in rested on weak evidence and spread because it suited a theory",
         "C": "explaining the mechanical history of the typewriter and the reasons for its original keyboard layout",
         "D": "arguing that the rival keyboard layout was superior but was defeated by the costs of retraining typists"
@@ -9570,7 +9570,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8b10e07f6d37761a3da7e322da229850b5b53b8d41f96ce4a27cbda565037844"
+      "text_hash": "e6fe91a35c95c2efd68bc45a8c509bde80232b92bfc51ee857463721d8405556"
     },
     {
       "id": "AS-VR-M5-02",
@@ -9632,8 +9632,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: For several decades the arrangement of keys on the standard typewriter keyboard served economists as the leading example of a market locking in an inferior technology. The story ran as follows. The layout was designed for mechanical reasons that soon ceased to matter; a rival layout allowed faster typing; but because typists trained on the standard and employers bought machines for trained typists, no one could switch alone, and the worse design survived. The example was vivid and widely taught.\nLater historians questioned almost every part of it. The evidence that the rival layout was faster turned out to rest on a few small studies, some conducted by its own inventor, and later comparisons found little difference. Typing speed depends much more on training than on the arrangement of keys. If the rival was not clearly better, then the market had not locked in an inferior product; it had simply kept a perfectly adequate one.\nThe interesting question is why the original story spread so far on so little evidence. Part of the answer is that it illustrated a theoretical possibility that economists wanted to discuss. Models showing that markets could become stuck with worse standards were elegant and plausible, and a concrete case made them easier to teach. Once the example was in textbooks, it was repeated rather than checked, each citation lending authority to the next.\nThe revision did not go unchallenged. Defenders of the original account replied that the absence of clear evidence for the rival layout's superiority did not prove that the two were equal; small studies are weak in both directions, and a layout that had never been widely adopted could not be tested on the large population of experienced typists who would reveal its advantages, if it had any. The point has some force, but it cuts against the original story as much as for it. An example offered as a demonstration of market failure needs evidence that the rejected alternative was better, and a demonstration that rests on the impossibility of testing its central claim is not much of a demonstration.\nOther candidate examples of lock-in have fared similarly when examined closely. Rival formats in recording, competing gauges on early railways and alternative designs for nuclear reactors have each been offered as cases in which an inferior option prevailed through historical accident. In each, historians have found reasons, sometimes technical and sometimes commercial, why the winner was a reasonable choice at the time, and the evidence that the loser was clearly better has usually been thinner than the story required. None of these findings disproves the theory. They suggest only that clean real-world cases are rarer than the theory's popularity would lead one to expect.\nNone of this shows that lock-in never happens. Standards do become entrenched, and switching costs are real. What the episode shows is that a good illustration can outrun its evidence, and that the more neatly an example fits a theory, the less likely it is to be examined. The lesson applies well beyond economics. Disciplines tend to keep a small stock of famous cases, and the fame of a case is not a reliable guide to its accuracy.\n\nWhich of the following situations best fits the general lesson stated in the last paragraph?",
       "options": {
-        "A": "A scientific theory is abandoned by its supporters after a single experiment appears to contradict it, even though that experiment has never been repeated or checked.",
-        "B": "A new keyboard layout is adopted by a large employer, who retrains all of its typists and finds that their typing speeds hardly change.",
+        "A": "A scientific theory is abandoned by its supporters after a single experiment appears to contradict it, even though that experiment has not been repeated or checked.",
+        "B": "A new keyboard layout is adopted by a large employer, who retrains its typists and finds that their typing speeds hardly change.",
         "C": "A widely cited study of a medical treatment is later found to rest on a small, flawed sample, but it had been repeated in textbooks because it neatly illustrated a popular hypothesis.",
         "D": "A company abandons the software standard that its staff were trained on and switches to a rival one at great cost, even though no other firm in its industry is yet willing to switch with it."
       },
@@ -9650,7 +9650,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "6a7ff112b7e874fd46e4a60aed0f6510562db64c6fc324585dbca59e994bb852"
+      "text_hash": "ab5d4d69a5caf136f1727ae5dd46c38bc03d61275497097fc19f0ce0c2f99868"
     },
     {
       "id": "AS-VR-M5-05",
