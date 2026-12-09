@@ -19,15 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope of this licence: the MIT licence above covers the source code only
-(the .py files, tests, scripts, workflows and configuration).
-
-It does not cover the question content: the questions, options, answer keys,
-explanations and curation records in the data/ and review/ folders. That
-content is Copyright (c) 2026 Vaibhav Gupta, all rights reserved. It may not
-be copied, republished, sold or used to build another question bank or
-product without written permission.
-

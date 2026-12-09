@@ -11,30 +11,96 @@ import store
 BANK = json.loads((pathlib.Path(__file__).parent.parent / "data/sample_bank.json").read_text())["questions"]
 
 
-# ---------- adaptive stepping
+# ---------- adaptive rating (Elo / 1PL-IRT approximation)
 def run(seq, start="Easy"):
     st = engine.new_topic_state(start)
-    for correct, slow in seq:
-        st = engine.update_level(st, correct, slow)
+    for item in seq:
+        correct, slow = item[:2]
+        st = engine.update_level(st, correct, slow, *item[2:])
     return st["level"]
 
 
-def test_step_up_after_two_fast_correct():
+def test_fast_correct_climbs_like_before():
     assert run([(True, False)]) == "Easy"
     assert run([(True, False)] * 2) == "Moderate"
-    assert run([(True, False)] * 4) == "CAT-Level"
-    assert run([(True, False)] * 10) == "CAT-Level"
+    assert run([(True, False)] * 5) == "CAT-Level"
+    assert run([(True, False)] * 20) == "CAT-Level"
 
 
-def test_slow_correct_does_not_count():
-    assert run([(True, False), (True, True), (True, False)]) == "Moderate"  # only 2 fast, not consecutive-reset
-    assert run([(True, True)] * 5) == "Easy"
+def test_slow_correct_counts_less_and_never_promotes_from_easy():
+    assert run([(True, True)] * 30) == "Easy"
+    fast = engine.update_level(None, True, False)["theta"]
+    slow = engine.update_level(None, True, True)["theta"]
+    assert slow < fast
 
 
-def test_step_down_after_two_wrong_and_floor():
+def test_wrong_answers_step_down_and_floor():
+    assert run([(False, False)], "CAT-Level") == "CAT-Level"   # one slip does not drop a band
     assert run([(False, False)] * 2, "CAT-Level") == "Moderate"
-    assert run([(False, False), (True, True), (False, False)], "CAT-Level") == "CAT-Level"
-    assert run([(False, False)] * 6, "Moderate") == "Easy"
+    assert run([(False, False)] * 10, "Moderate") == "Easy"
+
+
+def test_hysteresis_stops_flip_flopping():
+    # alternating right/wrong at Moderate stays at Moderate
+    assert run([(True, False), (False, False)] * 10, "Moderate") == "Moderate"
+
+
+def test_harder_items_move_rating_more():
+    mod = engine.update_level(engine.new_topic_state("Moderate"), True, False, "Moderate")["theta"]
+    hard = engine.update_level(engine.new_topic_state("Moderate"), True, False, "CAT-Level")["theta"]
+    assert hard > mod
+    # a calibrated irt_b overrides the band default
+    b_hard = engine.update_level(engine.new_topic_state("Moderate"), True, False, "Moderate", 2.0)["theta"]
+    assert b_hard > mod
+
+
+def test_step_size_shrinks_with_experience():
+    fresh = engine.new_topic_state("Moderate")
+    seasoned = dict(fresh, n=50)
+    d_fresh = engine.update_level(fresh, False, False)["theta"] - fresh["theta"]
+    d_seasoned = engine.update_level(seasoned, False, False)["theta"] - seasoned["theta"]
+    assert abs(d_seasoned) < abs(d_fresh)
+
+
+def test_old_saved_profiles_still_load():
+    old = {"level": "Moderate", "run_correct": 1, "run_wrong": 0}
+    st = engine.update_level(old, True, False)
+    assert set(st) == {"level", "theta", "n"} and st["n"] == 1
+    assert engine.update_level({"level": "bogus"}, False, False)["level"] == "Easy"
+    assert engine.rating(engine.new_topic_state("Moderate")) > engine.rating(engine.new_topic_state("Easy"))
+
+
+def test_off_level_easy_answers_cannot_make_cat_level():
+    # Grok review: 60 fast-correct Easy answers in Manual mode used to reach theta 1.79 (CAT-Level)
+    st = engine.new_topic_state("Easy")
+    for _ in range(60):
+        st = engine.update_level(st, True, False, "Easy")
+    assert st["level"] == "Moderate"           # the two on-level answers still promote once
+    assert st["theta"] < engine.LEVEL_UP_AT["CAT-Level"]
+    st = engine.new_topic_state("CAT-Level")
+    before = st["theta"]
+    st = engine.update_level(st, True, False, "Easy")
+    assert st["theta"] == before                # easier band: already above it, no gain
+
+
+def test_off_level_hard_misses_do_not_drag_down():
+    st = engine.new_topic_state("Moderate")
+    for _ in range(20):
+        st = engine.update_level(st, False, False, "CAT-Level")
+    assert st["level"] == "Moderate"
+
+
+def test_bad_inputs_are_guarded():
+    nan = float("nan")
+    st = engine.update_level({"level": "Moderate", "theta": nan, "n": -5}, True, False)
+    assert st["n"] == 1 and st["theta"] == st["theta"]   # not NaN
+    assert engine.update_level({"level": "Easy", "theta": float("inf")}, True, False)["theta"] <= engine.THETA_MAX
+    assert engine.item_b("Easy", float("inf")) == engine.BAND_B["Easy"]
+    assert engine.item_b("Easy", nan) == engine.BAND_B["Easy"]
+    assert engine.item_b("Easy", 9) == engine.B_MAX
+    assert engine.item_b("Easy", -9) == engine.B_MIN
+    assert engine.item_b("Moderate", "abc") == 0.0
+    assert engine.item_b("Moderate", True) == 0.0
 
 
 # ---------- spacing

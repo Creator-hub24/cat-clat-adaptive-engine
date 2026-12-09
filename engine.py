@@ -5,6 +5,7 @@ from __future__ import annotations
 import ast
 import datetime as dt
 import json
+import math
 import random
 import re
 import subprocess
@@ -13,8 +14,6 @@ from fractions import Fraction
 
 DIFFICULTIES = ["Easy", "Moderate", "CAT-Level"]
 REVIEW_INTERVALS = [3, 7, 15]  # questions answered before a mistake comes back
-STEP_UP_AFTER = 2
-STEP_DOWN_AFTER = 2
 RC_TOPICS = {"CAT VARC RC", "CLAT RC", "CLAT Legal Reasoning", "CLAT Current Affairs & GK",
              "CUET English Reading Comprehension"}
 # Topics whose facts must be grounded in a cited source (source_url + as_of). The LLM generator has no
@@ -37,31 +36,126 @@ REQUIRED_KEYS = {"question_text", "options", "correct_answer", "pedagogical_expl
                  "trap_type", "concept_tag"}
 
 # --------------------------------------------------------------- adaptive difficulty
+# Rating-based adaptivity (an Elo / 1-parameter IRT approximation, see PRD §9):
+#   * each topic keeps an ability estimate `theta` on a logit scale;
+#   * each item has a difficulty `b`: its calibrated `irt_b` when the bank has one, else its band's default;
+#   * P(correct) = 1 / (1 + e^-(theta - b)); after an answer, theta += K * (score - P);
+#   * score is 1 for right & on time, SLOW_CREDIT for right but too slow, 0 for wrong;
+#   * K starts large (fast placement) and shrinks as answers accumulate (stable estimate);
+#   * the served level is the band whose threshold theta has crossed, with a hysteresis margin so one
+#     lucky or unlucky answer does not flip the level back and forth.
+# Unlike the old "2 right up / 2 wrong down" rule, every answer in the topic counts (any band, including a
+# manual override), a hard item answered right moves the estimate more than an easy one, and the level
+# reflects the whole history rather than the last two answers.
+BAND_B = {"Easy": -1.0, "Moderate": 0.0, "CAT-Level": 1.0}
+LEVEL_UP_AT = {"Moderate": -0.35, "CAT-Level": 0.65}   # theta needed to enter the band from below
+HYSTERESIS = 0.25                                       # drop a band only when theta < threshold - this
+SLOW_CREDIT = 0.6
+B_MIN, B_MAX = -3.0, 3.0                                # calibrated irt_b is clamped to this range
+THETA_MIN, THETA_MAX = -4.0, 4.0                        # ability can never run off to infinity
+K_START, K_MIN, K_HALF_LIFE = 0.9, 0.2, 8               # K = max(K_MIN, K_START / (1 + n / K_HALF_LIFE))
+
+
+def _theta_for_level(level: str) -> float:
+    """Starting ability for a level: the middle of its band, so placement is neutral."""
+    return {"Easy": -1.0, "Moderate": 0.15, "CAT-Level": 1.15}.get(level, -1.0)
+
+
 def new_topic_state(level: str = "Easy") -> dict:
-    return {"level": level, "run_correct": 0, "run_wrong": 0}
+    return {"level": level, "theta": _theta_for_level(level), "n": 0}
 
 
-def update_level(state: dict | None, correct: bool, slow: bool) -> dict:
-    """Step up after 2 consecutive fast-correct answers, down after 2 consecutive wrong.
-    A correct-but-slow answer breaks a wrong run but does not count toward stepping up."""
+def p_correct(theta: float, b: float) -> float:
+    return 1.0 / (1.0 + math.exp(-(theta - b)))
+
+
+def item_b(difficulty: str, irt_b: float | None = None) -> float:
+    """Calibrated difficulty if the item has a usable one (finite, clamped to [B_MIN, B_MAX]), else the
+    band default."""
+    if irt_b is not None and not isinstance(irt_b, bool):
+        try:
+            b = float(irt_b)
+        except (TypeError, ValueError):
+            b = None
+        if b is not None and math.isfinite(b):
+            return min(B_MAX, max(B_MIN, b))
+    return BAND_B.get(difficulty, 0.0)
+
+
+def band_range(difficulty: str) -> tuple[float, float]:
+    """Theta range of a band: [its entry threshold, the next band's entry threshold)."""
+    i = DIFFICULTIES.index(difficulty) if difficulty in DIFFICULTIES else 0
+    lo = LEVEL_UP_AT.get(DIFFICULTIES[i], -math.inf)
+    hi = LEVEL_UP_AT[DIFFICULTIES[i + 1]] if i + 1 < len(DIFFICULTIES) else math.inf
+    return lo, hi
+
+
+def level_for_theta(theta: float, current: str = "Easy") -> str:
+    """Band for an ability, sticky by HYSTERESIS around each threshold."""
+    i = DIFFICULTIES.index(current) if current in DIFFICULTIES else 0
+    # climb while theta clears the next band's entry threshold
+    while i + 1 < len(DIFFICULTIES) and theta >= LEVEL_UP_AT[DIFFICULTIES[i + 1]]:
+        i += 1
+    # fall while theta is clearly below the current band's entry threshold
+    while i > 0 and theta < LEVEL_UP_AT[DIFFICULTIES[i]] - HYSTERESIS:
+        i -= 1
+    return DIFFICULTIES[i]
+
+
+def _upgrade_state(state: dict | None) -> dict:
+    """Accept old {level, run_correct, run_wrong} profiles saved before the rating model, and repair a
+    corrupt saved state (NaN/inf/non-numeric theta, negative or non-numeric n)."""
     st = dict(state or new_topic_state())
-    i = DIFFICULTIES.index(st.get("level", "Easy"))
-    if correct and not slow:
-        st["run_correct"] += 1
-        st["run_wrong"] = 0
-        if st["run_correct"] >= STEP_UP_AFTER:
-            i = min(i + 1, len(DIFFICULTIES) - 1)
-            st["run_correct"] = 0
-    elif correct:  # right but too slow
-        st["run_wrong"] = 0
-    else:
-        st["run_wrong"] += 1
-        st["run_correct"] = 0
-        if st["run_wrong"] >= STEP_DOWN_AFTER:
-            i = max(i - 1, 0)
-            st["run_wrong"] = 0
-    st["level"] = DIFFICULTIES[i]
+    level = st.get("level") if st.get("level") in DIFFICULTIES else "Easy"
+    st["level"] = level
+    theta = st.get("theta")
+    if isinstance(theta, bool) or not isinstance(theta, (int, float)) or not math.isfinite(theta):
+        theta = _theta_for_level(level)
+    st["theta"] = min(THETA_MAX, max(THETA_MIN, float(theta)))
+    try:
+        n = int(st.get("n") or 0)
+    except (TypeError, ValueError, OverflowError):
+        n = 0
+    st["n"] = max(0, n)
+    st.pop("run_correct", None)
+    st.pop("run_wrong", None)
     return st
+
+
+def update_level(state: dict | None, correct: bool, slow: bool, difficulty: str | None = None,
+                 irt_b: float | None = None) -> dict:
+    """Update a topic's ability after one answer and return the new state (level, theta, n).
+
+    `difficulty` is the band of the item answered (defaults to the topic's current level); `irt_b` is the
+    item's calibrated difficulty when known.
+
+    Off-level answers (an item from a band other than the topic's current level, e.g. Manual mode) can move
+    the rating only within that item's own band: right answers on easier items can't lift it past the top of
+    that easier band, and wrong answers on harder items can't push it below the bottom of that harder band.
+    So 60 fast-correct Easy answers never make a student CAT-Level, and missing a CAT-Level question while
+    practising above your level never drags you down a band."""
+    st = _upgrade_state(state)
+    band = difficulty if difficulty in DIFFICULTIES else st["level"]
+    b = item_b(band, irt_b)
+    score = (SLOW_CREDIT if slow else 1.0) if correct else 0.0
+    k = max(K_MIN, K_START / (1 + st["n"] / K_HALF_LIFE))
+    old = st["theta"]
+    new = old + k * (score - p_correct(old, b))
+    if band != st["level"]:
+        lo, hi = band_range(band)
+        if new > old:
+            new = min(new, max(old, hi - 1e-3))
+        elif new < old:
+            new = max(new, min(old, lo))
+    st["theta"] = round(min(THETA_MAX, max(THETA_MIN, new)), 4)
+    st["n"] += 1
+    st["level"] = level_for_theta(st["theta"], st["level"])
+    return st
+
+
+def rating(state: dict | None) -> int:
+    """Display rating for a topic (1200 = Moderate-level ability)."""
+    return int(round(1200 + 300 * _upgrade_state(state)["theta"]))
 
 
 # --------------------------------------------------------------- timing

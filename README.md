@@ -22,7 +22,7 @@
 
 ## ✨ Features
 - **Controlled generation:** CAT Quant, CAT VARC RC, CAT DILR, CLAT RC, CLAT Logical Reasoning, CLAT Legal Reasoning, CLAT Current Affairs & GK, IPMAT Quant and IPMAT Verbal at Easy / Moderate / CAT-Level, using a faculty system prompt, a difficulty rubric, topic rules and retrieved few-shot examples.
-- **Adaptive difficulty per topic (default):** your level in each topic steps up after 2 consecutive correct answers *within the target time* and down after 2 consecutive wrong ones. Levels are saved for signed-in users. A manual override is in the sidebar.
+- **Adaptive difficulty per topic (default):** each topic keeps an ability rating (an Elo / one-parameter IRT approximation, `engine.update_level`). Every answer in the topic updates it: a hard question answered right lifts it more than an easy one, a correct but slow answer earns partial credit, and the step size shrinks as you answer more so the estimate settles. Your level moves up or down only when the rating clearly crosses a band (with a margin, so one lucky or unlucky answer does not flip it). Items can carry a calibrated `irt_b` difficulty, used in place of their band's default when present. Ratings are saved for signed-in users, older saved levels load unchanged, and a manual override is in the sidebar.
 - **Answer-key checks on AI questions:** for Quant and CAT DILR the model must also return a short Python `verify_code`, which runs in a restricted sandbox (3 s timeout; only `math`, `itertools` and `fractions`; no files or network) and must reproduce the key. For CAT DILR the code also brute-forces every arrangement and lists all consistent answers in `answers`; the item is kept only when exactly one answer fits and it matches the key (a unique set-up). Every AI question then gets a separate solve pass with the key hidden. If either check disagrees, the app regenerates (max 2 tries) and then falls back to a seed question. Questions that pass show a ✅ Verified badge. These checks reduce wrong keys; they do not eliminate them. Use **Report this question** (anonymous) when one slips through.
 - **Per-question timer:** targets of Easy ≈ 60 s, Moderate 90–120 s and CAT-Level 2–3 min, with RC targets scaled by passage length. Correct-but-slow answers are tagged **Right but too slow** in feedback and analytics.
 - **Pre-generated, verified question bank (default):** practice is served from the 45 hand-checked seed questions plus `data/ai_bank.json` (first batch: 7 live-generated, verified and spot-checked questions; the Gemini free tier allows only 20 requests/day per model, about 50 questions/day across the fallback models, so run `python scripts/build_bank.py --per-cell 14` daily to resume toward the ~210 target), a bank generated offline by `scripts/build_bank.py` through the same verification pipeline. No live API call happens per question, so the app costs nothing per user and keeps working under load or when the API is down. No question repeats for a user until the bank for that topic and level runs out (tracked across devices when signed in). There is no live AI at runtime for anyone (free or Pro): the only AI cost is the scheduled daily batch that tops up `data/ai_bank.json` through `scripts/build_bank.py`. Scheduled AI questions are served first, freshest generation day first (by `created_at`), so users see the newest questions before older ones; once a user has seen all of them for a topic and level, the rest of the bank (seed, family sample bank, AptiSetu imports, the Claude-curated bank) follows. Items a faculty reviewer rejects are never served. AptiSetu imports (`data/aptisetu_bank.json`, built by `scripts/import_aptisetu.py`) carry their verification status from `data/aptisetu_curation/verified_ids.json` (each key independently re-solved); items on `data/aptisetu_curation/exclusions.json` stay in the bank with their reason but are not served until fixed, and duplicates, stem fixes and a seeded option shuffle are applied from the same folder on every re-import. Items not yet reviewed are labelled "faculty review pending".
@@ -79,7 +79,8 @@ cat-clat-adaptive-engine/
 ├── PRD.md                        # Product requirements + pedagogical rationale
 ├── requirements.txt
 ├── .streamlit/secrets.toml.example
-└── LICENSE
+├── LICENSE                       # MIT, code only
+└── CONTENT-LICENSE.md            # questions: all rights reserved
 ```
 
 ## 🚀 Run locally
@@ -222,7 +223,8 @@ generated).
 4. Deploy.
 
 ## 🧭 Roadmap
-Mentor Meera's test builder, IRT-based adaptive sequencing. See [PRD.md §9](PRD.md#9-roadmap).
+Mentor Meera's test builder; calibrating per-item `irt_b` difficulties from real attempt data (the rating engine already uses them when present). See [PRD.md §9](PRD.md#9-roadmap).
 
 ## 📄 License
-MIT © 2026 Vaibhav Gupta
+- **Code:** [MIT](LICENSE) © 2026 Vaibhav Gupta.
+- **Questions** (everything in `data/` and `review/`): all rights reserved, see [CONTENT-LICENSE.md](CONTENT-LICENSE.md).
