@@ -1755,6 +1755,558 @@
    "new": "argue that premiums should always be as high as possible so that people move away from danger",
    "trap": "extreme",
    "why_wrong": "The author calls affordability 'a reasonable aim' and objects only to suppressing the price signal."
+  },
+  {
+   "id": "AS-VR-PR1-09",
+   "letter": "A",
+   "old": "later writers are always better than earlier ones",
+   "new": "later writers are always better than earlier ones, since their achievement is measured by the distance travelled from the model",
+   "trap": "unsupported",
+   "why_wrong": "The passage never ranks later writers above earlier ones; the 'distance travelled' is the scheme it examines."
+  },
+  {
+   "id": "AS-VR-PR1-09",
+   "letter": "C",
+   "old": "critics should read only in historical context",
+   "new": "critics should read earlier writers only in the context of their own time, the conventions they used and their audiences",
+   "trap": "one side only",
+   "why_wrong": "This is one critical reaction, which the author says risks 'scholarship that is accurate but inert'."
+  },
+  {
+   "id": "AS-VR-PR1-09",
+   "letter": "D",
+   "old": "influence never flows forward in time",
+   "new": "influence never flows forward in time, since every earlier writer is in fact created by those who come after him",
+   "trap": "contradiction",
+   "why_wrong": "The author says that in 'one obvious sense' influence must flow forward."
+  },
+  {
+   "id": "AS-VR-PR1-10",
+   "letter": "A",
+   "old": "A novelist writes a manifesto declaring herself the forerunner of a future movement.",
+   "new": "A novelist publishes a manifesto declaring herself the forerunner of a movement yet to come, and later critics, persuaded by the manifesto, simply accept the status she had claimed for herself.",
+   "trap": "self-declared",
+   "why_wrong": "'No writer sets out to be a precursor'; the status is conferred later, not claimed in advance."
+  },
+  {
+   "id": "AS-VR-PR1-10",
+   "letter": "B",
+   "old": "Two contemporaries influence each other through correspondence.",
+   "new": "Two contemporaries influence each other through a long correspondence, and each adopts features of the other's style during their lifetimes.",
+   "trap": "not retrospective",
+   "why_wrong": "Mutual influence between contemporaries involves no status conferred by later writers."
+  },
+  {
+   "id": "AS-VR-PR1-10",
+   "letter": "C",
+   "old": "A poet's early work is less accomplished than her later work.",
+   "new": "A poet's early work is less accomplished than her later work, which critics in her own lifetime already recognised as her best.",
+   "trap": "not retrospective",
+   "why_wrong": "This is development within one career, judged by contemporaries, not status conferred by successors."
+  },
+  {
+   "id": "AS-VR-PR1-11",
+   "letter": "A",
+   "old": "show that literary criticism has made no progress",
+   "new": "show that literary criticism has made no progress since critics still disagree about reading",
+   "trap": "unsupported",
+   "why_wrong": "The author uses the two reactions to build a balanced position, not to dismiss criticism."
+  },
+  {
+   "id": "AS-VR-PR1-11",
+   "letter": "B",
+   "old": "argue that the canon should be abolished",
+   "new": "argue that the canon should be abolished because standing depends on later writers' success",
+   "trap": "unsupported",
+   "why_wrong": "Abolishing the canon is never proposed."
+  },
+  {
+   "id": "AS-VR-PR1-11",
+   "letter": "C",
+   "old": "endorse historical reading over present-minded reading",
+   "new": "endorse historical reading over present-minded reading as the more accurate way to study texts",
+   "trap": "one side only",
+   "why_wrong": "The author criticises historical reading too, as 'accurate but inert'."
+  },
+  {
+   "id": "AS-VR-PR1-13",
+   "letter": "A",
+   "old": "it disproved the memory consolidation theory",
+   "new": "it finally disproved the memory consolidation theory that had dominated sleep research for a century",
+   "trap": "not stated",
+   "why_wrong": "The passage never says the proposal disproved memory consolidation; each theory explains only part of the evidence."
+  },
+  {
+   "id": "AS-VR-PR1-13",
+   "letter": "B",
+   "old": "it was confirmed by every later study",
+   "new": "it was confirmed by every later study that measured fluid flow in the living brain",
+   "trap": "contradiction",
+   "why_wrong": "Later studies questioned it, and 'some found the opposite'."
+  },
+  {
+   "id": "AS-VR-PR1-13",
+   "letter": "D",
+   "old": "it was based on studies in humans",
+   "new": "it was based on studies in humans rather than on experiments with sleeping animals",
+   "trap": "contradiction",
+   "why_wrong": "The proposal came from 'Experiments in mice'."
+  },
+  {
+   "id": "AS-VR-PR1-14",
+   "letter": "A",
+   "old": "waste clearance occurs only in sleeping animals",
+   "new": "waste clearance occurs only in sleeping animals and stops entirely during waking hours",
+   "trap": "unsupported",
+   "why_wrong": "The author asks why clearance could not proceed more slowly while awake; it is not said to stop."
+  },
+  {
+   "id": "AS-VR-PR1-14",
+   "letter": "B",
+   "old": "sleep has no function",
+   "new": "sleep has no real function, since every proposed explanation leaves much evidence unexplained",
+   "trap": "extreme",
+   "why_wrong": "The author says sleep 'must serve some important function', possibly several."
+  },
+  {
+   "id": "AS-VR-PR1-14",
+   "letter": "C",
+   "old": "behaviours always evolve for a single reason",
+   "new": "behaviours always evolve for a single reason, which any later functions they acquire cannot obscure or replace",
+   "trap": "contradiction",
+   "why_wrong": "The final paragraph says sleep may have originated for one reason and acquired other functions."
+  },
+  {
+   "id": "AS-VR-PR1-15",
+   "letter": "A",
+   "old": "Mice that are deprived of sleep show accumulation of certain proteins.",
+   "new": "Mice that are deprived of sleep show a build-up of certain proteins associated with degenerative disease.",
+   "trap": "supports instead",
+   "why_wrong": "Waste building up without sleep would support the hypothesis, not weaken it."
+  },
+  {
+   "id": "AS-VR-PR1-15",
+   "letter": "C",
+   "old": "Anaesthetics alter many brain processes.",
+   "new": "Anaesthetics used in some experiments alter many of the brain processes that researchers try to measure.",
+   "trap": "method only",
+   "why_wrong": "This questions measurement technique, not whether clearance explains why sleep exists."
+  },
+  {
+   "id": "AS-VR-PR1-15",
+   "letter": "D",
+   "old": "Fluid flow in the brain varies with body position.",
+   "new": "Fluid flow in the brain varies with body position, so simply lying still may change the clearance rates that are measured.",
+   "trap": "method only",
+   "why_wrong": "This concerns how clearance is measured, not the explanatory claim about why sleep exists."
+  },
+  {
+   "id": "AS-VR-PR1-16",
+   "letter": "A",
+   "old": "sleep research should be abandoned",
+   "new": "sleep research should be abandoned, since a century of proposals has failed to explain why animals sleep",
+   "trap": "extreme",
+   "why_wrong": "The author proposes a better question, not abandoning research."
+  },
+  {
+   "id": "AS-VR-PR1-16",
+   "letter": "B",
+   "old": "the waste hypothesis has been definitively disproved",
+   "new": "the waste hypothesis has been definitively disproved by later studies that found clearance falls during sleep",
+   "trap": "overstatement",
+   "why_wrong": "The evidence is disputed, partly over technique; nothing is definitively disproved."
+  },
+  {
+   "id": "AS-VR-PR1-16",
+   "letter": "D",
+   "old": "memory consolidation is the true function of sleep",
+   "new": "memory consolidation is the one true function of sleep, and other uses such as waste clearance were simply acquired later over time",
+   "trap": "unsupported",
+   "why_wrong": "The paragraph names no single true function and doubts that any one purpose explains sleep."
+  },
+  {
+   "id": "AS-VR-PR2-01",
+   "letter": "A",
+   "old": "manual work is more satisfying than office work",
+   "new": "manual work is more satisfying than office work, since the pleasures of craft outweigh its physical demands",
+   "trap": "romanticising",
+   "why_wrong": "Para 4 warns against romanticising the trades; the pleasures of craft are 'unevenly distributed'."
+  },
+  {
+   "id": "AS-VR-PR2-01",
+   "letter": "B",
+   "old": "all young people should be trained as tradespeople",
+   "new": "all young people should be steered into the trades rather than universities, because graduates now earn less than experienced electricians",
+   "trap": "overstatement",
+   "why_wrong": "The author criticises preparing youth only for office work; training everyone as tradespeople is not argued, and only some electricians out-earn junior professionals."
+  },
+  {
+   "id": "AS-VR-PR2-01",
+   "letter": "D",
+   "old": "skilled manual trades are disappearing because of automation",
+   "new": "skilled manual trades are disappearing because of automation and global trade, leaving a divided economy behind",
+   "trap": "reversal",
+   "why_wrong": "This is the assumption the passage challenges as 'at least incomplete'."
+  },
+  {
+   "id": "AS-VR-PR2-02",
+   "letter": "A",
+   "old": "rich households prefer handmade goods",
+   "new": "rich households prefer handmade goods to the identical chairs that machines produce",
+   "trap": "wrong reason",
+   "why_wrong": "The passage explains demand by owning more things and having less time, not by a taste for handmade goods."
+  },
+  {
+   "id": "AS-VR-PR2-02",
+   "letter": "B",
+   "old": "tradespeople have raised their prices",
+   "new": "tradespeople have raised their prices, which makes their services appear more valuable",
+   "trap": "cause-effect reversal",
+   "why_wrong": "Rising wages are a result of shortage and demand, not a reason demand grew."
+  },
+  {
+   "id": "AS-VR-PR2-02",
+   "letter": "C",
+   "old": "machines in rich cities break down more often",
+   "new": "machines and appliances in rich cities break down more often than they do elsewhere",
+   "trap": "not stated",
+   "why_wrong": "Nothing says things break more often in rich cities; the reason given is ownership and lack of time."
+  },
+  {
+   "id": "AS-VR-PR2-03",
+   "letter": "B",
+   "old": "argue that the trades should be abolished",
+   "new": "argue that the trades should be abolished because the work is too hard to sustain over a career",
+   "trap": "extreme",
+   "why_wrong": "The paragraph qualifies the case for the trades; it never argues they should be abolished."
+  },
+  {
+   "id": "AS-VR-PR2-03",
+   "letter": "C",
+   "old": "show that writers about the trades are dishonest",
+   "new": "show that writers about the trades are dishonest about the pleasures of craft they describe",
+   "trap": "overstatement",
+   "why_wrong": "The remark is that writers describe the pleasures more often than practitioners, not that they are dishonest."
+  },
+  {
+   "id": "AS-VR-PR2-03",
+   "letter": "D",
+   "old": "prove that office work is safer than manual work",
+   "new": "prove that office work is safer and more secure than manual or self-employed work in every way",
+   "trap": "overstatement",
+   "why_wrong": "The paragraph notes particular hardships; it does not prove office work is better in every way."
+  },
+  {
+   "id": "AS-VR-PR2-04",
+   "letter": "A",
+   "old": "Many tradespeople have university degrees.",
+   "new": "Many tradespeople now hold university degrees, having retrained after finding that office employers valued their qualifications less than promised.",
+   "trap": "irrelevant",
+   "why_wrong": "Tradespeople's education says nothing about which occupations forecasts are drawn from."
+  },
+  {
+   "id": "AS-VR-PR2-04",
+   "letter": "C",
+   "old": "Office workers report higher job satisfaction than tradespeople.",
+   "new": "Office workers consistently report higher job satisfaction than tradespeople, who describe their work as physically demanding and hard to sustain.",
+   "trap": "irrelevant",
+   "why_wrong": "Job satisfaction does not bear on whether forecasts sample too narrowly."
+  },
+  {
+   "id": "AS-VR-PR2-04",
+   "letter": "D",
+   "old": "Some repair tasks have been successfully automated.",
+   "new": "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated with sensors and diagnostic software.",
+   "trap": "weakens",
+   "why_wrong": "Automation of repair work would cut against the claim that such work resists machines."
+  },
+  {
+   "id": "AS-VR-PR2-05",
+   "letter": "A",
+   "old": "it is issued too late in the season",
+   "new": "it is issued too late in the season, after most farmers have already decided what to sow",
+   "trap": "not stated",
+   "why_wrong": "Timing of issue is never raised; the problem is scale and the timing of rain within the season."
+  },
+  {
+   "id": "AS-VR-PR2-05",
+   "letter": "C",
+   "old": "farmers do not have access to forecasts",
+   "new": "farmers do not have access to forecasts, which are published only for officials and traders",
+   "trap": "not stated",
+   "why_wrong": "Access is not the problem described; the forecast's form does not fit the farmer's decision."
+  },
+  {
+   "id": "AS-VR-PR2-05",
+   "letter": "D",
+   "old": "it is usually inaccurate",
+   "new": "it is usually inaccurate, since seasonal models still cannot predict ocean temperatures well",
+   "trap": "contradiction",
+   "why_wrong": "The forecast 'can be accurate by its own standards and useless for her purposes'."
+  },
+  {
+   "id": "AS-VR-PR2-06",
+   "letter": "A",
+   "old": "forecasts with stated probabilities are always misleading",
+   "new": "forecasts with stated probabilities are always misleading, since the less likely outcome sometimes occurs",
+   "trap": "reversal",
+   "why_wrong": "The author says such a forecast 'performed exactly as a probability should'."
+  },
+  {
+   "id": "AS-VR-PR2-06",
+   "letter": "B",
+   "old": "forecasters should express their predictions with certainty",
+   "new": "forecasters should express their predictions with certainty so that farmers continue to trust them",
+   "trap": "rejected approach",
+   "why_wrong": "False certainty builds trust only 'until the first conspicuous failure destroys it'."
+  },
+  {
+   "id": "AS-VR-PR2-06",
+   "letter": "D",
+   "old": "farmers should ignore forecasts entirely",
+   "new": "farmers should ignore forecasts entirely, since they are wrong about three times in every ten",
+   "trap": "extreme",
+   "why_wrong": "The author argues for better communication of forecasts, not for ignoring them."
+  },
+  {
+   "id": "AS-VR-PR2-07",
+   "letter": "A",
+   "old": "advice is never followed by farmers",
+   "new": "advice is never actually followed by farmers, who prefer to rely on their own long experience of the monsoon",
+   "trap": "contradiction",
+   "why_wrong": "Studies suggest farmers who receive advice 'make better decisions on average', so it is used."
+  },
+  {
+   "id": "AS-VR-PR2-07",
+   "letter": "C",
+   "old": "farmers cannot understand probabilities",
+   "new": "farmers cannot understand probabilities, so advice must replace forecasts for all of them",
+   "trap": "unsupported",
+   "why_wrong": "The reservation concerns differing risk tolerance, not an inability to understand probabilities."
+  },
+  {
+   "id": "AS-VR-PR2-07",
+   "letter": "D",
+   "old": "early-maturing varieties always yield less",
+   "new": "early-maturing varieties always yield less than high-yielding crops in a normal monsoon year",
+   "trap": "not needed",
+   "why_wrong": "The reservation does not depend on yields of particular varieties; it depends on who can bear risk."
+  },
+  {
+   "id": "AS-VR-PR2-08",
+   "letter": "B",
+   "old": "Monsoon forecasts have not improved in recent decades.",
+   "new": "Monsoon forecasts have not improved in recent decades, which is why farmers gain so little from them today.",
+   "trap": "contradiction",
+   "why_wrong": "Para 1: forecasters 'have improved their seasonal predictions considerably'."
+  },
+  {
+   "id": "AS-VR-PR2-08",
+   "letter": "C",
+   "old": "Farmers should rely on advice rather than forecasts.",
+   "new": "Farmers should always rely on district-level advice rather than on forecasts, since advice leads to better decisions on average.",
+   "trap": "overstatement",
+   "why_wrong": "The author also notes advice embeds risk judgements that may not suit every farmer."
+  },
+  {
+   "id": "AS-VR-PR2-08",
+   "letter": "D",
+   "old": "Probabilistic forecasting should be abandoned.",
+   "new": "Probabilistic forecasting should be abandoned, because honest uncertainty erodes the trust of farmers who act on it.",
+   "trap": "extreme",
+   "why_wrong": "The author defends the probabilistic forecast as well calibrated; the problem is fit and communication."
+  },
+  {
+   "id": "AS-VR-PR2-09",
+   "letter": "A",
+   "old": "describing the history of a particular constitution",
+   "new": "describing the history of a particular constitution, from its drafting by founders to the amendments made by later generations",
+   "trap": "unsupported",
+   "why_wrong": "No particular constitution's history is traced; the passage is a general argument."
+  },
+  {
+   "id": "AS-VR-PR2-09",
+   "letter": "C",
+   "old": "defending judicial interpretation as the best form of constitutional change",
+   "new": "defending judicial interpretation as the best form of constitutional change, since courts can adapt old texts without changing a word",
+   "trap": "contradiction",
+   "why_wrong": "The author warns interpretation trades the dead hand for 'the living hand of an unelected court'."
+  },
+  {
+   "id": "AS-VR-PR2-09",
+   "letter": "D",
+   "old": "arguing that constitutions should be rewritten by each generation",
+   "new": "arguing that constitutions should be rewritten afresh by each new generation, so that the living are never again governed by rules made by people now dead",
+   "trap": "mentioned not endorsed",
+   "why_wrong": "The rewrite proposal is cited as a famous answer that 'has never been adopted'; the author does not argue for it."
+  },
+  {
+   "id": "AS-VR-PR2-10",
+   "letter": "A",
+   "old": "it makes planning impossible",
+   "new": "it makes long-term planning impossible for citizens, investors and governments",
+   "trap": "confuses arguments",
+   "why_wrong": "Planning belongs to the second argument, which says stable rules help planning."
+  },
+  {
+   "id": "AS-VR-PR2-10",
+   "letter": "B",
+   "old": "it was proposed by unelected founders",
+   "new": "it was proposed by unelected founders who are no longer alive to defend it",
+   "trap": "not stated",
+   "why_wrong": "The author's reason is that its defence rests on values outweighing majority rule, not who proposed it."
+  },
+  {
+   "id": "AS-VR-PR2-10",
+   "letter": "C",
+   "old": "it is rarely invoked by courts",
+   "new": "it is rarely invoked by courts when they interpret the constitution's general phrases",
+   "trap": "not stated",
+   "why_wrong": "How often courts invoke the argument is never discussed."
+  },
+  {
+   "id": "AS-VR-PR2-11",
+   "letter": "B",
+   "old": "constitutions written long ago are always misunderstood",
+   "new": "constitutions written long ago are always misunderstood by the judges who later interpret them",
+   "trap": "extreme",
+   "why_wrong": "The phrase concerns where legitimacy lies, not judges misunderstanding texts."
+  },
+  {
+   "id": "AS-VR-PR2-11",
+   "letter": "C",
+   "old": "judges are generally more competent than legislators",
+   "new": "judges are generally more competent than legislators at adapting fundamental law to the new circumstances of the present",
+   "trap": "unsupported",
+   "why_wrong": "Competence is never compared; the phrase raises a legitimacy problem."
+  },
+  {
+   "id": "AS-VR-PR2-11",
+   "letter": "D",
+   "old": "courts should never interpret constitutions",
+   "new": "courts should never interpret constitutions, since only elected legislatures may adapt fundamental law",
+   "trap": "extreme",
+   "why_wrong": "The author describes trade-offs among methods and does not reject interpretation outright."
+  },
+  {
+   "id": "AS-VR-PR2-12",
+   "letter": "B",
+   "old": "argue for abolishing written constitutions",
+   "new": "argue for abolishing written constitutions, since circumstances change whether or not the text does",
+   "trap": "extreme",
+   "why_wrong": "The sentence rules out an unchanging constitution, not written constitutions."
+  },
+  {
+   "id": "AS-VR-PR2-12",
+   "letter": "C",
+   "old": "show that legislatures should keep the text current",
+   "new": "show that elected legislatures, rather than unelected courts, should be given the task of keeping the constitutional text current",
+   "trap": "picks a side",
+   "why_wrong": "Legislative amendment is one method with its own risks; the author endorses none."
+  },
+  {
+   "id": "AS-VR-PR2-12",
+   "letter": "D",
+   "old": "endorse periodic conventions",
+   "new": "endorse periodic conventions as the least risky way of distributing the power to adapt fundamental law",
+   "trap": "picks a side",
+   "why_wrong": "Conventions carry the risk of 'capture ... by organised minorities'; none is endorsed."
+  },
+  {
+   "id": "AS-VR-PR2-13",
+   "letter": "A",
+   "old": "photography should no longer be used as evidence",
+   "new": "photography should no longer be used as evidence in courts, newspapers or science, since digital images can now be altered or generated with little effort",
+   "trap": "not argued",
+   "why_wrong": "The author calls for asking who made an image and why, not for abandoning photographic evidence."
+  },
+  {
+   "id": "AS-VR-PR2-13",
+   "letter": "C",
+   "old": "digital signatures will restore complete trust in images",
+   "new": "digital signatures embedded at capture, together with records of every edit, will restore complete trust in images and end the problem of manipulation",
+   "trap": "overstatement",
+   "why_wrong": "Such safeguards 'can help' but only shift trust to the certifying system."
+  },
+  {
+   "id": "AS-VR-PR2-13",
+   "letter": "D",
+   "old": "photographs have always been perfectly reliable evidence",
+   "new": "photographs have always been perfectly reliable evidence, because the camera simply records what is in front of it, and only digital tools have made them untrustworthy",
+   "trap": "reversal",
+   "why_wrong": "'The camera does not lie' was 'never quite true': framing and manipulation are as old as the medium."
+  },
+  {
+   "id": "AS-VR-PR2-14",
+   "letter": "A",
+   "old": "photographers deliberately deceive their viewers",
+   "new": "photographers deliberately deceive their viewers by choosing angles that support a false story",
+   "trap": "imputed intent",
+   "why_wrong": "The passage says neither image is false; it attributes no deliberate deception."
+  },
+  {
+   "id": "AS-VR-PR2-14",
+   "letter": "B",
+   "old": "the frame of a photograph is always misleading",
+   "new": "the frame of a photograph is always misleading, whatever angle the photographer chooses to use",
+   "trap": "extreme",
+   "why_wrong": "The point is that framing choices gain authority, not that every frame misleads."
+  },
+  {
+   "id": "AS-VR-PR2-14",
+   "letter": "C",
+   "old": "photographs taken from different angles are equally false",
+   "new": "photographs taken from different angles are equally false, since each contradicts the impression of the other",
+   "trap": "contradiction",
+   "why_wrong": "'Neither image is false in the sense of depicting something that did not exist.'"
+  },
+  {
+   "id": "AS-VR-PR2-15",
+   "letter": "B",
+   "old": "the absence of skilled manipulators",
+   "new": "the absence of skilled manipulators able to alter images in the medium's early decades",
+   "trap": "contradiction",
+   "why_wrong": "Early photographers did manipulate images, and some fabrications circulated for decades."
+  },
+  {
+   "id": "AS-VR-PR2-15",
+   "letter": "C",
+   "old": "the impossibility of altering negatives",
+   "new": "the impossibility of altering negatives or combining them to produce scenes that never occurred",
+   "trap": "contradiction",
+   "why_wrong": "Authority rested 'less on the impossibility of manipulation than on its cost'; negatives were combined."
+  },
+  {
+   "id": "AS-VR-PR2-15",
+   "letter": "D",
+   "old": "the endorsement of courts",
+   "new": "the endorsement of courts, newspapers and scientists, who adopted photographs as evidence",
+   "trap": "effect not basis",
+   "why_wrong": "Adoption as evidence followed from the trust; the stated basis is the cost of fabrication."
+  },
+  {
+   "id": "AS-VR-PR2-16",
+   "letter": "A",
+   "old": "nostalgic for an era of reliable evidence",
+   "new": "nostalgic for an era of reliable evidence, when viewers could simply trust what the camera recorded",
+   "trap": "undercut",
+   "why_wrong": "The author calls the old presumption 'always too generous'."
+  },
+  {
+   "id": "AS-VR-PR2-16",
+   "letter": "B",
+   "old": "indifferent",
+   "new": "indifferent, since the author treats the change in how images are read as neither good nor bad",
+   "trap": "wrong tone",
+   "why_wrong": "The author judges a questioning culture 'may be better equipped', which is a positive view."
+  },
+  {
+   "id": "AS-VR-PR2-16",
+   "letter": "C",
+   "old": "alarmed, because no image can now be believed",
+   "new": "alarmed, because in a world of cheaply altered and generated images, no photograph can any longer be believed by anyone at all",
+   "trap": "others' view",
+   "why_wrong": "This is the fear of 'some observers', which the author answers rather than shares."
   }
  ],
  "verify_codes": [
