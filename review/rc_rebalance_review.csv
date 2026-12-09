@@ -3,16 +3,16 @@ AS-VR-CV2,"For most of the twentieth century, a broken household object presente
 B) Consumers increasingly prefer new models with more features
 C) Repair technicians now demand higher wages than factory workers
 D) Long supply chains have made spare parts impossible to obtain","A) Repair productivity has barely changed, while wages must keep pace with an economy in which manufactured goods keep getting cheaper
-B) Consumers increasingly prefer new models with more features, so they throw away machines that could easily be repaired
-C) Repair technicians have begun to demand higher wages than factory workers, so the labour in each repair job now costs more than a new appliance
-D) Long global supply chains have made spare parts for older appliances impossible for repair shops to obtain at any price","A) Repair productivity has barely changed, while wages must keep pace with an economy in which manufactured goods keep getting cheaper","B) [reversal] The author says repair was 'priced out', not defeated by consumer taste; features are never mentioned.
+B) Consumers increasingly prefer new models with more features and throw away machines that could easily be repaired
+C) Repair technicians now demand higher wages than factory workers, and the labour in a repair job costs more than a new appliance
+D) Long global supply chains have made spare parts for older appliances hard for repair shops to obtain","A) Repair productivity has barely changed, while wages must keep pace with an economy in which manufactured goods keep getting cheaper","B) [reversal] The author says repair was 'priced out', not defeated by consumer taste; features are never mentioned.
 C) [distortion] The passage never compares technicians' pay with factory pay; repair wages merely keep pace with the rest of the economy.
-D) [out of scope] Long supply chains are linked to cheap manufacturing, never to missing spare parts.",pending
+D) [out of scope] Spare parts are not the reason given; repair costs more because its productivity has not risen while wages have.",pending
 AS-VR-CV4,"For most of the twentieth century, a broken household object presented its owner with a simple calculation. A toaster, a radio or a pair of shoes was expensive relative to wages, while the labour needed to mend it was cheap. Repair shops ... || Q: Which of the following, if true, would most weaken the author's argument?","A) Some manufacturers have lobbied against right-to-repair rules
 B) New appliances have become cheaper in real terms
 C) In a region where subsidies made repair clearly cheaper than replacement, repair rates did not rise at all
 D) Repair technicians' real wages have risen over the past fifty years","A) Some manufacturers have lobbied hard against right-to-repair rules that would force them to sell parts and publish manuals
-B) New appliances have become steadily cheaper in real terms as factories grew more efficient and supply chains lengthened
+B) New appliances have become steadily cheaper in real terms as factories grew more efficient
 C) In a region where subsidies made repair clearly cheaper than replacement, repair rates did not rise at all
 D) Repair technicians' real wages have risen steadily over the past fifty years, in line with wages elsewhere in the economy","C) In a region where subsidies made repair clearly cheaper than replacement, repair rates did not rise at all","A) [irrelevant] Lobbying says nothing about whether relative prices drive repair decisions, the link the argument rests on.
 B) [strengthener] Cheaper new appliances widen the price gap the author describes, so this supports the argument.
@@ -21,7 +21,7 @@ AS-VR-CV5,"Imagine two drivers who leave the same party, each having had a glass
 B) argue that the second driver deserves no blame at all
 C) illustrate a case in which our judgements of blame seem to depend on something outside the agents' control
 D) demonstrate that intentions matter more than outcomes","A) show that the penalties the law imposes on drink-driving are far too lenient to deter careless drivers
-B) argue that the second driver deserves no blame at all, since he could not have stopped the child stepping off the kerb
+B) argue that the second driver deserves no blame at all for the child he struck at the kerb
 C) illustrate a case in which our judgements of blame seem to depend on something outside the agents' control
 D) demonstrate that a driver's intentions matter more to his blame than the outcomes that his driving happens to produce",C) illustrate a case in which our judgements of blame seem to depend on something outside the agents' control,"A) [out of scope] The passage notes the law punishes the second driver more, but never calls the penalties lenient.
 B) [extreme] The passage never calls the second driver blameless; both drivers chose to drink and drive.
@@ -29,7 +29,7 @@ D) [wrong purpose] The 'inner will' view is discussed later as one response; the
 AS-VR-CV6,"Imagine two drivers who leave the same party, each having had a glass of wine too many. Both drive home along similar roads with the same degree of carelessness. On the first driver's route, nothing happens. On the second's, a child runs ... || Q: According to the passage, the main difficulty with applying the control principle consistently is that it:","A) cannot account for the intentions of agents
 B) would leave little or nothing open to moral judgement, since so much that shapes us is beyond our control
 C) would make the law too harsh on careless drivers
-D) conflicts with the way courts assign penalties","A) cannot account for the intentions of agents, which lie beyond what any person is able to control
+D) conflicts with the way courts assign penalties","A) does not account for the intentions of agents, which lie outside what a person can control
 B) would leave little or nothing open to moral judgement, since so much that shapes us is beyond our control
 C) would make the law too harsh on careless drivers, which the author identifies as the principle's chief practical cost
 D) conflicts with the way courts assign penalties, which the author treats as the true standard of moral blame","B) would leave little or nothing open to moral judgement, since so much that shapes us is beyond our control","A) [reversal] Intentions and choices are exactly what the control principle treats as within our control.
@@ -40,7 +40,7 @@ B) wholehearted endorsement
 C) strict neutrality, offering no evaluation
 D) dismissive contempt","A) acknowledging its consistency while doubting that it fits our moral experience
 B) wholehearted endorsement of it as the only consistent answer to the problem of moral luck
-C) strict neutrality, setting out the view's claims without offering any evaluation of them
+C) strict neutrality, setting out the view's claims without evaluating them
 D) dismissive contempt for it as a confused view that no serious philosopher could defend",A) acknowledging its consistency while doubting that it fits our moral experience,"B) [extreme] The author says the view 'struggles to explain' central moral experiences, so the support is not wholehearted.
 C) [reversal] The author evaluates the view, praising its consistency and raising a serious objection.
 D) [extreme] The author grants the view 'the merit of consistency', which is not contempt.",pending
@@ -49,41 +49,40 @@ B) publication incentives and many small analytical choices that can make chance
 C) widespread deliberate fabrication of data
 D) journals refusing to publish psychology research","A) outdated laboratory equipment that produced unreliable measurements in many of the original experiments
 B) publication incentives and many small analytical choices that can make chance patterns look like real findings
-C) widespread deliberate fabrication of data by researchers who knowingly invented results to advance their careers
-D) journals refusing to publish psychology research at all, which pushed researchers into economics and biology",B) publication incentives and many small analytical choices that can make chance patterns look like real findings,"A) [out of scope] Equipment is never mentioned; the causes named are publication pressures and small analytical choices.
+C) widespread deliberate fabrication of data by researchers who invented results to advance their careers
+D) journals refusing to publish psychology research, which pushed researchers into economics and biology",B) publication incentives and many small analytical choices that can make chance patterns look like real findings,"A) [out of scope] Equipment is never mentioned; the causes named are publication pressures and small analytical choices.
 C) [contradiction] Paragraph 2: 'deliberate fabrication explains only a small part of it'.
-D) [distortion] Journals preferred striking positive results; they never refused psychology research, and the spread to other fields was about repeating studies.",pending
+D) [distortion] Nothing says journals refused psychology research; the crisis is traced to incentives and analytical choices.",pending
 AS-VR-CV10,"In the early 2010s, researchers in several fields began to confront an awkward possibility: that a substantial share of published findings might not hold up if the studies were simply run again. Large collaborative efforts set out to ... || Q: Which of the following statements about statistical significance is consistent with the passage?","A) Significance thresholds played no role in the replication crisis
 B) A significant result means there is at most a five per cent chance that the finding is false
 C) Testing many hypotheses in small samples makes false alarms rarer
-D) Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power","A) Significance thresholds played no part in the replication crisis, which the passage traces almost entirely to deliberate fraud by a few researchers
-B) A significant result means there is at most a five per cent chance that the finding is false, whatever the study's design
-C) Testing many long-shot hypotheses in small samples makes false alarms rarer, because each significant result is harder to obtain
+D) Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power","A) Significance thresholds played no part in the replication crisis, which the passage traces mainly to fraud by a few researchers
+B) A significant result means there is at most a five per cent chance that the finding is false
+C) Testing many long-shot hypotheses in small samples makes false alarms rarer than testing a few plausible ones
 D) Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power",D) Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power,"A) [contradiction] The threshold 'has come in for criticism', and fraud 'explains only a small part' of the crisis.
-B) [misreading] Paragraph 3 calls this exact reading a common misreading of the threshold.
 C) [reversal] Paragraph 3 says such testing makes a large fraction of significant results false alarms.",pending
 AS-VR-CV12,"In the early 2010s, researchers in several fields began to confront an awkward possibility: that a substantial share of published findings might not hold up if the studies were simply run again. Large collaborative efforts set out to ... || Q: The reformers' reply in the final paragraph implies that:","A) critics have misunderstood the statistics behind preregistration
 B) exploratory research should be discouraged
 C) hunches rarely lead to genuine breakthroughs
 D) the problem is not exploration itself but presenting after-the-fact findings as if they had been predicted","A) critics have misunderstood the statistics behind preregistration and the five per cent significance threshold
-B) exploratory research should be discouraged, because open-ended poking around rarely produces reliable findings
-C) hunches rarely lead to genuine breakthroughs, so researchers should test only hypotheses fixed in advance
+B) open-ended exploratory research rarely produces reliable findings and should be discouraged
+C) hunches rarely lead to genuine breakthroughs in science, which advances mainly through pre-registered tests
 D) the problem is not exploration itself but presenting after-the-fact findings as if they had been predicted",D) the problem is not exploration itself but presenting after-the-fact findings as if they had been predicted,"A) [out of scope] The reply concerns labelling exploratory work, not any statistical misunderstanding by the critics.
 B) [contradiction] The reformers say 'exploration is welcome, provided it is labelled as such'.
-C) [contradiction] The reformers do not forbid following hunches, and the critics note exploration often precedes breakthroughs.",pending
+C) [contradiction] The reformers say exploration is fine; they object only to presenting after-the-fact findings as predicted.",pending
 AS-VR-CV13,"There is an old quip that poetry is what gets lost in translation. Like most quips, it contains a truth wrapped in an exaggeration. A poem is not simply a set of statements that could be restated in other words; it is a particular ... || Q: The author's central claim is that:","A) poetry cannot be translated in any meaningful sense
 B) translators should always add explanatory notes
 C) literal translations are always preferable to free ones
-D) a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure","A) poetry cannot be translated in any meaningful sense, since every translation inevitably loses the sounds, rhythms and associations of the original language
-B) translators should always add explanatory notes, so that readers can recover the puns and allusions lost in the crossing
-C) literal translations are always preferable to free ones, because fidelity to meaning matters more than a poem's effect on its readers
+D) a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure","A) no translation can carry over the sounds, rhythms and associations that make up the meaning of a poem in its original language
+B) translators should add explanatory notes to help readers recover the puns and allusions lost in the crossing
+C) literal translations serve readers better than free ones by keeping fidelity to the poem's meaning over its effect
 D) a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure","D) a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure","A) [extreme] The author calls the old quip 'a truth wrapped in an exaggeration' and treats translations as valuable readings.
-B) [overgeneralisation] Notes are one method mentioned in paragraph 4, never a rule; the central claim is about translation as a reading.
+B) [out of scope] Notes are never recommended; the author's claim is that each translation is one partial reading.
 C) [one-sided] The author describes strict fidelity's own failure ('lifeless as a whole') and favours neither camp.",pending
 AS-VR-M1-05,"Forests move, but slowly. After the last glaciation, many tree species in the northern temperate zone expanded their ranges by a few hundred metres a year, carried by birds, rodents and wind. The climate now projected for this century is ... || Q: According to the passage, proponents consider planting locally collected seed risky because:","A) local populations grow more slowly than southern ones
 B) such seed is adapted to climatic conditions that will not persist over the tree's life
 C) local seed is often contaminated with fungi and insects
-D) climate models are unreliable about local conditions","A) local populations grow more slowly than southern ones and so would yield less timber over the trees' long lives
+D) climate models are unreliable about local conditions","A) local populations grow more slowly than southern ones and would yield less timber
 B) such seed is adapted to climatic conditions that will not persist over the tree's life
 C) local seed is often contaminated with fungi and insects that could spread into the surrounding woodland
 D) climate models are unreliable about the regional rainfall, frosts and droughts that decide a seedling's survival",B) such seed is adapted to climatic conditions that will not persist over the tree's life,"A) [out of scope] Growth rates of local versus southern trees are never compared.
@@ -94,7 +93,7 @@ B) mixed plantings are a form of deception by foresters
 C) the reply is unsound and should be rejected
 D) the reply concedes that the precise best match of tree to site cannot be known in advance","A) diversity in plantings increases the expected growth of a forest compared with planting a single well-chosen origin
 B) mixed plantings are a form of deception by which foresters hide their uncertainty from the public
-C) the reply is unsound and should be rejected, since mixed plantings leave forests more exposed to total loss
+C) mixed plantings leave forests more exposed to total loss, which makes the reply unsound
 D) the reply concedes that the precise best match of tree to site cannot be known in advance",D) the reply concedes that the precise best match of tree to site cannot be known in advance,"A) [contradiction] The passage says a mixed planting means 'accepting a lower expected growth'.
 B) [over-reading] 'Quietly' describes a shift in the goal; no one is accused of deceiving anyone.
 C) [contradiction] The author says the hedge 'may well be wise' and lowers the risk of total loss.",pending
@@ -104,32 +103,32 @@ C) A theory is introduced and then refuted by experimental evidence
 D) Two historical periods are compared to predict a future trend","A) A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious
 B) A forestry policy is described, and its benefits are then listed in order of importance with the most decisive last
 C) A theory of tree migration is introduced and then refuted by experimental evidence from plantations of moved seed
-D) Two historical periods, the last glaciation and the present century, are compared to predict how fast forests will move","A) A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious","B) [partial] The passage spends most of its length on objections to the policy, not on listing benefits.
+D) Two historical periods, the last glaciation and the present century, are compared to predict forest movement","A) A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious","B) [partial] The passage spends most of its length on objections to the policy, not on listing benefits.
 C) [distortion] No experiment is reported and nothing is refuted; objections and a reply are weighed.
 D) [partial] The glaciation is only background in paragraph 1; the passage is organised around a proposal and objections to it.",pending
 AS-VR-M1-09,"When a restorer cleans a painted ceiling, the public usually expects to be shown something lost: colours brighter than anyone living has seen, figures sharper than the photographs in guidebooks. The unveiling is staged as a recovery. But ... || Q: The passage is primarily concerned with arguing that:","A) patina should always be preserved because it is historically truthful
 B) restoration involves interpretive choices and should be presented as argument rather than revelation
 C) restorers should never clean old paintings
-D) the instruments used in restoration are unreliable","A) patina should always be preserved, because the darkened surface tells the truth about a painting's life
+D) the instruments used in restoration are unreliable","A) the darkened patina of age is the truest record of a painting's life and should be preserved
 B) restoration involves interpretive choices and should be presented as argument rather than revelation
-C) restorers should never clean old paintings, since every cleaning destroys material that later restorers can no longer consult
-D) the instruments used in restoration are unreliable, so the composition of each layer cannot be known",B) restoration involves interpretive choices and should be presented as argument rather than revelation,"A) [one-sided] The patina view is one the author criticises: patina 'is not neutral either'.
+C) restorers should never clean old paintings, whose removed layers are lost to later restorers for good
+D) the instruments used in restoration are too unreliable to identify the composition of each layer",B) restoration involves interpretive choices and should be presented as argument rather than revelation,"A) [one-sided] The patina view is one the author criticises: patina 'is not neutral either'.
 C) [extreme] The author never argues against cleaning; the conclusion is that cleanings should be documented and presented as arguments.
 D) [misreading] Paragraph 2 says instruments reveal a layer's composition, just not its intention.",pending
 AS-VR-M1-11,"When a restorer cleans a painted ceiling, the public usually expects to be shown something lost: colours brighter than anyone living has seen, figures sharper than the photographs in guidebooks. The unveiling is staged as a recovery. But ... || Q: The author's objection to the patina position is that:","A) patina is impossible to measure
 B) patina makes ceilings too dark for modern visitors
 C) patina may itself distort the work, so preserving it is also a choice with consequences
-D) patina has no historical value","A) patina is impossible to measure, so restorers cannot tell how much of the surface is the work of age
-B) patina makes ceilings too dark for modern visitors, who expect the bright colours shown at an unveiling
+D) patina has no historical value","A) patina is too hard to measure for restorers to tell how much of the surface is the work of age
+B) patina makes ceilings too dark for modern visitors used to bright colours
 C) patina may itself distort the work, so preserving it is also a choice with consequences
-D) patina has no historical value, since a ceiling darkened by candles tells us nothing about the painting's life","C) patina may itself distort the work, so preserving it is also a choice with consequences","A) [out of scope] Measuring patina is never raised as a problem.
+D) a ceiling darkened by candle smoke carries no historical information about the painting's life","C) patina may itself distort the work, so preserving it is also a choice with consequences","A) [out of scope] Measuring patina is never raised as a problem.
 B) [trivialising] The objection is that patina distorts the work and is itself a choice, not that visitors find it too dark.
 D) [contradiction] The author grants that patina records the work's life; the objection is that it is not neutral.",pending
 AS-VR-M1-16,"It is often said that regret is irrational: the past cannot be changed, so suffering over it wastes energy that could be spent on the future. The advice has the appeal of good sense, and in its practical form, do not dwell, it is often ... || Q: The analogy with the historian in the last paragraph is used to suggest that:","A) historians are as unreliable as individuals in judging the past
 B) the facts of the past are constantly changing
 C) personal histories should be written by professional historians
-D) reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement","A) historians are as unreliable as individuals in judging the past, since both change their minds with their moods
-B) the facts of the past are constantly changing, so every judgement about them must eventually be revised
+D) reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement","A) historians are as unreliable as individuals in judging the past, changing their minds with their moods
+B) the facts of the past keep changing, and judgements about them have to be revised as they do
 C) personal histories should be written by professional historians, who judge the past more carefully than individuals do
 D) reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement",D) reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement,"A) [reversal] The analogy defends shifting judgements as reasoned, and the author insists that 'values are not moods'.
 B) [contradiction] The passage says 'The past act is unchanged'; only its standing in a life changes.
@@ -137,7 +136,7 @@ C) [literal misreading] The historian is an analogy for reasoned reassessment; n
 AS-VR-M2-03,"Requests to return objects held in museums are often presented as a contest between two simple positions. On one side stand the claimants, who say the objects were taken under conditions that no one would now accept; on the other stand the ... || Q: Which of the following, if true, would most weaken the author's claim about where critics direct their pressure?","A) Most national museums keep acquisition records only for insurance purposes.
 B) In several countries, museum directors can deaccession objects on their own authority but routinely decline to.
 C) Many claims are made by more than one community.
-D) Research into an object's provenance often takes several years.","A) Most national museums kept their acquisition records only for insurance and display, not to establish provenance.
+D) Research into an object's provenance often takes several years.","A) Most national museums kept their acquisition records for insurance and display rather than to establish provenance.
 B) In several countries, museum directors can deaccession objects on their own authority but routinely decline to.
 C) Many repatriation claims are made by more than one community, each with a plausible connection to the object.
 D) Research into an object's provenance often takes several years and frequently ends without a clear answer.","B) In several countries, museum directors can deaccession objects on their own authority but routinely decline to.","A) [strengthener] This restates the documentary obstacle in paragraph 2, so it supports the author.
@@ -146,7 +145,7 @@ D) [strengthener] Slow, inconclusive research is the documentary obstacle the au
 AS-VR-M2-04,"Requests to return objects held in museums are often presented as a contest between two simple positions. On one side stand the claimants, who say the objects were taken under conditions that no one would now accept; on the other stand the ... || Q: The author's attitude towards the critics of museums is best described as:","A) dismissive, regarding their demands as unjustified
 B) wholly supportive of their methods
 C) indifferent to the outcome of the debate
-D) sympathetic to their goal but critical of how they frame and target the issue","A) dismissive, regarding their demands for the return of objects as largely unjustified
+D) sympathetic to their goal but critical of how they frame and target the issue","A) dismissive, regarding their demands for return as largely unjustified
 B) wholly supportive of their methods as well as of their aim of seeing objects returned home
 C) indifferent to the outcome of the debate, treating repatriation as a matter for legislatures alone
 D) sympathetic to their goal but critical of how they frame and target the issue",D) sympathetic to their goal but critical of how they frame and target the issue,"A) [contradiction] The author accepts that museums should not delay indefinitely; only the critics' framing is faulted.
@@ -155,7 +154,7 @@ C) [contradiction] The author refuses to let museums 'proceed at their own pace'
 AS-VR-M2-06,"A well that has served a village for generations can fail within a few dry years, and the usual explanation is that the rains stopped. Often the rains have merely become less regular, and the failure has more to do with what happened ... || Q: It can be inferred that the author regards the ""share of the aquifer's estimated safe yield"" approach as valuable mainly because it:","A) allows elected officials to avoid unpopular decisions
 B) gives individual users a reason to conserve that serves their own long-term interest
 C) removes the need for hydrologists' estimates
-D) guarantees that aquifers will not be depleted","A) allows elected officials to avoid imposing unpopular limits on the farmers who pump most
+D) guarantees that aquifers will not be depleted","A) lets elected officials avoid imposing unpopular limits on the farmers who pump most
 B) gives individual users a reason to conserve that serves their own long-term interest
 C) removes the need for hydrologists' uncertain estimates of how long the aquifer will last
 D) guarantees that the aquifer will not be depleted, however uncertain the estimates turn out to be",B) gives individual users a reason to conserve that serves their own long-term interest,"A) [out of scope] Officials' unpopular decisions are not discussed as a merit of the share approach.
@@ -165,7 +164,7 @@ AS-VR-M2-07,"A well that has served a village for generations can fail within a 
 B) argue that recharge schemes are ineffective
 C) show that the time lag also undermines efforts at recovery, not only the detection of overuse
 D) introduce a new cause of well failure","A) recommend that elected officials be replaced by hydrologists who are able to wait for results
-B) argue that recharge schemes are ineffective, since the water they capture never reaches the aquifer
+B) argue that recharge schemes fail to return captured water to the aquifer
 C) show that the time lag also undermines efforts at recovery, not only the detection of overuse
 D) introduce a new cause of well failure, namely runoff that no longer seeps into the ground","C) show that the time lag also undermines efforts at recovery, not only the detection of overuse","A) [out of scope] The paragraph describes officials' lack of patience; it recommends no change in who decides.
 B) [distortion] Recharge benefits arrive late, not never; the paragraph is about delay, not failure.
@@ -173,8 +172,8 @@ D) [out of scope] The paragraph extends the time-lag point to recovery; it names
 AS-VR-M2-09,"It has become a commonplace that some words cannot be translated. Lists circulate of terms from various languages — a word for the particular light of late afternoon, another for the sadness of a place one has left — offered as proof that ... || Q: The author's main argument is that:","A) untranslatable words prove that speakers of different languages think differently
 B) translators should avoid words with strong associations
 C) lists of untranslatable words are deliberately misleading
-D) the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts","A) untranslatable words prove that speakers of different languages think differently, since each language carves up the world in its own distinct way
-B) translators should avoid words with strong associations, since such words cannot carry their echoes into another language
+D) the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts","A) untranslatable words prove that speakers of different languages think differently and that each language carves up the world in its own distinct way
+B) translators should avoid words with strong associations, whose echoes do not survive in another language
 C) lists of untranslatable words are deliberately misleading, written to exaggerate how differently languages carve up the world
 D) the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts","D) the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts","A) [reversal] This is the conclusion the author rejects: 'a difference in convenience is not a difference in what can be thought'.
 B) [out of scope] The author advises nothing of the kind; associations are a difficulty to be managed text by text.
@@ -183,18 +182,18 @@ AS-VR-M2-12,"It has become a commonplace that some words cannot be translated. L
 B) A reader cannot understand a foreign term until it is explained in a footnote.
 C) Two dictionaries give different definitions for the same word.
 D) A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered.","A) A language invents a brand-new single word for a newly discovered substance, and other languages simply borrow that word unchanged in their translations.
-B) A reader of a translated poem cannot understand a foreign term for a kind of afternoon light until it is explained in a footnote.
-C) Two dictionaries give slightly different definitions for the same word, so translators who rely on them choose different equivalents.
+B) A reader of a translated poem needs a footnote to understand a foreign term for a kind of afternoon light.
+C) Translators relying on two dictionaries with slightly different definitions of a word choose different equivalents for it.
 D) A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered.","D) A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered.","A) [irrelevant] Coining and borrowing a word has nothing to do with associations, register or feel.
 B) [wrong level] This is the conceptual gap that the author says explanation can bridge, not a gap in texture.
 C) [irrelevant] Dictionary disagreement is about meaning, not the texture of a whole text.",pending
 AS-VR-M2-13,"Every field that measures progress by a shared benchmark eventually learns the same lesson: the benchmark begins as a proxy for what people care about and ends as the thing they care about. A test set of images, a standard corpus of ... || Q: Which of the following best states the central point of the passage?","A) Benchmarks should be abolished because they encourage cheating.
 B) Fields without benchmarks make faster progress.
 C) Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration.
-D) Researchers deliberately exploit flaws in public test sets.","A) Benchmarks should be abolished, because a fixed public test inevitably encourages researchers to cheat on it.
-B) Fields without shared benchmarks make faster progress, since each research group can evaluate its methods on its own data.
+D) Researchers deliberately exploit flaws in public test sets.","A) Public benchmarks should be abolished as a standing invitation for researchers to cheat.
+B) Fields without shared benchmarks make faster progress by letting each group evaluate methods on its own data.
 C) Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration.
-D) Researchers deliberately exploit flaws in public test sets in order to publish higher scores than their rivals.","C) Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration.","A) [contradiction] The author says 'It would be wrong to conclude that benchmarks are a mistake' and 'No one need cheat'.
+D) Researchers deliberately exploit flaws in public test sets in order to publish higher scores than their rival laboratories.","C) Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration.","A) [contradiction] The author says 'It would be wrong to conclude that benchmarks are a mistake' and 'No one need cheat'.
 B) [reversal] The last paragraph says such fields drift into a failure where progress 'becomes a matter of persuasion'.
 D) [contradiction] The passage stresses 'No one need cheat'; scores drift through an innocent collective search.",pending
 AS-VR-M2-14,"Every field that measures progress by a shared benchmark eventually learns the same lesson: the benchmark begins as a proxy for what people care about and ends as the thing they care about. A test set of images, a standard corpus of ... || Q: According to the passage, a benchmark's scores can rise without a matching rise in general capability because:","A) the collective search adapts methods to regularities specific to the fixed test
@@ -203,14 +202,14 @@ C) benchmarks are replaced too often to be reliable
 D) newer benchmarks are always easier than older ones","A) the collective search adapts methods to regularities specific to the fixed test
 B) researchers falsify their results in order to publish higher scores on the fixed test
 C) benchmarks are replaced too often for results from different laboratories to be compared
-D) newer benchmarks are always easier than the older ones they replace, so scores inflate",A) the collective search adapts methods to regularities specific to the fixed test,"B) [contradiction] The passage says 'No one need cheat'.
+D) newer benchmarks tend to be easier than the older ones they replace",A) the collective search adapts methods to regularities specific to the fixed test,"B) [contradiction] The passage says 'No one need cheat'.
 C) [wrong cause] Frequent replacement is a response to decay, and its cost; it does not explain rising scores on a fixed test.
 D) [out of scope] The passage never says new benchmarks are easier; the explanation concerns adaptation to one fixed test.",pending
 AS-VR-M2-16,"Every field that measures progress by a shared benchmark eventually learns the same lesson: the benchmark begins as a proxy for what people care about and ends as the thing they care about. A test set of images, a standard corpus of ... || Q: The author's recommendation that improvements be ""corroborated elsewhere"" assumes that:","A) benchmarks always overstate progress
 B) data gathered later and by other people is free of all quirks
 C) publication incentives will soon change
-D) the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark","A) benchmarks always overstate progress, so every reported improvement must be discounted
-B) data gathered later, in other settings and by other people, will be entirely free of any quirks of its own
+D) the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark","A) benchmarks always overstate progress and their reported improvements should be discounted
+B) data gathered later, in other settings and by other people, will be entirely free of quirks of its own kind
 C) publication incentives will soon change to reward slower, corroborated results over new records
 D) the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark",D) the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark,"A) [extreme] The author says whether capability rose 'is harder to tell', not that progress is always overstated.
 B) [extreme] Corroboration needs only quirks that differ from the original test's, not settings with no quirks at all.

@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T17:26:36.017657+00:00"
+    "updated_at": "2026-12-09T18:32:36.804266+00:00"
   },
   "questions": [
     {
@@ -7473,9 +7473,9 @@
       "question_text": "Passage: For most of the twentieth century, a broken household object presented its owner with a simple calculation. A toaster, a radio or a pair of shoes was expensive relative to wages, while the labour needed to mend it was cheap. Repair shops lined the streets of every town, and the decision to fix rather than replace was so obvious that it hardly felt like a decision at all. Over the past few decades that arithmetic has quietly inverted. Manufacturing has become so efficient, and global supply chains so long, that a new appliance can cost less than an hour of a skilled technician's time. The repair shop has not been defeated by consumer laziness; it has been priced out.\nEconomists recognise this as a version of what is called the 'cost disease'. In sectors where productivity rises quickly, such as manufacturing, prices tend to fall; in sectors where it barely moves, such as hands-on services, wages must still keep pace with the rest of the economy, so prices rise. Repair belongs firmly to the second group. A technician diagnosing a faulty washing machine today works at roughly the same speed as one did fifty years ago, yet must be paid a modern wage. The relative price of fixing things therefore climbs year after year, regardless of anyone's intentions.\nThis framing matters because it changes what a sensible policy response looks like. If throwing things away were merely a cultural failing, the remedy would be exhortation: campaigns urging people to value what they own. But if the problem is mainly one of relative prices, moral appeals will achieve little. People respond to the costs in front of them, and most households cannot afford to pay more to keep an old machine running than to buy a new one, however virtuous that choice might be.\nThe more promising interventions therefore target the price gap directly. Some governments have experimented with lowering taxes on repair services, or with requiring manufacturers to sell spare parts and publish repair manuals for a set number of years. These right-to-repair rules are often described as consumer-protection measures, but their deeper effect is economic: by making parts available and designs easier to open, they reduce the hours a technician must spend on each job, and so attack the very cost that made repair uncompetitive.\nNone of this means that culture is irrelevant. Habits formed when repair was impractical can persist long after the economics improves, and a generation that has never had an object mended may not think to ask. But culture tends to follow prices more readily than it leads them. A society that wants its citizens to repair more would do better to make repair cheaper than to make them feel guilty.\n\nAccording to the passage, why has repair become relatively more expensive?",
       "options": {
         "A": "Repair productivity has barely changed, while wages must keep pace with an economy in which manufactured goods keep getting cheaper",
-        "B": "Consumers increasingly prefer new models with more features, so they throw away machines that could easily be repaired",
-        "C": "Repair technicians have begun to demand higher wages than factory workers, so the labour in each repair job now costs more than a new appliance",
-        "D": "Long global supply chains have made spare parts for older appliances impossible for repair shops to obtain at any price"
+        "B": "Consumers increasingly prefer new models with more features and throw away machines that could easily be repaired",
+        "C": "Repair technicians now demand higher wages than factory workers, and the labour in a repair job costs more than a new appliance",
+        "D": "Long global supply chains have made spare parts for older appliances hard for repair shops to obtain"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -7490,7 +7490,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a979bfc81d90304a64ea3426d64165edf54e277530338c607b9ca0b9f30430a6"
+      "text_hash": "eac1180b6244f2b6a6b1f28a52ed576f51494dfcf1cbace83372dee78110d359"
     },
     {
       "id": "AS-VR-CV3",
@@ -7525,7 +7525,7 @@
       "question_text": "Passage: For most of the twentieth century, a broken household object presented its owner with a simple calculation. A toaster, a radio or a pair of shoes was expensive relative to wages, while the labour needed to mend it was cheap. Repair shops lined the streets of every town, and the decision to fix rather than replace was so obvious that it hardly felt like a decision at all. Over the past few decades that arithmetic has quietly inverted. Manufacturing has become so efficient, and global supply chains so long, that a new appliance can cost less than an hour of a skilled technician's time. The repair shop has not been defeated by consumer laziness; it has been priced out.\nEconomists recognise this as a version of what is called the 'cost disease'. In sectors where productivity rises quickly, such as manufacturing, prices tend to fall; in sectors where it barely moves, such as hands-on services, wages must still keep pace with the rest of the economy, so prices rise. Repair belongs firmly to the second group. A technician diagnosing a faulty washing machine today works at roughly the same speed as one did fifty years ago, yet must be paid a modern wage. The relative price of fixing things therefore climbs year after year, regardless of anyone's intentions.\nThis framing matters because it changes what a sensible policy response looks like. If throwing things away were merely a cultural failing, the remedy would be exhortation: campaigns urging people to value what they own. But if the problem is mainly one of relative prices, moral appeals will achieve little. People respond to the costs in front of them, and most households cannot afford to pay more to keep an old machine running than to buy a new one, however virtuous that choice might be.\nThe more promising interventions therefore target the price gap directly. Some governments have experimented with lowering taxes on repair services, or with requiring manufacturers to sell spare parts and publish repair manuals for a set number of years. These right-to-repair rules are often described as consumer-protection measures, but their deeper effect is economic: by making parts available and designs easier to open, they reduce the hours a technician must spend on each job, and so attack the very cost that made repair uncompetitive.\nNone of this means that culture is irrelevant. Habits formed when repair was impractical can persist long after the economics improves, and a generation that has never had an object mended may not think to ask. But culture tends to follow prices more readily than it leads them. A society that wants its citizens to repair more would do better to make repair cheaper than to make them feel guilty.\n\nWhich of the following, if true, would most weaken the author's argument?",
       "options": {
         "A": "Some manufacturers have lobbied hard against right-to-repair rules that would force them to sell parts and publish manuals",
-        "B": "New appliances have become steadily cheaper in real terms as factories grew more efficient and supply chains lengthened",
+        "B": "New appliances have become steadily cheaper in real terms as factories grew more efficient",
         "C": "In a region where subsidies made repair clearly cheaper than replacement, repair rates did not rise at all",
         "D": "Repair technicians' real wages have risen steadily over the past fifty years, in line with wages elsewhere in the economy"
       },
@@ -7542,7 +7542,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "e5bdb9c8f53dadd00d4e8f2d9455a51380cf52e28b6b770dca6aa4e57365955e"
+      "text_hash": "871eb58968e999ac0e41443fe994e83f5968740aa2a84360a4a7c6663c3345e5"
     },
     {
       "id": "AS-VR-CV5",
@@ -7553,7 +7553,7 @@
       "question_text": "Passage: Imagine two drivers who leave the same party, each having had a glass of wine too many. Both drive home along similar roads with the same degree of carelessness. On the first driver's route, nothing happens. On the second's, a child runs into the street, and the car cannot stop in time. Most of us judge the second driver far more harshly than the first; the law does too, imposing penalties of an entirely different order. Yet the two drivers did exactly the same thing. The only difference between them lies in something neither controlled: whether a child happened to step off the kerb.\nPhilosophers call this phenomenon moral luck, and the phrase is meant to sound uncomfortable. A widely shared intuition holds that we should be praised or blamed only for what is within our control. The careless drivers controlled how much they drank and whether they chose to drive, but not who crossed their path. If that intuition is right, then the two drivers deserve exactly the same blame, and our harsher verdict on the second is a kind of mistake.\nThe difficulty is that the control principle, applied consistently, threatens to swallow almost everything. We do not control the temperament we are born with, the upbringing that shaped our values, or the circumstances that test them. A person who would have collaborated with a tyrannical regime, had they lived under one, may live a blameless life simply because they were born elsewhere. If we strip away everything that luck has touched, it is not obvious that anything remains to be judged at all.\nSome thinkers have responded by biting the bullet: moral assessment, they say, should attach only to the inner will, to intentions and choices, and outcomes are morally irrelevant. This view has the merit of consistency, but it struggles to explain experiences that seem central to moral life. The second driver will rightly feel something the first does not, a particular kind of regret that is more than mere sadness that a bad thing occurred. To tell him that his feelings rest on a confusion seems not merely unkind but false to what has happened.\nOthers argue that the right response is not to abolish moral luck but to accept it as a feature of our condition. On this view, we are not disembodied wills floating free of the world; we are agents whose actions spill into consequences we cannot fully foresee, and taking responsibility means owning those consequences, including the unlucky ones. The price of this acceptance is that morality becomes less tidy and, in a sense, less fair. But perhaps the demand that morality be perfectly fair was itself a fantasy, born of the hope that we could stand outside the world we act in.\n\nThe example of the two drivers is used mainly to:",
       "options": {
         "A": "show that the penalties the law imposes on drink-driving are far too lenient to deter careless drivers",
-        "B": "argue that the second driver deserves no blame at all, since he could not have stopped the child stepping off the kerb",
+        "B": "argue that the second driver deserves no blame at all for the child he struck at the kerb",
         "C": "illustrate a case in which our judgements of blame seem to depend on something outside the agents' control",
         "D": "demonstrate that a driver's intentions matter more to his blame than the outcomes that his driving happens to produce"
       },
@@ -7570,7 +7570,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "95eddeb1749514c1ad1a85bb27a710efe38246c0543ac24882ac57a73682dc1e"
+      "text_hash": "6218b3b9233caf666d0f23bb868fe52290619610b75285fc9641ac556c105ac0"
     },
     {
       "id": "AS-VR-CV6",
@@ -7580,7 +7580,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Imagine two drivers who leave the same party, each having had a glass of wine too many. Both drive home along similar roads with the same degree of carelessness. On the first driver's route, nothing happens. On the second's, a child runs into the street, and the car cannot stop in time. Most of us judge the second driver far more harshly than the first; the law does too, imposing penalties of an entirely different order. Yet the two drivers did exactly the same thing. The only difference between them lies in something neither controlled: whether a child happened to step off the kerb.\nPhilosophers call this phenomenon moral luck, and the phrase is meant to sound uncomfortable. A widely shared intuition holds that we should be praised or blamed only for what is within our control. The careless drivers controlled how much they drank and whether they chose to drive, but not who crossed their path. If that intuition is right, then the two drivers deserve exactly the same blame, and our harsher verdict on the second is a kind of mistake.\nThe difficulty is that the control principle, applied consistently, threatens to swallow almost everything. We do not control the temperament we are born with, the upbringing that shaped our values, or the circumstances that test them. A person who would have collaborated with a tyrannical regime, had they lived under one, may live a blameless life simply because they were born elsewhere. If we strip away everything that luck has touched, it is not obvious that anything remains to be judged at all.\nSome thinkers have responded by biting the bullet: moral assessment, they say, should attach only to the inner will, to intentions and choices, and outcomes are morally irrelevant. This view has the merit of consistency, but it struggles to explain experiences that seem central to moral life. The second driver will rightly feel something the first does not, a particular kind of regret that is more than mere sadness that a bad thing occurred. To tell him that his feelings rest on a confusion seems not merely unkind but false to what has happened.\nOthers argue that the right response is not to abolish moral luck but to accept it as a feature of our condition. On this view, we are not disembodied wills floating free of the world; we are agents whose actions spill into consequences we cannot fully foresee, and taking responsibility means owning those consequences, including the unlucky ones. The price of this acceptance is that morality becomes less tidy and, in a sense, less fair. But perhaps the demand that morality be perfectly fair was itself a fantasy, born of the hope that we could stand outside the world we act in.\n\nAccording to the passage, the main difficulty with applying the control principle consistently is that it:",
       "options": {
-        "A": "cannot account for the intentions of agents, which lie beyond what any person is able to control",
+        "A": "does not account for the intentions of agents, which lie outside what a person can control",
         "B": "would leave little or nothing open to moral judgement, since so much that shapes us is beyond our control",
         "C": "would make the law too harsh on careless drivers, which the author identifies as the principle's chief practical cost",
         "D": "conflicts with the way courts assign penalties, which the author treats as the true standard of moral blame"
@@ -7598,7 +7598,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4a92b2c7e64946e7e45fd6e64a8a4289c801d770e00c882831012f468a0ec41e"
+      "text_hash": "c370e51a67e7711ab57add29779ec3e15cafb35fb67eb2f4e38fa945ca987aa0"
     },
     {
       "id": "AS-VR-CV7",
@@ -7610,7 +7610,7 @@
       "options": {
         "A": "acknowledging its consistency while doubting that it fits our moral experience",
         "B": "wholehearted endorsement of it as the only consistent answer to the problem of moral luck",
-        "C": "strict neutrality, setting out the view's claims without offering any evaluation of them",
+        "C": "strict neutrality, setting out the view's claims without evaluating them",
         "D": "dismissive contempt for it as a confused view that no serious philosopher could defend"
       },
       "correct_answer": "A",
@@ -7626,7 +7626,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "bb0a3f4524df7b2c76f2a9531c2dfe9c78aba1ba3112736bd9df18fb129c9e70"
+      "text_hash": "313d28777fa2f0cb794bda919b4d35beb6bcb0c011bec4be27a1d61ce4b8671d"
     },
     {
       "id": "AS-VR-CV8",
@@ -7662,8 +7662,8 @@
       "options": {
         "A": "outdated laboratory equipment that produced unreliable measurements in many of the original experiments",
         "B": "publication incentives and many small analytical choices that can make chance patterns look like real findings",
-        "C": "widespread deliberate fabrication of data by researchers who knowingly invented results to advance their careers",
-        "D": "journals refusing to publish psychology research at all, which pushed researchers into economics and biology"
+        "C": "widespread deliberate fabrication of data by researchers who invented results to advance their careers",
+        "D": "journals refusing to publish psychology research, which pushed researchers into economics and biology"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -7678,7 +7678,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4055b81a4b085b5528034f3b7e6d9a93afaaa4e9f9c800c6ddfb552912bbac6b"
+      "text_hash": "390f8c262342fa02d94bcece1fab4b28ccd6dc1cf4670779f94f2fdc8f35621d"
     },
     {
       "id": "AS-VR-CV10",
@@ -7688,9 +7688,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: In the early 2010s, researchers in several fields began to confront an awkward possibility: that a substantial share of published findings might not hold up if the studies were simply run again. Large collaborative efforts set out to repeat well-known experiments in psychology, and later in economics and cancer biology, following the original methods as closely as possible. The results were sobering. In several of these projects, fewer than half of the repeated studies produced effects as strong as the originals, and some effects vanished altogether. The episode came to be known as the replication crisis.\nIt would be easy to read this as a story of fraud, but deliberate fabrication explains only a small part of it. The deeper causes are structural. Journals have long preferred to publish striking, positive results over null findings, and careers depend on publications. Under these pressures, researchers face many small decisions that seem individually harmless: which outliers to exclude, which of several measures to report, when to stop collecting data. Each choice can nudge a result across the conventional threshold of statistical significance. Taken together, such choices can make chance patterns look like real discoveries, even when no one intends to deceive.\nThe statistical threshold itself has come in for criticism. A result is conventionally called significant if, assuming there were no real effect, data at least as extreme would arise less than five per cent of the time. This is often misread as meaning that there is only a five per cent chance the finding is false. In reality, the probability that a significant result reflects a true effect depends heavily on how plausible the hypothesis was to begin with and on how much statistical power the study had. When many long-shot hypotheses are tested in small samples, a large fraction of the significant results can be false alarms.\nReformers have proposed a range of remedies. One of the most influential is preregistration, in which researchers publicly record their hypotheses and analysis plans before collecting data, so that later choices cannot be shaped by the results. Another is the registered report, a format in which a journal agrees to publish a study on the strength of its design, before the results are known, removing the incentive to produce a striking outcome. Larger samples, shared data and routine replication have also gained ground.\nSome critics worry that these reforms may stifle exploratory research, the open-ended poking around that often precedes genuine breakthroughs. The reformers' usual reply is that exploration is welcome, provided it is labelled as such. The aim is not to forbid researchers from following hunches, but to stop hunches confirmed after the fact from being presented as predictions made in advance.\n\nWhich of the following statements about statistical significance is consistent with the passage?",
       "options": {
-        "A": "Significance thresholds played no part in the replication crisis, which the passage traces almost entirely to deliberate fraud by a few researchers",
-        "B": "A significant result means there is at most a five per cent chance that the finding is false, whatever the study's design",
-        "C": "Testing many long-shot hypotheses in small samples makes false alarms rarer, because each significant result is harder to obtain",
+        "A": "Significance thresholds played no part in the replication crisis, which the passage traces mainly to fraud by a few researchers",
+        "B": "A significant result means there is at most a five per cent chance that the finding is false",
+        "C": "Testing many long-shot hypotheses in small samples makes false alarms rarer than testing a few plausible ones",
         "D": "Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power"
       },
       "correct_answer": "D",
@@ -7706,7 +7706,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a06ec89ecf7f8e47b9ac9079cc0663a4a787eb91dd06465d680bf79326e9d0b6"
+      "text_hash": "94026344dca5dc0f7168a4ba3a790aea5aa44016233cab3e5b66fba7e72f31bb"
     },
     {
       "id": "AS-VR-CV11",
@@ -7741,8 +7741,8 @@
       "question_text": "Passage: In the early 2010s, researchers in several fields began to confront an awkward possibility: that a substantial share of published findings might not hold up if the studies were simply run again. Large collaborative efforts set out to repeat well-known experiments in psychology, and later in economics and cancer biology, following the original methods as closely as possible. The results were sobering. In several of these projects, fewer than half of the repeated studies produced effects as strong as the originals, and some effects vanished altogether. The episode came to be known as the replication crisis.\nIt would be easy to read this as a story of fraud, but deliberate fabrication explains only a small part of it. The deeper causes are structural. Journals have long preferred to publish striking, positive results over null findings, and careers depend on publications. Under these pressures, researchers face many small decisions that seem individually harmless: which outliers to exclude, which of several measures to report, when to stop collecting data. Each choice can nudge a result across the conventional threshold of statistical significance. Taken together, such choices can make chance patterns look like real discoveries, even when no one intends to deceive.\nThe statistical threshold itself has come in for criticism. A result is conventionally called significant if, assuming there were no real effect, data at least as extreme would arise less than five per cent of the time. This is often misread as meaning that there is only a five per cent chance the finding is false. In reality, the probability that a significant result reflects a true effect depends heavily on how plausible the hypothesis was to begin with and on how much statistical power the study had. When many long-shot hypotheses are tested in small samples, a large fraction of the significant results can be false alarms.\nReformers have proposed a range of remedies. One of the most influential is preregistration, in which researchers publicly record their hypotheses and analysis plans before collecting data, so that later choices cannot be shaped by the results. Another is the registered report, a format in which a journal agrees to publish a study on the strength of its design, before the results are known, removing the incentive to produce a striking outcome. Larger samples, shared data and routine replication have also gained ground.\nSome critics worry that these reforms may stifle exploratory research, the open-ended poking around that often precedes genuine breakthroughs. The reformers' usual reply is that exploration is welcome, provided it is labelled as such. The aim is not to forbid researchers from following hunches, but to stop hunches confirmed after the fact from being presented as predictions made in advance.\n\nThe reformers' reply in the final paragraph implies that:",
       "options": {
         "A": "critics have misunderstood the statistics behind preregistration and the five per cent significance threshold",
-        "B": "exploratory research should be discouraged, because open-ended poking around rarely produces reliable findings",
-        "C": "hunches rarely lead to genuine breakthroughs, so researchers should test only hypotheses fixed in advance",
+        "B": "open-ended exploratory research rarely produces reliable findings and should be discouraged",
+        "C": "hunches rarely lead to genuine breakthroughs in science, which advances mainly through pre-registered tests",
         "D": "the problem is not exploration itself but presenting after-the-fact findings as if they had been predicted"
       },
       "correct_answer": "D",
@@ -7758,7 +7758,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "9005dd2b4b462b68088342513555497dd16728bb6399d8e366275b66619efbf6"
+      "text_hash": "426741e2bb49e3b27aa2846716f17c90203b692e47175090957b16925be66a64"
     },
     {
       "id": "AS-VR-CV13",
@@ -7768,9 +7768,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: There is an old quip that poetry is what gets lost in translation. Like most quips, it contains a truth wrapped in an exaggeration. A poem is not simply a set of statements that could be restated in other words; it is a particular arrangement of sounds, rhythms and associations that belong to one language and no other. When a line in Urdu or Tamil depends on a word that means two things at once, or on a rhyme that exists only in that tongue, the translator faces a choice in which something must be given up.\nTranslators have broadly divided into two camps over how to make that sacrifice. The first holds that fidelity to meaning comes first: the translator's task is to carry across what the poem says, as precisely as possible, even if the result reads stiffly. The second argues that a poem which no longer works as a poem has not been translated at all, only paraphrased. For this camp, the translator must be willing to invent, to substitute a new rhyme or image that produces in the reader something like the effect the original produced in its first audience.\nEach position has its characteristic failure. Strict fidelity can yield texts that are accurate in every particular and lifeless as a whole, like a pressed flower that preserves the shape of a bloom but none of its scent. Free recreation, on the other hand, risks replacing the original poet with the translator, so that readers praise a voice that was never really there. Some celebrated translations are admired precisely as poems in their own right, which is both a tribute to the translator and a quiet admission of distance from the source.\nA third approach refuses to choose. Some translators publish the original alongside a literal version and a freer rendering, inviting readers to triangulate between them. Others add notes explaining the puns and allusions that could not survive the crossing. These methods ask more of the reader, but they treat the loss honestly rather than disguising it.\nPerhaps the most useful way to see the problem is to abandon the idea that a translation could ever be a replacement for the original. A translation is better understood as a reading: one person's careful, partial and inevitably personal account of what a poem is and does. Seen this way, the existence of many competing translations is not a sign that the task has failed, but evidence of the poem's richness. Each version catches a different facet, and no single version, however skilled, can catch them all.\n\nThe author's central claim is that:",
       "options": {
-        "A": "poetry cannot be translated in any meaningful sense, since every translation inevitably loses the sounds, rhythms and associations of the original language",
-        "B": "translators should always add explanatory notes, so that readers can recover the puns and allusions lost in the crossing",
-        "C": "literal translations are always preferable to free ones, because fidelity to meaning matters more than a poem's effect on its readers",
+        "A": "no translation can carry over the sounds, rhythms and associations that make up the meaning of a poem in its original language",
+        "B": "translators should add explanatory notes to help readers recover the puns and allusions lost in the crossing",
+        "C": "literal translations serve readers better than free ones by keeping fidelity to the poem's meaning over its effect",
         "D": "a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure"
       },
       "correct_answer": "D",
@@ -7786,7 +7786,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "143aefe4a5b4a93d491067852f5ee2e68d5b02e9d29c5abbe031380c2e9acd59"
+      "text_hash": "017724d67c1c508fa14ca60bb518fe62265df3d55cc9f5ff2c62361f051ef0c5"
     },
     {
       "id": "AS-VR-CV14",
@@ -7964,7 +7964,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Forests move, but slowly. After the last glaciation, many tree species in the northern temperate zone expanded their ranges by a few hundred metres a year, carried by birds, rodents and wind. The climate now projected for this century is expected to shift suitable conditions far faster than that, and a growing number of foresters argue that trees will need help. Their proposal, usually called assisted migration, is to plant seed from warmer, lower or more southerly populations in places where the climate is expected to resemble those origins within a few decades.\nThe case in favour is straightforward. A tree planted today may live for a century or more, so it must be suited not to the present climate of its site but to the climates it will meet over its life. Seed collected locally is adapted to a past that will not return. Planting it is, on this view, the riskier choice, though it looks like caution.\nCritics raise two kinds of objection. The first concerns forecasting. Climate models agree on broad trends but differ on regional rainfall, the frequency of late frosts and the timing of droughts, and it is precisely these details that decide whether a seedling survives. A population moved to match a forecast average may be killed by an extreme the forecast smoothed away. The second objection concerns what travels with the seed. Fungi, insects and microbial partners do not always come along, and those that do may meet local relatives with which they have never coexisted.\nProponents reply that the first objection argues for diversity rather than inaction: plant a mixture of origins, so that whatever climate arrives, some fraction is suited to it. This answer is attractive but it quietly changes the goal. A mixed planting is no longer an attempt to put the right tree in the right place; it is a hedge against not knowing which tree is right. That may well be wise, but it means accepting a lower expected growth in exchange for a lower risk of total loss, and it makes the forest an insurance portfolio as much as an ecosystem.\nThe forecasting objection also has a practical edge that is rarely spelled out. Seed moved several hundred kilometres to suit a warmer future must survive the present climate first, including the hard winters that a warming trend does not abolish. A sapling chosen for the conditions of 2080 may be killed by a frost in 2030, long before the climate it was selected for arrives. Foresters thus face a choice between material suited to the start of a tree's life and material suited to its end, and no single origin is likely to be well suited to both.\nThe second objection is harder to answer, because its costs, if they arrive, are not confined to the plantation. A forester can choose to accept risk for her own stand; she cannot easily make that choice on behalf of the surrounding woodland.\n\nAccording to the passage, proponents consider planting locally collected seed risky because:",
       "options": {
-        "A": "local populations grow more slowly than southern ones and so would yield less timber over the trees' long lives",
+        "A": "local populations grow more slowly than southern ones and would yield less timber",
         "B": "such seed is adapted to climatic conditions that will not persist over the tree's life",
         "C": "local seed is often contaminated with fungi and insects that could spread into the surrounding woodland",
         "D": "climate models are unreliable about the regional rainfall, frosts and droughts that decide a seedling's survival"
@@ -7982,7 +7982,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8389e05977b28235e659abb5b3fb569f628da1ef89c109456916344175da44a4"
+      "text_hash": "df1cdc5e9793925ab53bb3ae8247261456bab72532cc668d8ca98bd103bc99e3"
     },
     {
       "id": "AS-VR-M1-06",
@@ -7994,7 +7994,7 @@
       "options": {
         "A": "diversity in plantings increases the expected growth of a forest compared with planting a single well-chosen origin",
         "B": "mixed plantings are a form of deception by which foresters hide their uncertainty from the public",
-        "C": "the reply is unsound and should be rejected, since mixed plantings leave forests more exposed to total loss",
+        "C": "mixed plantings leave forests more exposed to total loss, which makes the reply unsound",
         "D": "the reply concedes that the precise best match of tree to site cannot be known in advance"
       },
       "correct_answer": "D",
@@ -8010,7 +8010,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c6624dc15a3020d84056fb055feee2cdc34a750c93de82565ee9eb480ec2d3d1"
+      "text_hash": "890fb1346417ee348d717885f8fe932986f9cd30fcb6508c7c40853a4d5fd311"
     },
     {
       "id": "AS-VR-M1-07",
@@ -8023,7 +8023,7 @@
         "A": "A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious",
         "B": "A forestry policy is described, and its benefits are then listed in order of importance with the most decisive last",
         "C": "A theory of tree migration is introduced and then refuted by experimental evidence from plantations of moved seed",
-        "D": "Two historical periods, the last glaciation and the present century, are compared to predict how fast forests will move"
+        "D": "Two historical periods, the last glaciation and the present century, are compared to predict forest movement"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -8038,7 +8038,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4b47519549b9c7b2afc7402489a7266c4ab8bcddc9f32b1bae8f679cdb1618fb"
+      "text_hash": "5578ec7ed1a5595aa569d5a2dcd7af40dc3322fd41ca86cfff89181debdc857b"
     },
     {
       "id": "AS-VR-M1-08",
@@ -8072,10 +8072,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: When a restorer cleans a painted ceiling, the public usually expects to be shown something lost: colours brighter than anyone living has seen, figures sharper than the photographs in guidebooks. The unveiling is staged as a recovery. But the restorer's actual decisions are less like recovery and more like editing, because the layer removed is not simply dirt. It contains soot and varnish, certainly, but also the retouchings of earlier restorers, glazes the artist may have added late, and the slow chemical changes of the paint itself.\nSome restorers adopt the rule of removing everything that was not applied by the original hand. The rule sounds objective, yet it requires a judgement about what the original hand applied, and that judgement often rests on the very technical analysis whose interpretation is in dispute. A thin brown layer may be a later varnish or a finishing glaze; the instruments can tell us its composition, not its intention.\nOthers argue for preserving patina, the accumulated surface of age, on the grounds that the work we inherit is a historical object and not merely an artist's plan. On this view a ceiling darkened by three centuries of candles tells the truth about its life, and a cleaned ceiling tells a pleasing story about its birth. This position has its own difficulty. Patina is not neutral either; it can obscure details the artist plainly meant to be seen and can create effects of mood that viewers then attribute to the painter.\nThe difficulty is sharpened by the fact that restorers' own materials age. Retouchings made in one generation to fill losses were often chosen to match the painting as it then appeared, darkened and yellowed; when a later team removes the grime, those retouchings stand out as dull patches and must themselves be removed or redone. Several celebrated campaigns of the last century are now being partly reversed by restorers who regard them as heavy-handed, and it would be naive to suppose that present work will escape the same fate. A cleaning is therefore not a final act but an episode in a sequence, and each episode removes material that later restorers can no longer consult.\nThis has led some institutions to adopt a principle of reversibility: nothing should be added that cannot later be taken away. The principle is sensible for additions but says nothing about removal, which is the more consequential part of any cleaning. Varnish once dissolved, or a glaze mistaken for dirt, cannot be put back. The decisive question in restoration is therefore rarely what to apply, and almost always what to take away, and on that question the available rules give less guidance than their confident language suggests.\nWhat neither rule escapes is that every cleaning produces a new object that has never existed before: not the painting as first seen, which cannot be recovered, nor the painting as last seen, which has been altered. The honest course may be to stop presenting restorations as revelations. A restorer who publishes what was removed, why, and on what evidence turns the unveiling from a claim of truth into an argument that others can examine.\n\nThe passage is primarily concerned with arguing that:",
       "options": {
-        "A": "patina should always be preserved, because the darkened surface tells the truth about a painting's life",
+        "A": "the darkened patina of age is the truest record of a painting's life and should be preserved",
         "B": "restoration involves interpretive choices and should be presented as argument rather than revelation",
-        "C": "restorers should never clean old paintings, since every cleaning destroys material that later restorers can no longer consult",
-        "D": "the instruments used in restoration are unreliable, so the composition of each layer cannot be known"
+        "C": "restorers should never clean old paintings, whose removed layers are lost to later restorers for good",
+        "D": "the instruments used in restoration are too unreliable to identify the composition of each layer"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -8090,7 +8090,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f20800f7e2294b3bfc36783f2b8b3ab69071d09ec1593e1e528a241bbe821c60"
+      "text_hash": "7e29ed8e8fe8fc7189695aac57164210adf07493cf4767fc45376aa27246b02c"
     },
     {
       "id": "AS-VR-M1-10",
@@ -8124,10 +8124,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: When a restorer cleans a painted ceiling, the public usually expects to be shown something lost: colours brighter than anyone living has seen, figures sharper than the photographs in guidebooks. The unveiling is staged as a recovery. But the restorer's actual decisions are less like recovery and more like editing, because the layer removed is not simply dirt. It contains soot and varnish, certainly, but also the retouchings of earlier restorers, glazes the artist may have added late, and the slow chemical changes of the paint itself.\nSome restorers adopt the rule of removing everything that was not applied by the original hand. The rule sounds objective, yet it requires a judgement about what the original hand applied, and that judgement often rests on the very technical analysis whose interpretation is in dispute. A thin brown layer may be a later varnish or a finishing glaze; the instruments can tell us its composition, not its intention.\nOthers argue for preserving patina, the accumulated surface of age, on the grounds that the work we inherit is a historical object and not merely an artist's plan. On this view a ceiling darkened by three centuries of candles tells the truth about its life, and a cleaned ceiling tells a pleasing story about its birth. This position has its own difficulty. Patina is not neutral either; it can obscure details the artist plainly meant to be seen and can create effects of mood that viewers then attribute to the painter.\nThe difficulty is sharpened by the fact that restorers' own materials age. Retouchings made in one generation to fill losses were often chosen to match the painting as it then appeared, darkened and yellowed; when a later team removes the grime, those retouchings stand out as dull patches and must themselves be removed or redone. Several celebrated campaigns of the last century are now being partly reversed by restorers who regard them as heavy-handed, and it would be naive to suppose that present work will escape the same fate. A cleaning is therefore not a final act but an episode in a sequence, and each episode removes material that later restorers can no longer consult.\nThis has led some institutions to adopt a principle of reversibility: nothing should be added that cannot later be taken away. The principle is sensible for additions but says nothing about removal, which is the more consequential part of any cleaning. Varnish once dissolved, or a glaze mistaken for dirt, cannot be put back. The decisive question in restoration is therefore rarely what to apply, and almost always what to take away, and on that question the available rules give less guidance than their confident language suggests.\nWhat neither rule escapes is that every cleaning produces a new object that has never existed before: not the painting as first seen, which cannot be recovered, nor the painting as last seen, which has been altered. The honest course may be to stop presenting restorations as revelations. A restorer who publishes what was removed, why, and on what evidence turns the unveiling from a claim of truth into an argument that others can examine.\n\nThe author's objection to the patina position is that:",
       "options": {
-        "A": "patina is impossible to measure, so restorers cannot tell how much of the surface is the work of age",
-        "B": "patina makes ceilings too dark for modern visitors, who expect the bright colours shown at an unveiling",
+        "A": "patina is too hard to measure for restorers to tell how much of the surface is the work of age",
+        "B": "patina makes ceilings too dark for modern visitors used to bright colours",
         "C": "patina may itself distort the work, so preserving it is also a choice with consequences",
-        "D": "patina has no historical value, since a ceiling darkened by candles tells us nothing about the painting's life"
+        "D": "a ceiling darkened by candle smoke carries no historical information about the painting's life"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -8142,7 +8142,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c9879920f13e9941c471004cf268c9b4b1928ef414e18d0d882957db30cd5180"
+      "text_hash": "aef841f93d30daa3588500fab7d33dfcd2e577134bbb40f948a3f11a53318094"
     },
     {
       "id": "AS-VR-M1-12",
@@ -8248,8 +8248,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: It is often said that regret is irrational: the past cannot be changed, so suffering over it wastes energy that could be spent on the future. The advice has the appeal of good sense, and in its practical form, do not dwell, it is often sound. As a claim about what regret is, however, it misdescribes the emotion. Regret is not primarily an attempt to change the past. It is a judgement, felt rather than stated, that one's past choice was worse than an available alternative, by the lights of values one still holds.\nRead this way, regret carries information. If I regret a harsh word to a friend, my regret tells me, and can tell others, that I still value the friendship and accept that I fell short of a standard I endorse. The absence of regret in such a case would be the more troubling sign. A person who felt nothing would either not hold the value or not see that he had violated it. The emotion is thus not irrational but answerable to reasons: it can be appropriate or inappropriate, proportionate or excessive, as a belief can be true or false.\nIt helps to distinguish regret from two states it is often confused with. Disappointment concerns outcomes that were not in our control: I can be disappointed by the weather or by a friend's decision, but I cannot strictly regret either. Remorse, at the other extreme, concerns wrongs done to others and carries a demand for repair. Regret occupies the ground between them. It concerns choices that were ours, measured against standards we hold, whether or not anyone else was harmed. A person may regret wasting a talent without having wronged anyone, and that regret is no less a judgement for being private.\nSeen in this light, the practical advice not to dwell is advice about the management of a judgement, not a refutation of it. One may decide that a regret has done its work, that its lesson has been absorbed and that further attention to it would be self-indulgent, without concluding that the regret was mistaken in the first place.\nThis has an awkward consequence. If regret is a judgement relative to values, then a change of values can change what it is rational to regret, without any new facts about the past. Someone who once regretted leaving a secure job for an uncertain art may, years later and with different priorities, find the regret dissolving, not because she has learned anything new about the job, but because she now weighs security differently. The past act is unchanged; its standing in her life is not.\nSome find this troubling, as though it made the meaning of our histories hostage to our moods. But values are not moods. They are relatively stable commitments that we revise slowly and, when we are careful, for reasons. That our assessment of the past should shift when such commitments shift is no more scandalous than that a historian's judgement of an era should change when she comes to care about questions her predecessors ignored. What would be irrational is regret that tracked no value at all, or a value one has openly abandoned.\n\nThe analogy with the historian in the last paragraph is used to suggest that:",
       "options": {
-        "A": "historians are as unreliable as individuals in judging the past, since both change their minds with their moods",
-        "B": "the facts of the past are constantly changing, so every judgement about them must eventually be revised",
+        "A": "historians are as unreliable as individuals in judging the past, changing their minds with their moods",
+        "B": "the facts of the past keep changing, and judgements about them have to be revised as they do",
         "C": "personal histories should be written by professional historians, who judge the past more carefully than individuals do",
         "D": "reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement"
       },
@@ -8266,7 +8266,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "c4730755a80d4282f20f35fb07c15e7ea6ba27ec881ac33b8b94201d1bab2bd3"
+      "text_hash": "7fa0a150640ca7b24174874b8f5a66e8f218e8c42e75970fe6c487e39b806cda"
     },
     {
       "id": "AS-VR-M2-01",
@@ -8324,7 +8324,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Requests to return objects held in museums are often presented as a contest between two simple positions. On one side stand the claimants, who say the objects were taken under conditions that no one would now accept; on the other stand the museums, which are said to cling to their collections out of pride or commercial interest. The real obstacles are usually less dramatic and more stubborn.\nThe first is documentary. A museum may hold an object for a century without knowing exactly how it was acquired. Records were kept for insurance and display, not for the questions now being asked of them, and a single line in a ledger — \"purchased from a dealer, 1911\" — can hide anything from an honest sale to the resale of looted goods. Establishing what happened requires research that is slow, expensive and frequently inconclusive.\nThe second obstacle is legal. In many countries, objects in national museums belong to the state and may be removed from the collection only by an act of the legislature. Curators who are personally persuaded that an object should go home may be forbidden from sending it. Critics who treat every delay as evidence of bad faith misread this situation; the people they are addressing often lack the power to say yes.\nThe third obstacle is the most awkward to state openly. A claim implies a claimant, and it is not always clear who that is. A carving made by a community that later split, moved or was absorbed into a modern state may be sought by more than one party, each with a plausible connection to it. A museum that returns the object to one of them may find that it has taken sides in a dispute it barely understands.\nEach obstacle also interacts with the others. Uncertain records make legislators reluctant to act, since a law authorising a return must name what is being returned and why; and the existence of several plausible claimants gives legislators a respectable reason to wait until the claimants agree among themselves, which they may never do. A museum that wishes to move quickly may therefore find itself waiting on a parliament that is waiting on a dispute it has no power to resolve.\nSome institutions have tried to escape this circle by separating the question of ownership from the question of custody. An object may be legally transferred while remaining on loan to the museum that held it, or physically returned while title remains unresolved. Such arrangements are untidy and satisfy neither side completely, but they allow something to happen while the slower questions are worked out.\nNone of this means that museums should be left to proceed at their own pace. Documentary uncertainty can be used as an excuse for indefinite delay, and legal restrictions are themselves choices that legislatures can revisit. But a debate that treats repatriation as a test of moral courage alone will keep producing frustration, because it directs its pressure at the wrong people and ignores the questions that actually take time to answer.\n\nWhich of the following, if true, would most weaken the author's claim about where critics direct their pressure?",
       "options": {
-        "A": "Most national museums kept their acquisition records only for insurance and display, not to establish provenance.",
+        "A": "Most national museums kept their acquisition records for insurance and display rather than to establish provenance.",
         "B": "In several countries, museum directors can deaccession objects on their own authority but routinely decline to.",
         "C": "Many repatriation claims are made by more than one community, each with a plausible connection to the object.",
         "D": "Research into an object's provenance often takes several years and frequently ends without a clear answer."
@@ -8342,7 +8342,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "21bf764c0128fbd227a8cbb674088fcf572b1204e147675decce8988485203fb"
+      "text_hash": "c55f177babc10e22f3a8ff5fb9742e5e4895f85263b2ce13a4522e5047da7660"
     },
     {
       "id": "AS-VR-M2-04",
@@ -8352,7 +8352,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Requests to return objects held in museums are often presented as a contest between two simple positions. On one side stand the claimants, who say the objects were taken under conditions that no one would now accept; on the other stand the museums, which are said to cling to their collections out of pride or commercial interest. The real obstacles are usually less dramatic and more stubborn.\nThe first is documentary. A museum may hold an object for a century without knowing exactly how it was acquired. Records were kept for insurance and display, not for the questions now being asked of them, and a single line in a ledger — \"purchased from a dealer, 1911\" — can hide anything from an honest sale to the resale of looted goods. Establishing what happened requires research that is slow, expensive and frequently inconclusive.\nThe second obstacle is legal. In many countries, objects in national museums belong to the state and may be removed from the collection only by an act of the legislature. Curators who are personally persuaded that an object should go home may be forbidden from sending it. Critics who treat every delay as evidence of bad faith misread this situation; the people they are addressing often lack the power to say yes.\nThe third obstacle is the most awkward to state openly. A claim implies a claimant, and it is not always clear who that is. A carving made by a community that later split, moved or was absorbed into a modern state may be sought by more than one party, each with a plausible connection to it. A museum that returns the object to one of them may find that it has taken sides in a dispute it barely understands.\nEach obstacle also interacts with the others. Uncertain records make legislators reluctant to act, since a law authorising a return must name what is being returned and why; and the existence of several plausible claimants gives legislators a respectable reason to wait until the claimants agree among themselves, which they may never do. A museum that wishes to move quickly may therefore find itself waiting on a parliament that is waiting on a dispute it has no power to resolve.\nSome institutions have tried to escape this circle by separating the question of ownership from the question of custody. An object may be legally transferred while remaining on loan to the museum that held it, or physically returned while title remains unresolved. Such arrangements are untidy and satisfy neither side completely, but they allow something to happen while the slower questions are worked out.\nNone of this means that museums should be left to proceed at their own pace. Documentary uncertainty can be used as an excuse for indefinite delay, and legal restrictions are themselves choices that legislatures can revisit. But a debate that treats repatriation as a test of moral courage alone will keep producing frustration, because it directs its pressure at the wrong people and ignores the questions that actually take time to answer.\n\nThe author's attitude towards the critics of museums is best described as:",
       "options": {
-        "A": "dismissive, regarding their demands for the return of objects as largely unjustified",
+        "A": "dismissive, regarding their demands for return as largely unjustified",
         "B": "wholly supportive of their methods as well as of their aim of seeing objects returned home",
         "C": "indifferent to the outcome of the debate, treating repatriation as a matter for legislatures alone",
         "D": "sympathetic to their goal but critical of how they frame and target the issue"
@@ -8370,7 +8370,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "5cff1818f3e1a78e6dbf9ee95f084896eed6994e66ef12ac434df3a18d44c98d"
+      "text_hash": "e36132bc4cc59e096b2792b623c9577729d7d2ceaca800e60320cebf1a8fff7a"
     },
     {
       "id": "AS-VR-M2-05",
@@ -8404,7 +8404,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: A well that has served a village for generations can fail within a few dry years, and the usual explanation is that the rains stopped. Often the rains have merely become less regular, and the failure has more to do with what happened decades earlier. Groundwater responds to change slowly. Water that falls on a hillside today may take years or centuries to reach the aquifer that a distant pump draws upon, so the level in a well is a kind of delayed record of past rainfall and past use.\nThis delay creates a peculiar problem for those who manage water. When pumping begins in a region, the water table may barely move for years, because the aquifer is drawing on stored water that took a long time to accumulate. Officials who watch the level conclude, reasonably enough, that extraction is sustainable. By the time the decline becomes visible, the volume being withdrawn has usually grown, more wells have been sunk, and livelihoods depend on them. Reducing extraction then means imposing a loss on people who were never warned.\nThe same delay works in the other direction. A region that cuts its pumping may see no recovery for years, and the patience required to persist with an unpopular policy that shows no results is rarely available to elected officials. Recharge schemes that slow runoff and let water seep into the ground face the same handicap: their benefits arrive after the people who paid for them have stopped paying attention.\nThe difficulty is compounded by the way groundwater is commonly held. In many places the water beneath a farm is treated as belonging to whoever sinks a well on it, so that each farmer's pumping lowers the water available to every neighbour without any record of who took what. Deeper and more powerful pumps allow the better-capitalised farmers to follow the falling water down, while their neighbours' shallow wells run dry first. The early signs of depletion therefore appear as the misfortune of particular households, attributed to bad luck or poor equipment, rather than as a regional fact that calls for a regional response. By the time the pattern is recognised, the farmers who could afford to dig deeper have every reason to resist limits that would fall on the water only they can still reach.\nHydrologists have tools to estimate these lags, but the estimates are uncertain, and uncertainty tends to be resolved in favour of present use. A projection that the aquifer might fail in twenty years or might last for sixty is read as permission to continue. What is lacking is less information than an institution capable of acting on information whose consequences will fall on a later generation of users. Some regions have experimented with assigning each user a share of the aquifer's estimated safe yield, so that restraint is not a gift to one's neighbours but a protection of one's own entitlement. The results are mixed, but the approach at least aligns the time horizon of the individual with that of the resource.\n\nIt can be inferred that the author regards the \"share of the aquifer's estimated safe yield\" approach as valuable mainly because it:",
       "options": {
-        "A": "allows elected officials to avoid imposing unpopular limits on the farmers who pump most",
+        "A": "lets elected officials avoid imposing unpopular limits on the farmers who pump most",
         "B": "gives individual users a reason to conserve that serves their own long-term interest",
         "C": "removes the need for hydrologists' uncertain estimates of how long the aquifer will last",
         "D": "guarantees that the aquifer will not be depleted, however uncertain the estimates turn out to be"
@@ -8422,7 +8422,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "536f059bedd31aec62b3539d85a718dbf68914259abc57b5006927e2fddacb12"
+      "text_hash": "a43b50d6a40faefb4bfc80fadfb9c2d7bfd763a2751d1cf73a73e304a55fabc8"
     },
     {
       "id": "AS-VR-M2-07",
@@ -8433,7 +8433,7 @@
       "question_text": "Passage: A well that has served a village for generations can fail within a few dry years, and the usual explanation is that the rains stopped. Often the rains have merely become less regular, and the failure has more to do with what happened decades earlier. Groundwater responds to change slowly. Water that falls on a hillside today may take years or centuries to reach the aquifer that a distant pump draws upon, so the level in a well is a kind of delayed record of past rainfall and past use.\nThis delay creates a peculiar problem for those who manage water. When pumping begins in a region, the water table may barely move for years, because the aquifer is drawing on stored water that took a long time to accumulate. Officials who watch the level conclude, reasonably enough, that extraction is sustainable. By the time the decline becomes visible, the volume being withdrawn has usually grown, more wells have been sunk, and livelihoods depend on them. Reducing extraction then means imposing a loss on people who were never warned.\nThe same delay works in the other direction. A region that cuts its pumping may see no recovery for years, and the patience required to persist with an unpopular policy that shows no results is rarely available to elected officials. Recharge schemes that slow runoff and let water seep into the ground face the same handicap: their benefits arrive after the people who paid for them have stopped paying attention.\nThe difficulty is compounded by the way groundwater is commonly held. In many places the water beneath a farm is treated as belonging to whoever sinks a well on it, so that each farmer's pumping lowers the water available to every neighbour without any record of who took what. Deeper and more powerful pumps allow the better-capitalised farmers to follow the falling water down, while their neighbours' shallow wells run dry first. The early signs of depletion therefore appear as the misfortune of particular households, attributed to bad luck or poor equipment, rather than as a regional fact that calls for a regional response. By the time the pattern is recognised, the farmers who could afford to dig deeper have every reason to resist limits that would fall on the water only they can still reach.\nHydrologists have tools to estimate these lags, but the estimates are uncertain, and uncertainty tends to be resolved in favour of present use. A projection that the aquifer might fail in twenty years or might last for sixty is read as permission to continue. What is lacking is less information than an institution capable of acting on information whose consequences will fall on a later generation of users. Some regions have experimented with assigning each user a share of the aquifer's estimated safe yield, so that restraint is not a gift to one's neighbours but a protection of one's own entitlement. The results are mixed, but the approach at least aligns the time horizon of the individual with that of the resource.\n\nThe third paragraph serves to:",
       "options": {
         "A": "recommend that elected officials be replaced by hydrologists who are able to wait for results",
-        "B": "argue that recharge schemes are ineffective, since the water they capture never reaches the aquifer",
+        "B": "argue that recharge schemes fail to return captured water to the aquifer",
         "C": "show that the time lag also undermines efforts at recovery, not only the detection of overuse",
         "D": "introduce a new cause of well failure, namely runoff that no longer seeps into the ground"
       },
@@ -8450,7 +8450,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "bb937b56181325ac9c3dc5be287a6826c8f893a035740e9e95e7c67a570cc966"
+      "text_hash": "5a5bed1d9248c9df3be61f8410bd63306fea8211afddf93b3d3e5784bdecc992"
     },
     {
       "id": "AS-VR-M2-08",
@@ -8484,8 +8484,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: It has become a commonplace that some words cannot be translated. Lists circulate of terms from various languages — a word for the particular light of late afternoon, another for the sadness of a place one has left — offered as proof that each language carves the world in its own way. The lists are charming, but the conclusion drawn from them is weaker than it looks.\nThat a language has a single word for something does not show that speakers of other languages cannot think it. The very lists that celebrate untranslatable words translate them, usually in a phrase or a sentence, and readers understand the explanation well enough to enjoy it. What is missing in the second language is not the concept but its compression: a ready-made unit that can be used without explanation. That difference is real. A compressed concept can be invoked quickly, combined with others, and passed on without effort, and over time it may come to seem more natural to those who have it. But a difference in convenience is not a difference in what can be thought.\nThe more serious difficulty for translators lies elsewhere. A word in a living language carries associations from its uses — the poems it has appeared in, the jokes it has served, the registers in which it is polite or rude. A translator can render the meaning of a sentence and lose all of these, or preserve some of them at the cost of the plain sense. This is not a problem of single words but of whole texts, and it arises with ordinary vocabulary as much as with exotic terms. The word for \"home\" in one language may be bureaucratic in tone; its nearest equivalent in another may be tender.\nRegister makes the point clearly. Many languages distinguish between forms of address for intimates and for strangers, and the choice between them can carry a story of its own: a shift from the formal to the familiar in the middle of a conversation may mark a seduction, an insult or a reconciliation. A language that lacks the distinction cannot reproduce the shift with a single word. The translator must either signal it some other way, by a change in tone or an added gesture, or let it pass, accepting that a reader of the translation will miss a moment that any reader of the original would notice at once. Neither choice is a failure of understanding; both are decisions about which losses a particular text can bear.\nThe same is true of words that have been used by a famous writer. Once a poet has made a word her own, every later use of it carries a faint echo of hers for readers who know the poem, and that echo cannot travel into another language unless the poem has travelled with it.\nSeen this way, the popular lists mislead in two directions. They exaggerate the gulf between languages at the level of concepts, where explanation can bridge most gaps, and they understate it at the level of texture, where a translation can be accurate in every sentence and still feel like a different work.\n\nThe author's main argument is that:",
       "options": {
-        "A": "untranslatable words prove that speakers of different languages think differently, since each language carves up the world in its own distinct way",
-        "B": "translators should avoid words with strong associations, since such words cannot carry their echoes into another language",
+        "A": "untranslatable words prove that speakers of different languages think differently and that each language carves up the world in its own distinct way",
+        "B": "translators should avoid words with strong associations, whose echoes do not survive in another language",
         "C": "lists of untranslatable words are deliberately misleading, written to exaggerate how differently languages carve up the world",
         "D": "the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts"
       },
@@ -8502,7 +8502,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a7b836e17d7cc3d6525f0b51abca0bd4897dd24d62a7e8c8a2541acfe38705d6"
+      "text_hash": "5a8c8933e1fff3e7e5e70f1d336efed5533908077b887f3029527de0abb34405"
     },
     {
       "id": "AS-VR-M2-10",
@@ -8561,8 +8561,8 @@
       "question_text": "Passage: It has become a commonplace that some words cannot be translated. Lists circulate of terms from various languages — a word for the particular light of late afternoon, another for the sadness of a place one has left — offered as proof that each language carves the world in its own way. The lists are charming, but the conclusion drawn from them is weaker than it looks.\nThat a language has a single word for something does not show that speakers of other languages cannot think it. The very lists that celebrate untranslatable words translate them, usually in a phrase or a sentence, and readers understand the explanation well enough to enjoy it. What is missing in the second language is not the concept but its compression: a ready-made unit that can be used without explanation. That difference is real. A compressed concept can be invoked quickly, combined with others, and passed on without effort, and over time it may come to seem more natural to those who have it. But a difference in convenience is not a difference in what can be thought.\nThe more serious difficulty for translators lies elsewhere. A word in a living language carries associations from its uses — the poems it has appeared in, the jokes it has served, the registers in which it is polite or rude. A translator can render the meaning of a sentence and lose all of these, or preserve some of them at the cost of the plain sense. This is not a problem of single words but of whole texts, and it arises with ordinary vocabulary as much as with exotic terms. The word for \"home\" in one language may be bureaucratic in tone; its nearest equivalent in another may be tender.\nRegister makes the point clearly. Many languages distinguish between forms of address for intimates and for strangers, and the choice between them can carry a story of its own: a shift from the formal to the familiar in the middle of a conversation may mark a seduction, an insult or a reconciliation. A language that lacks the distinction cannot reproduce the shift with a single word. The translator must either signal it some other way, by a change in tone or an added gesture, or let it pass, accepting that a reader of the translation will miss a moment that any reader of the original would notice at once. Neither choice is a failure of understanding; both are decisions about which losses a particular text can bear.\nThe same is true of words that have been used by a famous writer. Once a poet has made a word her own, every later use of it carries a faint echo of hers for readers who know the poem, and that echo cannot travel into another language unless the poem has travelled with it.\nSeen this way, the popular lists mislead in two directions. They exaggerate the gulf between languages at the level of concepts, where explanation can bridge most gaps, and they understate it at the level of texture, where a translation can be accurate in every sentence and still feel like a different work.\n\nWhich of the following situations best illustrates what the author calls the gulf at \"the level of texture\"?",
       "options": {
         "A": "A language invents a brand-new single word for a newly discovered substance, and other languages simply borrow that word unchanged in their translations.",
-        "B": "A reader of a translated poem cannot understand a foreign term for a kind of afternoon light until it is explained in a footnote.",
-        "C": "Two dictionaries give slightly different definitions for the same word, so translators who rely on them choose different equivalents.",
+        "B": "A reader of a translated poem needs a footnote to understand a foreign term for a kind of afternoon light.",
+        "C": "Translators relying on two dictionaries with slightly different definitions of a word choose different equivalents for it.",
         "D": "A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered."
       },
       "correct_answer": "D",
@@ -8578,7 +8578,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a86e580793ab7a115fa34cda8b4ad3bf2b458547397c0f551fcbd390abd8fc95"
+      "text_hash": "c11c6eebed9c7892cec89d2c9761dfdcb7e7ddb38020f01d29a2495a0ec662a4"
     },
     {
       "id": "AS-VR-M2-13",
@@ -8588,10 +8588,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Every field that measures progress by a shared benchmark eventually learns the same lesson: the benchmark begins as a proxy for what people care about and ends as the thing they care about. A test set of images, a standard corpus of questions, a reference chip design — each is adopted because it is convenient, public and stable, which allows results from different laboratories to be compared. These virtues are real. Before benchmarks, claims of improvement were often impossible to check.\nThe difficulty is that stability, the benchmark's chief virtue, is also the source of its decay. Once a test stays fixed, the community's methods gradually adapt to its quirks. No one need cheat. Thousands of researchers each try many variations, publish those that score best, and build on the published work of others. The collective search finds whatever regularities the test happens to contain, including ones unrelated to the general ability it was meant to measure. Scores rise steadily; whether the underlying capability has risen as much is harder to tell.\nThe obvious response is to replace benchmarks often, and some communities do. But frequent replacement sacrifices comparability, which was the point of the exercise, and each new benchmark tends to be built by people whose sense of what is difficult has itself been shaped by the old one. A subtler response is to treat improvement on a fixed benchmark as evidence that must be corroborated elsewhere — on data gathered later, in other settings, by other people — before it is believed. This is slower and less glamorous than announcing a new record, and it fits poorly with the incentives of publication.\nThe effect is magnified by the way results are published. A method that improves the benchmark score by a fraction of a point is publishable; one that performs no better on the benchmark but is cheaper, more robust or easier to understand often is not. Over time the field's collective attention narrows to the dimension the benchmark measures, and properties that matter in practice but are not scored, such as the cost of running a system or its behaviour on unfamiliar inputs, receive less effort than they deserve. Reviewers are not to blame for this; a shared number is the easiest thing to agree on when time is short and submissions are many. But the ease is itself part of the problem, because it allows a community to substitute agreement about a score for agreement about what the score was meant to indicate.\nIt would be wrong to conclude that benchmarks are a mistake. Fields without them tend to drift into a different failure, in which each group evaluates its own methods on its own data and progress becomes a matter of persuasion. The choice is not between measuring and not measuring but between measures whose limits are acknowledged and measures that are treated as the goal itself.\n\nWhich of the following best states the central point of the passage?",
       "options": {
-        "A": "Benchmarks should be abolished, because a fixed public test inevitably encourages researchers to cheat on it.",
-        "B": "Fields without shared benchmarks make faster progress, since each research group can evaluate its methods on its own data.",
+        "A": "Public benchmarks should be abolished as a standing invitation for researchers to cheat.",
+        "B": "Fields without shared benchmarks make faster progress by letting each group evaluate methods on its own data.",
         "C": "Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration.",
-        "D": "Researchers deliberately exploit flaws in public test sets in order to publish higher scores than their rivals."
+        "D": "Researchers deliberately exploit flaws in public test sets in order to publish higher scores than their rival laboratories."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -8606,7 +8606,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "6bfeb59ed1fa7b417279d2e52079628afb5757e9705371b617f6c13cef3312c0"
+      "text_hash": "8a395ff8256b983de4c2c969c7968115d0eb5053cabbcbe90ccf040d03b7bdd0"
     },
     {
       "id": "AS-VR-M2-14",
@@ -8619,7 +8619,7 @@
         "A": "the collective search adapts methods to regularities specific to the fixed test",
         "B": "researchers falsify their results in order to publish higher scores on the fixed test",
         "C": "benchmarks are replaced too often for results from different laboratories to be compared",
-        "D": "newer benchmarks are always easier than the older ones they replace, so scores inflate"
+        "D": "newer benchmarks tend to be easier than the older ones they replace"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -8634,7 +8634,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "18a40ae0d8e0272bcb7b45970b8de66b48e459e2f19db2ce7d016614f7ea6641"
+      "text_hash": "e163316d6712dede13ec8bc4313d521dd5cfb615007f1c5a85fb6e9205779000"
     },
     {
       "id": "AS-VR-M2-15",
@@ -8668,8 +8668,8 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Every field that measures progress by a shared benchmark eventually learns the same lesson: the benchmark begins as a proxy for what people care about and ends as the thing they care about. A test set of images, a standard corpus of questions, a reference chip design — each is adopted because it is convenient, public and stable, which allows results from different laboratories to be compared. These virtues are real. Before benchmarks, claims of improvement were often impossible to check.\nThe difficulty is that stability, the benchmark's chief virtue, is also the source of its decay. Once a test stays fixed, the community's methods gradually adapt to its quirks. No one need cheat. Thousands of researchers each try many variations, publish those that score best, and build on the published work of others. The collective search finds whatever regularities the test happens to contain, including ones unrelated to the general ability it was meant to measure. Scores rise steadily; whether the underlying capability has risen as much is harder to tell.\nThe obvious response is to replace benchmarks often, and some communities do. But frequent replacement sacrifices comparability, which was the point of the exercise, and each new benchmark tends to be built by people whose sense of what is difficult has itself been shaped by the old one. A subtler response is to treat improvement on a fixed benchmark as evidence that must be corroborated elsewhere — on data gathered later, in other settings, by other people — before it is believed. This is slower and less glamorous than announcing a new record, and it fits poorly with the incentives of publication.\nThe effect is magnified by the way results are published. A method that improves the benchmark score by a fraction of a point is publishable; one that performs no better on the benchmark but is cheaper, more robust or easier to understand often is not. Over time the field's collective attention narrows to the dimension the benchmark measures, and properties that matter in practice but are not scored, such as the cost of running a system or its behaviour on unfamiliar inputs, receive less effort than they deserve. Reviewers are not to blame for this; a shared number is the easiest thing to agree on when time is short and submissions are many. But the ease is itself part of the problem, because it allows a community to substitute agreement about a score for agreement about what the score was meant to indicate.\nIt would be wrong to conclude that benchmarks are a mistake. Fields without them tend to drift into a different failure, in which each group evaluates its own methods on its own data and progress becomes a matter of persuasion. The choice is not between measuring and not measuring but between measures whose limits are acknowledged and measures that are treated as the goal itself.\n\nThe author's recommendation that improvements be \"corroborated elsewhere\" assumes that:",
       "options": {
-        "A": "benchmarks always overstate progress, so every reported improvement must be discounted",
-        "B": "data gathered later, in other settings and by other people, will be entirely free of any quirks of its own",
+        "A": "benchmarks always overstate progress and their reported improvements should be discounted",
+        "B": "data gathered later, in other settings and by other people, will be entirely free of quirks of its own kind",
         "C": "publication incentives will soon change to reward slower, corroborated results over new records",
         "D": "the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark"
       },
@@ -8686,7 +8686,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f5ececb49d64af8fa6392ca6454bbaae2943d15811488a60f8038827f2f18f9b"
+      "text_hash": "42fe02aa8df567a5ecad046c50ed8bd525c8ff8d03ec025279a868f39516626e"
     },
     {
       "id": "AS-VR-M3-01",
