@@ -120,6 +120,18 @@ def serving_pool(seed: list[dict], ai: list[dict], imported: list[dict] | None =
     return out
 
 
+def verification_badge(q: dict) -> str:
+    """Badge shown above a question. Items whose key, explanation or options were changed by a curation fix
+    (review_status == "pending") are only auto-verified until a faculty reviewer approves them, so they never
+    show a plain "Verified" badge."""
+    if not q.get("verified"):
+        return "⚠️ Unverified"
+    how = ", ".join(q.get("verification", []))
+    if q.get("review_status") == "pending":
+        return f"✅ Auto-verified ({how}), faculty review pending"
+    return f"✅ Verified ({how})"
+
+
 def servable_imports(questions: list[dict]) -> list[dict]:
     """Imported items minus those on the exclusion list (kept in the bank with an 'excluded' record)."""
     return [q for q in questions if not q.get("excluded")]

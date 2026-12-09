@@ -582,13 +582,11 @@ with tab_practice:
     if q is None:
         st.info("Pick a section and difficulty in the sidebar, then hit **Next question**.")
     else:
-        badge = ("✅ Verified (" + ", ".join(q.get("verification", [])) + ")") if q.get("verified") else "⚠️ Unverified"
+        badge = qbank.verification_badge(q)
         meta = f"{q['topic']} · {q['difficulty']} · {md_escape(q.get('concept_tag', ''))}"
         st.markdown(f"**{meta}**")
         lo, hi = engine.target_seconds(q["topic"], q["difficulty"], q["question_text"])
         src = q.get("source", "")
-        if q.get("review_status") == "pending" and "review pending" not in src:
-            src += " (faculty review pending)"   # curated fix (key/explanation/options) not yet faculty-approved
         st.caption(f"{badge} · Source: {src}" + (f" · model: {q['model']}" if q.get("model") else "")
                    + f" · Target time: {lo}-{hi}s")
         # model text rendered as markdown only (tables ok); raw HTML is never enabled

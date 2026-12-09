@@ -123,3 +123,35 @@ def test_quant_items_fixed_and_served_again():
         assert not [s for s in ab.static_issues(q) if s.startswith("error")]
         n = ab.numeric_check(q)
         assert not (n and n["derived"] and n["derived"] != q["correct_answer"]), i
+
+
+def test_badge_for_curated_items_is_auto_verified_pending():
+    assert bank.verification_badge({"verified": True, "verification": ["independent solve"]}) == "✅ Verified (independent solve)"
+    pend = bank.verification_badge({"verified": True, "verification": ["independent solve"], "review_status": "pending"})
+    assert pend == "✅ Auto-verified (independent solve), faculty review pending"
+    assert bank.verification_badge({"verified": False}) == "⚠️ Unverified"
+
+
+def test_every_curated_item_served_with_pending_badge():
+    served = {q["id"]: q for q in bank.serving_pool([], [], list(SHIPPED.values()))}
+    fixed = {f["id"] for k in ("key_fixes", "explanation_fixes", "option_fixes") for f in FX.get(k, [])}
+    assert fixed
+    for i in fixed:
+        b = bank.verification_badge(served[i])
+        assert "faculty review pending" in b and not b.startswith("✅ Verified"), i
+
+
+def test_rc_review_csv_matches_bank_and_is_pending():
+    import csv
+    from scripts import rc_review_csv as rr
+    rows = rr.rows(list(SHIPPED.values()), FX.get("option_fixes", []))
+    assert len(rows) == len({f["id"] for f in FX["option_fixes"]})
+    with rr.OUT.open(encoding="utf-8", newline="") as fh:
+        shipped_csv = list(csv.DictReader(fh))
+    assert shipped_csv == rows   # review/rc_rebalance_review.csv is regenerated from the current bank
+    for r in rows:
+        assert r["status"] == "pending" and set(r) == set(rr.COLUMNS)
+        q = SHIPPED[r["id"]]
+        assert r["key"].startswith(q["correct_answer"] + ")")
+        assert r["old options"] != r["new options"]
+        assert len(r["why-each-distractor-is-wrong"].splitlines()) == sum(f["id"] == r["id"] for f in FX["option_fixes"])
