@@ -58,3 +58,105 @@ def test_script_is_read_only(tmp_path):
     ab.main(
             ["--bank", str(bank), "--out", str(tmp_path / "o.json")])
     assert bank.read_text() == before and (tmp_path / "o.md").exists()
+
+
+# ---------- RC / GK checks (report only)
+import datetime as dt  # noqa: E402
+
+PASSAGE = ("Repair productivity has barely changed for decades, while factory productivity keeps rising. "
+           "Wages in repair must still keep pace with the wider economy, so repair grows costlier "
+           "relative to replacement goods.")
+
+
+def rc(**kw):
+    base = {"id": "R1", "topic": "CAT VARC RC",
+            "question_text": PASSAGE + "\n\nWhy has repair become relatively costly?",
+            "options": {"A": "Repair productivity stagnates while repair wages keep rising",
+                        "B": "Consumers prefer new models with features",
+                        "C": "Spare parts are banned by regulators",
+                        "D": "Technicians refuse to work on weekends"},
+            "correct_answer": "A", "pedagogical_explanation": "The passage says productivity is flat but wages rise."}
+    base.update(kw)
+    return base
+
+
+def gk(**kw):
+    base = {"id": "G1", "topic": "CLAT Current Affairs & GK", "question_text": "Which body conducts the CLAT exam?",
+            "options": {"A": "NTA", "B": "Consortium of NLUs", "C": "UGC", "D": "BCI"}, "correct_answer": "B",
+            "pedagogical_explanation": "The Consortium of NLUs conducts CLAT.",
+            "source_url": "https://consortiumofnlus.ac.in", "as_of": "2026-06-01"}
+    base.update(kw)
+    return base
+
+
+def test_rc_clean_item_has_no_rc_warnings():
+    assert ab.rc_issues(rc()) == []
+    assert ab.rc_issues(q()) == []          # not an RC topic
+    assert ab.static_issues(rc()) == []
+
+
+def test_rc_correct_option_not_grounded_in_passage():
+    bad = rc(options={"A": "Butterflies migrate southward following magnetic fields",
+                      "B": "Consumers prefer new models", "C": "Parts are banned", "D": "Technicians strike"})
+    assert any("not in the passage" in s for s in ab.rc_issues(bad))
+    assert all(s.startswith("warn") for s in ab.rc_issues(bad))   # report only, never an error
+
+
+def test_rc_lone_much_longer_correct_option():
+    long_key = rc(options={"A": "Repair productivity has barely changed while wages in repair must keep pace with "
+                                "the wider economy, so repair grows costlier relative to replacement",
+                           "B": "Consumers prefer new models", "C": "Parts are banned", "D": "Technicians strike"})
+    assert any("much-longer" in s for s in ab.rc_issues(long_key))
+    # a long key next to an equally long distractor is fine
+    ok = rc(options=dict(long_key["options"], B="Consumers increasingly prefer new models with more features and "
+                                             "more design choices than any older appliance could ever offer them"))
+    assert not any("much-longer" in s for s in ab.rc_issues(ok))
+
+
+def test_rc_without_separate_passage_is_flagged():
+    assert any("no separate passage" in s for s in ab.rc_issues(rc(question_text=PASSAGE + " Why?")))
+
+
+def test_letter_balance_per_topic():
+    even = [rc(id=f"R{i}", correct_answer="ABCD"[i % 4]) for i in range(40)]
+    assert ab.letter_balance(even) == []
+    skewed = [rc(id=f"R{i}", correct_answer="A" if i % 2 else "ABCD"[i % 4]) for i in range(40)]
+    assert any("unevenly spread" in s and "CAT VARC RC" in s for s in ab.letter_balance(skewed))
+    run = [rc(id=f"R{i}", correct_answer=k) for i, k in enumerate("ABCDDDDABC")]
+    assert any("4 items in a row keyed D" in s for s in ab.letter_balance(run))
+    assert ab.letter_balance([q(), q(id="T2")]) == []   # non-RC topics are not judged
+
+
+def test_gk_source_and_freshness():
+    today = dt.date(2026, 12, 9)
+    assert ab.gk_issues(gk(), today) == []
+    assert any("missing source_url and as_of" in s for s in ab.gk_issues(gk(source_url="", as_of=None), today))
+    assert any("missing as_of" in s for s in ab.gk_issues(gk(as_of=""), today))
+    assert any("older than 12 months" in s for s in ab.gk_issues(gk(as_of="2025-06-01"), today))
+    assert ab.gk_issues(gk(as_of="2026-03"), today) == []
+    assert any("not a date" in s for s in ab.gk_issues(gk(as_of="last year"), today))
+    assert any("http" in s for s in ab.gk_issues(gk(source_url="consortiumofnlus.ac.in"), today))
+    assert ab.gk_issues(q(), today) == []   # not a GK topic
+    assert any("missing" in s for s in ab.static_issues(gk(source_url="")))
+
+
+def test_default_report_name_is_per_bank():
+    assert ab.default_out("data/aptisetu_bank.json").name == "aptisetu_audit.json"   # unchanged legacy name
+    assert ab.default_out("data/aptisetu_cuet_bank.json").name == "aptisetu_cuet_audit.json"
+    assert ab.default_out("data/claude_bank_cuet.json").name == "claude_bank_cuet_audit.json"
+    assert ab.default_out("x/bank.json").name == "bank_audit.json"
+    assert ab.default_out("data/aptisetu_bank.json").parent == ROOT / "data/audit"
+
+
+def test_rc_gk_checks_are_read_only_and_reported(tmp_path):
+    bank = tmp_path / "mixed_bank.json"
+    items = [rc(id=f"R{i}", correct_answer="A") for i in range(25)] + [gk(id="G1", source_url="")]
+    bank.write_text(json.dumps({"questions": items}))
+    before = bank.read_text()
+    out = tmp_path / "mixed_audit.json"
+    ab.main(["--bank", str(bank), "--out", str(out)])
+    assert bank.read_text() == before
+    rep = json.loads(out.read_text())
+    assert rep["summary"]["letter_balance_flags"] >= 1 and rep["letter_balance"]
+    md = out.with_suffix(".md").read_text()
+    assert md.startswith("# mixed_bank.json audit") and "answer-letter balance" in md and "G1" in md
