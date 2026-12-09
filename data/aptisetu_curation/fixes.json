@@ -1752,15 +1752,15 @@
    "id": "AS-VR-PR1-09",
    "letter": "A",
    "old": "later writers are always better than earlier ones",
-   "new": "later writers are always better than earlier ones, since their achievement is measured by the distance travelled from the model",
-   "trap": "unsupported",
-   "why_wrong": "The passage never ranks later writers above earlier ones; the 'distance travelled' is the scheme it examines."
+   "new": "a younger writer's achievement is best measured by the distance travelled from an older model",
+   "trap": "background view",
+   "why_wrong": "This is the familiar scheme the passage starts from and then questions, not its central claim."
   },
   {
    "id": "AS-VR-PR1-09",
    "letter": "C",
    "old": "critics should read only in historical context",
-   "new": "critics should read earlier writers only in the context of their own time, the conventions they used and their audiences",
+   "new": "critics should read earlier writers in the context of their own time, conventions and audiences",
    "trap": "one side only",
    "why_wrong": "This is one critical reaction, which the author says risks 'scholarship that is accurate but inert'."
   },
@@ -1768,7 +1768,7 @@
    "id": "AS-VR-PR1-09",
    "letter": "D",
    "old": "influence never flows forward in time",
-   "new": "influence never flows forward in time, since every earlier writer is in fact created by those who come after him",
+   "new": "influence flows backward rather than forward in time, from later writers to earlier ones",
    "trap": "contradiction",
    "why_wrong": "The author says that in 'one obvious sense' influence must flow forward."
   },
@@ -1800,9 +1800,9 @@
    "id": "AS-VR-PR1-11",
    "letter": "A",
    "old": "show that literary criticism has made no progress",
-   "new": "show that literary criticism has made no progress since critics still disagree about reading",
+   "new": "show that literary criticism has made little progress in its methods",
    "trap": "unsupported",
-   "why_wrong": "The author uses the two reactions to build a balanced position, not to dismiss criticism."
+   "why_wrong": "The author uses the two reactions to build a balanced position, not to judge the progress of criticism."
   },
   {
    "id": "AS-VR-PR1-11",
@@ -1832,7 +1832,7 @@
    "id": "AS-VR-PR1-13",
    "letter": "B",
    "old": "it was confirmed by every later study",
-   "new": "it was confirmed by every later study that measured fluid flow in the living brain",
+   "new": "it was confirmed by later studies that measured fluid flow in the living brain",
    "trap": "contradiction",
    "why_wrong": "Later studies questioned it, and 'some found the opposite'."
   },
@@ -1848,7 +1848,7 @@
    "id": "AS-VR-PR1-14",
    "letter": "A",
    "old": "waste clearance occurs only in sleeping animals",
-   "new": "waste clearance occurs only in sleeping animals and stops entirely during waking hours",
+   "new": "waste clearance occurs in sleeping animals and stops during waking hours",
    "trap": "unsupported",
    "why_wrong": "The author asks why clearance could not proceed more slowly while awake; it is not said to stop."
   },
@@ -1856,7 +1856,7 @@
    "id": "AS-VR-PR1-14",
    "letter": "B",
    "old": "sleep has no function",
-   "new": "sleep has no real function, since every proposed explanation leaves much evidence unexplained",
+   "new": "sleep has no real function, given how much evidence each proposal leaves unexplained",
    "trap": "extreme",
    "why_wrong": "The author says sleep 'must serve some important function', possibly several."
   },
@@ -1864,7 +1864,7 @@
    "id": "AS-VR-PR1-14",
    "letter": "C",
    "old": "behaviours always evolve for a single reason",
-   "new": "behaviours always evolve for a single reason, which any later functions they acquire cannot obscure or replace",
+   "new": "behaviours evolve for a single reason that later functions do not obscure or replace",
    "trap": "contradiction",
    "why_wrong": "The final paragraph says sleep may have originated for one reason and acquired other functions."
   },
@@ -1888,7 +1888,7 @@
    "id": "AS-VR-PR1-15",
    "letter": "D",
    "old": "Fluid flow in the brain varies with body position.",
-   "new": "Fluid flow in the brain varies with body position, so simply lying still may change the clearance rates that are measured.",
+   "new": "Fluid flow in the brain varies with body position, and lying still may change measured clearance rates.",
    "trap": "method only",
    "why_wrong": "This concerns how clearance is measured, not the explanatory claim about why sleep exists."
   },
@@ -1896,7 +1896,7 @@
    "id": "AS-VR-PR1-16",
    "letter": "A",
    "old": "sleep research should be abandoned",
-   "new": "sleep research should be abandoned, since a century of proposals has failed to explain why animals sleep",
+   "new": "sleep research should be abandoned after a century of failed proposals",
    "trap": "extreme",
    "why_wrong": "The author proposes a better question, not abandoning research."
   },
@@ -1920,7 +1920,7 @@
    "id": "AS-VR-PR2-01",
    "letter": "A",
    "old": "manual work is more satisfying than office work",
-   "new": "manual work is more satisfying than office work, since the pleasures of craft outweigh its physical demands",
+   "new": "manual work is more satisfying than office work, its pleasures of craft outweighing its physical demands",
    "trap": "romanticising",
    "why_wrong": "Para 4 warns against romanticising the trades; the pleasures of craft are 'unevenly distributed'."
   },
@@ -1928,9 +1928,9 @@
    "id": "AS-VR-PR2-01",
    "letter": "B",
    "old": "all young people should be trained as tradespeople",
-   "new": "all young people should be steered into the trades rather than universities, because graduates now earn less than experienced electricians",
+   "new": "young people should be steered into the trades rather than universities to earn more than graduates do",
    "trap": "overstatement",
-   "why_wrong": "The author criticises preparing youth only for office work; training everyone as tradespeople is not argued, and only some electricians out-earn junior professionals."
+   "why_wrong": "The author criticises preparing youth only for office work; steering them into trades for higher pay is not argued, and only some electricians out-earn junior professionals."
   },
   {
    "id": "AS-VR-PR2-01",
@@ -1944,7 +1944,7 @@
    "id": "AS-VR-PR2-02",
    "letter": "A",
    "old": "rich households prefer handmade goods",
-   "new": "rich households prefer handmade goods to the identical chairs that machines produce",
+   "new": "rich households prefer handmade goods to machine-made chairs",
    "trap": "wrong reason",
    "why_wrong": "The passage explains demand by owning more things and having less time, not by a taste for handmade goods."
   },
@@ -2016,7 +2016,7 @@
    "id": "AS-VR-PR2-05",
    "letter": "A",
    "old": "it is issued too late in the season",
-   "new": "it is issued too late in the season, after most farmers have already decided what to sow",
+   "new": "it is issued too late in the season, after most farmers have decided what to sow and when",
    "trap": "not stated",
    "why_wrong": "Timing of issue is never raised; the problem is scale and the timing of rain within the season."
   },
@@ -2024,7 +2024,7 @@
    "id": "AS-VR-PR2-05",
    "letter": "C",
    "old": "farmers do not have access to forecasts",
-   "new": "farmers do not have access to forecasts, which are published only for officials and traders",
+   "new": "farmers do not have access to forecasts, which are published for officials and traders",
    "trap": "not stated",
    "why_wrong": "Access is not the problem described; the forecast's form does not fit the farmer's decision."
   },
@@ -2032,7 +2032,7 @@
    "id": "AS-VR-PR2-05",
    "letter": "D",
    "old": "it is usually inaccurate",
-   "new": "it is usually inaccurate, since seasonal models still cannot predict ocean temperatures well",
+   "new": "it is usually inaccurate about the season's total rainfall",
    "trap": "contradiction",
    "why_wrong": "The forecast 'can be accurate by its own standards and useless for her purposes'."
   },
@@ -2040,7 +2040,7 @@
    "id": "AS-VR-PR2-06",
    "letter": "A",
    "old": "forecasts with stated probabilities are always misleading",
-   "new": "forecasts with stated probabilities are always misleading, since the less likely outcome sometimes occurs",
+   "new": "forecasts with stated probabilities are misleading in the years when the less likely outcome occurs",
    "trap": "reversal",
    "why_wrong": "The author says such a forecast 'performed exactly as a probability should'."
   },
@@ -2048,7 +2048,7 @@
    "id": "AS-VR-PR2-06",
    "letter": "B",
    "old": "forecasters should express their predictions with certainty",
-   "new": "forecasters should express their predictions with certainty so that farmers continue to trust them",
+   "new": "forecasters should express their predictions with certainty so that farmers continue to trust their forecasts",
    "trap": "rejected approach",
    "why_wrong": "False certainty builds trust only 'until the first conspicuous failure destroys it'."
   },
@@ -2056,7 +2056,7 @@
    "id": "AS-VR-PR2-06",
    "letter": "D",
    "old": "farmers should ignore forecasts entirely",
-   "new": "farmers should ignore forecasts entirely, since they are wrong about three times in every ten",
+   "new": "farmers should ignore forecasts that are wrong about three times in ten",
    "trap": "extreme",
    "why_wrong": "The author argues for better communication of forecasts, not for ignoring them."
   },
@@ -2064,7 +2064,7 @@
    "id": "AS-VR-PR2-07",
    "letter": "A",
    "old": "advice is never followed by farmers",
-   "new": "advice is never actually followed by farmers, who prefer to rely on their own long experience of the monsoon",
+   "new": "advice is seldom followed by farmers, who prefer to rely on their own long experience of the monsoon rains",
    "trap": "contradiction",
    "why_wrong": "Studies suggest farmers who receive advice 'make better decisions on average', so it is used."
   },
@@ -2072,7 +2072,7 @@
    "id": "AS-VR-PR2-07",
    "letter": "C",
    "old": "farmers cannot understand probabilities",
-   "new": "farmers cannot understand probabilities, so advice must replace forecasts for all of them",
+   "new": "farmers are unable to understand probabilities and need advice in place of forecasts",
    "trap": "unsupported",
    "why_wrong": "The reservation concerns differing risk tolerance, not an inability to understand probabilities."
   },
@@ -2080,15 +2080,15 @@
    "id": "AS-VR-PR2-07",
    "letter": "D",
    "old": "early-maturing varieties always yield less",
-   "new": "early-maturing varieties always yield less than high-yielding crops in a normal monsoon year",
+   "new": "early-maturing varieties yield less than high-yielding crops in a normal monsoon year",
    "trap": "not needed",
-   "why_wrong": "The reservation does not depend on yields of particular varieties; it depends on who can bear risk."
+   "why_wrong": "The reservation does not depend on the yields of particular varieties; it depends on who can bear risk."
   },
   {
    "id": "AS-VR-PR2-08",
    "letter": "B",
    "old": "Monsoon forecasts have not improved in recent decades.",
-   "new": "Monsoon forecasts have not improved in recent decades, which is why farmers gain so little from them today.",
+   "new": "Monsoon forecasts have not improved in recent decades and still give farmers little to act on.",
    "trap": "contradiction",
    "why_wrong": "Para 1: forecasters 'have improved their seasonal predictions considerably'."
   },
@@ -2096,7 +2096,7 @@
    "id": "AS-VR-PR2-08",
    "letter": "C",
    "old": "Farmers should rely on advice rather than forecasts.",
-   "new": "Farmers should always rely on district-level advice rather than on forecasts, since advice leads to better decisions on average.",
+   "new": "Farmers should rely on district-level advice in place of seasonal forecasts, given the better decisions it produces on average.",
    "trap": "overstatement",
    "why_wrong": "The author also notes advice embeds risk judgements that may not suit every farmer."
   },
@@ -2104,7 +2104,7 @@
    "id": "AS-VR-PR2-08",
    "letter": "D",
    "old": "Probabilistic forecasting should be abandoned.",
-   "new": "Probabilistic forecasting should be abandoned, because honest uncertainty erodes the trust of farmers who act on it.",
+   "new": "Probabilistic forecasting should be abandoned to protect farmers' trust in forecasts.",
    "trap": "extreme",
    "why_wrong": "The author defends the probabilistic forecast as well calibrated; the problem is fit and communication."
   },
@@ -2120,7 +2120,7 @@
    "id": "AS-VR-PR2-09",
    "letter": "C",
    "old": "defending judicial interpretation as the best form of constitutional change",
-   "new": "defending judicial interpretation as the best form of constitutional change, since courts can adapt old texts without changing a word",
+   "new": "defending judicial interpretation as the best form of constitutional change, adapting old texts without changing a word",
    "trap": "contradiction",
    "why_wrong": "The author warns interpretation trades the dead hand for 'the living hand of an unelected court'."
   },
@@ -2128,7 +2128,7 @@
    "id": "AS-VR-PR2-09",
    "letter": "D",
    "old": "arguing that constitutions should be rewritten by each generation",
-   "new": "arguing that constitutions should be rewritten afresh by each new generation, so that the living are never again governed by rules made by people now dead",
+   "new": "arguing that each new generation should rewrite its constitution afresh rather than be governed by rules made by the dead",
    "trap": "mentioned not endorsed",
    "why_wrong": "The rewrite proposal is cited as a famous answer that 'has never been adopted'; the author does not argue for it."
   },
@@ -2136,7 +2136,7 @@
    "id": "AS-VR-PR2-10",
    "letter": "A",
    "old": "it makes planning impossible",
-   "new": "it makes long-term planning impossible for citizens, investors and governments",
+   "new": "it makes long-term planning difficult for citizens, investors and governments",
    "trap": "confuses arguments",
    "why_wrong": "Planning belongs to the second argument, which says stable rules help planning."
   },
@@ -2176,7 +2176,7 @@
    "id": "AS-VR-PR2-11",
    "letter": "D",
    "old": "courts should never interpret constitutions",
-   "new": "courts should never interpret constitutions, since only elected legislatures may adapt fundamental law",
+   "new": "courts should never interpret constitutions, leaving adaptation to elected legislatures",
    "trap": "extreme",
    "why_wrong": "The author describes trade-offs among methods and does not reject interpretation outright."
   },
@@ -2184,7 +2184,7 @@
    "id": "AS-VR-PR2-12",
    "letter": "B",
    "old": "argue for abolishing written constitutions",
-   "new": "argue for abolishing written constitutions, since circumstances change whether or not the text does",
+   "new": "argue for abolishing written constitutions in a world where circumstances keep changing",
    "trap": "extreme",
    "why_wrong": "The sentence rules out an unchanging constitution, not written constitutions."
   },
@@ -2208,7 +2208,7 @@
    "id": "AS-VR-PR2-13",
    "letter": "A",
    "old": "photography should no longer be used as evidence",
-   "new": "photography should no longer be used as evidence in courts, newspapers or science, since digital images can now be altered or generated with little effort",
+   "new": "photography should no longer be used as evidence in courts, newspapers or science now that digital images are easy to alter or generate",
    "trap": "not argued",
    "why_wrong": "The author calls for asking who made an image and why, not for abandoning photographic evidence."
   },
@@ -2224,9 +2224,9 @@
    "id": "AS-VR-PR2-13",
    "letter": "D",
    "old": "photographs have always been perfectly reliable evidence",
-   "new": "photographs have always been perfectly reliable evidence, because the camera simply records what is in front of it, and only digital tools have made them untrustworthy",
+   "new": "photographs were reliable records of what stood before the camera until digital tools made convincing alteration cheap and easy",
    "trap": "reversal",
-   "why_wrong": "'The camera does not lie' was 'never quite true': framing and manipulation are as old as the medium."
+   "why_wrong": "Framing and manipulation are as old as the medium; 'the camera does not lie' was 'never quite true'."
   },
   {
    "id": "AS-VR-PR2-14",
@@ -2240,7 +2240,7 @@
    "id": "AS-VR-PR2-14",
    "letter": "B",
    "old": "the frame of a photograph is always misleading",
-   "new": "the frame of a photograph is always misleading, whatever angle the photographer chooses to use",
+   "new": "every frame a photographer chooses is misleading",
    "trap": "extreme",
    "why_wrong": "The point is that framing choices gain authority, not that every frame misleads."
   },
@@ -2248,7 +2248,7 @@
    "id": "AS-VR-PR2-14",
    "letter": "C",
    "old": "photographs taken from different angles are equally false",
-   "new": "photographs taken from different angles are equally false, since each contradicts the impression of the other",
+   "new": "photographs taken from different angles are equally false, each contradicting the other's impression",
    "trap": "contradiction",
    "why_wrong": "'Neither image is false in the sense of depicting something that did not exist.'"
   },
@@ -2256,7 +2256,7 @@
    "id": "AS-VR-PR2-15",
    "letter": "B",
    "old": "the absence of skilled manipulators",
-   "new": "the absence of skilled manipulators able to alter images in the medium's early decades",
+   "new": "the absence of skilled manipulators in the medium's early decades",
    "trap": "contradiction",
    "why_wrong": "Early photographers did manipulate images, and some fabrications circulated for decades."
   },
@@ -2264,7 +2264,7 @@
    "id": "AS-VR-PR2-15",
    "letter": "C",
    "old": "the impossibility of altering negatives",
-   "new": "the impossibility of altering negatives or combining them to produce scenes that never occurred",
+   "new": "the impossibility of altering negatives or combining them into scenes that did not occur",
    "trap": "contradiction",
    "why_wrong": "Authority rested 'less on the impossibility of manipulation than on its cost'; negatives were combined."
   },
@@ -2272,9 +2272,9 @@
    "id": "AS-VR-PR2-15",
    "letter": "D",
    "old": "the endorsement of courts",
-   "new": "the endorsement of courts, newspapers and scientists, who adopted photographs as evidence",
-   "trap": "effect not basis",
-   "why_wrong": "Adoption as evidence followed from the trust; the stated basis is the cost of fabrication."
+   "new": "the assurance given by courts that photographs submitted as evidence had not been altered",
+   "trap": "not stated",
+   "why_wrong": "The passage mentions no such assurance; courts adopted photographs because they trusted the medium, a trust that rested on the cost of fabrication."
   },
   {
    "id": "AS-VR-PR2-16",
@@ -2288,7 +2288,7 @@
    "id": "AS-VR-PR2-16",
    "letter": "B",
    "old": "indifferent",
-   "new": "indifferent, since the author treats the change in how images are read as neither good nor bad",
+   "new": "indifferent, treating the change in how images are read as neither good nor bad",
    "trap": "wrong tone",
    "why_wrong": "The author judges a questioning culture 'may be better equipped', which is a positive view."
   },
@@ -2296,7 +2296,7 @@
    "id": "AS-VR-PR2-16",
    "letter": "C",
    "old": "alarmed, because no image can now be believed",
-   "new": "alarmed, because in a world of cheaply altered and generated images, no photograph can any longer be believed by anyone at all",
+   "new": "alarmed that cheaply altered and generated images leave no photograph believable",
    "trap": "others' view",
    "why_wrong": "This is the fear of 'some observers', which the author answers rather than shares."
   },
