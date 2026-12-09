@@ -160,3 +160,27 @@ def test_rc_gk_checks_are_read_only_and_reported(tmp_path):
     assert rep["summary"]["letter_balance_flags"] >= 1 and rep["letter_balance"]
     md = out.with_suffix(".md").read_text()
     assert md.startswith("# mixed_bank.json audit") and "answer-letter balance" in md and "G1" in md
+
+
+def test_final_number_ignores_surd_and_pi_multiples():
+    assert ab.final_number("r = 2, so the incentre is (2, 2). Distance from the origin = 2√2.") is None
+    assert ab.final_number("Area = 3π") is None
+    assert ab.final_number("so x = 7.") == 7.0
+
+
+def test_stale_results_and_llm_cache_are_dropped(tmp_path):
+    bank = tmp_path / "b_bank.json"
+    out = tmp_path / "b_audit.json"
+    item = q(id="T1")
+    bank.write_text(json.dumps({"questions": [item]}))
+    prev = {"results": {"T1": {"llm": {"answer": "B"}, "llm_hash": ab.item_hash(item)},
+                        "GONE": {"llm": {"answer": "A"}}}}
+    out.write_text(json.dumps(prev))
+    ab.main(["--bank", str(bank), "--out", str(out)])
+    rep = json.loads(out.read_text())
+    assert set(rep["results"]) == {"T1"} and rep["summary"]["checked"] == 1
+    assert rep["results"]["T1"]["llm"]["answer"] == "B"          # unchanged item keeps its cached solve
+    bank.write_text(json.dumps({"questions": [q(id="T1", options={"A": "5", "B": "4", "C": "6", "D": "7"}, correct_answer="A")]}))
+    ab.main(["--bank", str(bank), "--out", str(out)])
+    rep = json.loads(out.read_text())
+    assert "llm" not in rep["results"]["T1"] and rep["summary"]["llm_solved"] == 0   # changed item: stale solve dropped

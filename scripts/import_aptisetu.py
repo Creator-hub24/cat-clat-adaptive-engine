@@ -7,7 +7,10 @@ Curation in data/aptisetu_curation/ is applied on every import, so a re-import k
   verified_ids.json  ids whose key was confirmed by an independent blind solve -> verified=true
   exclusions.json    ids kept in the bank with an "excluded" record and not served until fixed
   duplicates.json    same question imported twice: the "drop" id is left out
-  fixes.json         stem wording fixes and a seeded option shuffle for series with skewed key positions
+  fixes.json         stem wording fixes, key/explanation/option fixes, verify_code additions and a seeded option
+                     shuffle for series with skewed key positions. Every key, explanation and option fix names the
+                     expected OLD value and the import fails loudly if the source no longer matches. Items touched by
+                     these fixes are marked review_status="pending" (served as "faculty review pending").
 
 CUET (--family cuet) writes data/aptisetu_cuet_bank.json for the CUET app, with its curation in
 data/aptisetu_curation/cuet/. Inline HTML (matrix spans, <br>, &nbsp;, entities) becomes plain text/unicode so the
@@ -282,6 +285,77 @@ def apply_stem_fixes(items: list[dict], fixes: list[dict]) -> None:
         q[field] = q[field].replace(f["find"], f["replace"])
 
 
+REVIEW_PENDING = "pending"   # set on items whose key, explanation or options were changed by curation
+
+
+def _mark_fixed(q: dict, kind: str) -> None:
+    q["review_status"] = REVIEW_PENDING
+    q.setdefault("curation_fixes", [])
+    if kind not in q["curation_fixes"]:
+        q["curation_fixes"].append(kind)
+
+
+def _target(by: dict, f: dict, kind: str) -> dict:
+    if f["id"] not in by:
+        raise ValueError(f"{kind} for {f['id']}: id not in the import")
+    return by[f["id"]]
+
+
+def apply_key_fixes(items: list[dict], fixes: list[dict]) -> None:
+    """{"id", "old", "new"}: change the keyed letter (source order, before the option shuffle). Fails if the
+    current key is not "old"."""
+    by = {q["id"]: q for q in items}
+    for f in fixes:
+        q = _target(by, f, "key fix")
+        if q["correct_answer"] != f["old"]:
+            raise ValueError(f"key fix for {f['id']}: expected old key {f['old']}, found {q['correct_answer']}")
+        if f["new"] not in LETTERS:
+            raise ValueError(f"key fix for {f['id']}: new key {f['new']!r} is not A-D")
+        q["correct_answer"] = f["new"]
+        _mark_fixed(q, "key")
+
+
+def apply_explanation_fixes(items: list[dict], fixes: list[dict]) -> None:
+    """{"id", "old", "new"}: replace the whole explanation. Fails unless the current text equals "old" exactly.
+    Option references use source letters (before the shuffle) and are remapped by the shuffle."""
+    by = {q["id"]: q for q in items}
+    for f in fixes:
+        q = _target(by, f, "explanation fix")
+        if q["pedagogical_explanation"] != f["old"]:
+            raise ValueError(f"explanation fix for {f['id']}: current explanation does not match the expected old text")
+        q["pedagogical_explanation"] = f["new"]
+        _mark_fixed(q, "explanation")
+
+
+def apply_option_fixes(items: list[dict], fixes: list[dict]) -> None:
+    """{"id", "letter", "old", "new", "trap", "why_wrong"}: rewrite one option (source letter, applied BEFORE the
+    option shuffle so the shuffle and the remapped explanation references still work). Fails unless the option's
+    current text equals "old" exactly, or if the result has duplicate options."""
+    by = {q["id"]: q for q in items}
+    for f in fixes:
+        q = _target(by, f, "option fix")
+        if f["letter"] not in q["options"] or q["options"][f["letter"]] != f["old"]:
+            raise ValueError(f"option fix for {f['id']} {f.get('letter')}: current option text does not match the "
+                             f"expected old text")
+        q["options"][f["letter"]] = f["new"]
+        if len({v.strip().lower() for v in q["options"].values()}) != 4:
+            raise ValueError(f"option fix for {f['id']} {f['letter']}: options are no longer distinct")
+        _mark_fixed(q, "options")
+
+
+def apply_verify_codes(items: list[dict], codes: list[dict]) -> None:
+    """{"id", "code"}: add a verify_code. It is run in the engine sandbox at import time and must reproduce the key
+    (and only the key); otherwise the import fails."""
+    import engine
+    by = {q["id"]: q for q in items}
+    for c in codes:
+        q = _target(by, c, "verify_code")
+        ans = engine.run_verify_code(c["code"])
+        if not engine.answer_matches_key(ans, q["options"], q["correct_answer"]):
+            raise ValueError(f"verify_code for {c['id']}: computed {ans!r} does not match key {q['correct_answer']}")
+        q["verify_code"] = c["code"]
+
+
 _REF = re.compile(r"\b(Options?)(\s+)((?:[A-D1-4])(?:(?:,\s*|\s+and\s+|\s+or\s+)[A-D1-4])*)\b")
 
 
@@ -334,12 +408,17 @@ def balanced_shuffle(items: list[dict], prefixes: list[str], seed: str) -> dict[
 
 
 def curate(items: list[dict], cur: dict) -> tuple[list[dict], dict]:
-    """Apply fixes, shuffle, duplicate drops, verified flags and exclusions (in that order). With
+    """Apply fixes (stem, key, explanation, option, verify_code), shuffle, duplicate drops, verified flags and exclusions (in that order). With
     option_shuffle.after_duplicate_drop (CUET) duplicates are dropped first, so the shipped keys are balanced;
     the CAT bank keeps the original order so its published keys don't move."""
     ids = {q["id"] for q in items}
     fx = cur["fixes"]
     apply_stem_fixes(items, fx.get("stem_fixes", []))
+    # all of these act on source letters, so they run before the option shuffle
+    apply_key_fixes(items, fx.get("key_fixes", []))
+    apply_explanation_fixes(items, fx.get("explanation_fixes", []))
+    apply_option_fixes(items, fx.get("option_fixes", []))
+    apply_verify_codes(items, fx.get("verify_codes", []))
     sh = fx.get("option_shuffle")
     drop = {p["drop"] for p in cur["duplicates"]["pairs"]}
     missing = (drop | {e["id"] for e in cur["exclusions"]["items"]} | set(cur["verified"]["ids"])) - ids

@@ -63,11 +63,15 @@ def stated_letter(expl: str) -> str | None:
 
 def final_number(expl: str) -> float | None:
     """The last number the explanation concludes with (after '=', 'is', '⇒', 'answer')."""
-    hits = re.findall(rf"(?:=|⇒|→|\bis\b|\banswer\b[^0-9\-]{{0,15}})\s*(?:rs\.?|₹)?\s*({NUM})", expl or "", re.I)
+    hits = re.findall(rf"(?:=|⇒|→|\bis\b|\banswer\b[^0-9\-]{{0,15}})\s*(?:rs\.?|₹)?\s*({NUM})(\s*[√π])?", expl or "",
+                      re.I)
     if not hits:
         return None
+    num, surd = hits[-1]
+    if surd:  # e.g. "= 2√2" or "= 3π": a surd/π multiple, not the plain number 2 or 3
+        return None
     try:
-        return float(hits[-1].replace(",", ""))
+        return float(num.replace(",", ""))
     except ValueError:
         return None
 
@@ -235,6 +239,13 @@ def letter_balance(qs: list[dict]) -> list[str]:
     return out
 
 
+def item_hash(q: dict) -> str:
+    """Hash of what an independent solve depends on; a cached LLM answer is reused only while this is unchanged."""
+    import hashlib
+    blob = json.dumps([q.get("question_text"), q.get("options"), q.get("correct_answer")], sort_keys=True, ensure_ascii=False)
+    return hashlib.sha1(blob.encode("utf-8")).hexdigest()[:16]
+
+
 def default_out(bank: str | Path) -> Path:
     """Per-bank report path: data/audit/<bank name without .json and a trailing _bank>_audit.json."""
     name = Path(bank).stem
@@ -296,7 +307,9 @@ def main(argv=None):
     qs = qs["questions"] if isinstance(qs, dict) else qs
     out_path = Path(a.out) if a.out else default_out(a.bank)
     prev = json.loads(out_path.read_text()) if out_path.exists() else {}
-    results = prev.get("results", {})
+    ids = {q["id"] for q in qs}
+    # drop results for items no longer in the bank, so counts match the bank being audited
+    results = {k: v for k, v in prev.get("results", {}).items() if k in ids}
 
     client = models = None
     llm_status = "not run"
@@ -318,6 +331,10 @@ def main(argv=None):
         r = results.get(q["id"], {})
         r.update({"topic": q.get("topic"), "key": q.get("correct_answer"),
                   "static": static_issues(q), "numeric": numeric_check(q)})
+        h = item_hash(q)
+        if r.get("llm") and r.get("llm_hash") != h:   # item text, options or key changed since the cached solve
+            r.pop("llm")
+        r["llm_hash"] = h
         if client and not (r.get("llm") or {}).get("answer"):
             for attempt in range(4):  # back off on per-minute quota (429) instead of burning the item
                 try:
