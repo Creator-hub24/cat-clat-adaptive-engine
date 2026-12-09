@@ -160,3 +160,9 @@ def test_rc_gk_checks_are_read_only_and_reported(tmp_path):
     assert rep["summary"]["letter_balance_flags"] >= 1 and rep["letter_balance"]
     md = out.with_suffix(".md").read_text()
     assert md.startswith("# mixed_bank.json audit") and "answer-letter balance" in md and "G1" in md
+
+
+def test_final_number_ignores_surd_and_pi_multiples():
+    assert ab.final_number("r = 2, so the incentre is (2, 2). Distance from the origin = 2√2.") is None
+    assert ab.final_number("Area = 3π") is None
+    assert ab.final_number("so x = 7.") == 7.0

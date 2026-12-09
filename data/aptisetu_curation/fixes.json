@@ -1,5 +1,5 @@
 {
- "_doc": "Text fixes applied at import time. 'find' must occur exactly once in question_text.",
+ "_doc": "Text fixes applied at import time, before the option shuffle. stem_fixes: 'find' must occur exactly once in question_text. key_fixes / explanation_fixes / option_fixes name the expected OLD value (source letters, before the shuffle) and the import fails if it does not match. verify_codes must reproduce the key in the engine sandbox.",
  "stem_fixes": [
   {
    "id": "AS-QA-M3-QA-04",
@@ -10,6 +10,36 @@
    "id": "AS-QA-M3-QA-17",
    "find": "Enter your answer as a multiple of √3 (e.g. 27 if the area is 27√3).",
    "replace": "If the area is k√3 cm², which option gives k?"
+  }
+ ],
+ "key_fixes": [],
+ "explanation_fixes": [
+  {
+   "id": "AS-QA-CQ106",
+   "reason": "Key A (8 cm) is correct. The explanation was right but ended on the trap value 6, so it read as concluding 6; reordered to end on the key.",
+   "old": "Direct common tangent = √(d² − (r₁ − r₂)²) = √(100 − 36) = 8 cm. (The trap is 6 cm, which uses r₁ + r₂: that is the transverse common tangent, √(100 − 64) = 6.)",
+   "new": "The trap is 6 cm: it uses r₁ + r₂, which gives the transverse common tangent, √(100 − 64) = 6. The direct (outer) common tangent uses the difference of the radii: √(d² − (r₁ − r₂)²) = √(100 − 36) = √64 = 8 cm."
+  },
+  {
+   "id": "AS-QA-CQ126",
+   "reason": "Key A (4) is correct. The explanation was right but its last computed number was the 8 ordered ways; reworded to end on the 4 unordered pairs.",
+   "old": "Write the numbers as 12m and 12n with m, n co-prime and mn = 720/12 = 60 = 2² × 3 × 5. Each of the three prime powers goes wholly to m or to n: 2³ = 8 ordered ways, so 4 unordered pairs: (12, 720), (36, 240), (48, 180), (60, 144).",
+   "new": "Write the numbers as 12m and 12n with m, n co-prime and mn = 720/12 = 60 = 2² × 3 × 5. Each of the three prime powers (4, 3 and 5) goes wholly to m or to n, which gives 2³ ordered ways; since (a, b) and (b, a) are the same pair, halve it. The pairs are (12, 720), (36, 240), (48, 180) and (60, 144), so the number of pairs is 4."
+  }
+ ],
+ "option_fixes": [],
+ "verify_codes": [
+  {
+   "id": "AS-QA-CQ106",
+   "code": "answer = pow(10 * 10 - (7 - 1) * (7 - 1), 0.5)"
+  },
+  {
+   "id": "AS-QA-CQ126",
+   "code": "answer = len({tuple(sorted((a, 8640 // a))) for a in range(12, 721, 12) if 8640 % a == 0 and (8640 // a) % 12 == 0 and all((a // 12) % p or (8640 // a // 12) % p for p in range(2, 61))})"
+  },
+  {
+   "id": "AS-QA-CQ155",
+   "code": "answer = min(zip([abs(v - (8 + 6 - pow(8 * 8 + 6 * 6, 0.5)) / 2 * pow(2, 0.5)) for v in (2, 2 * pow(2, 0.5), 3, 2 * pow(3, 0.5))], 'ABCD'))[1]"
   }
  ],
  "option_shuffle": {

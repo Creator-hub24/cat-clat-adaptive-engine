@@ -105,21 +105,6 @@
    "id": "AS-DI-DP-LINEAR11-47",
    "category": "unknown_person",
    "reason": "Key is correct by elimination but the set says six cyclists but names only five."
-  },
-  {
-   "id": "AS-QA-CQ106",
-   "category": "under_fix",
-   "reason": "explanation does not match key, under fix"
-  },
-  {
-   "id": "AS-QA-CQ126",
-   "category": "under_fix",
-   "reason": "explanation does not match key, under fix"
-  },
-  {
-   "id": "AS-QA-CQ155",
-   "category": "under_fix",
-   "reason": "explanation does not match key, under fix"
   }
  ]
 }

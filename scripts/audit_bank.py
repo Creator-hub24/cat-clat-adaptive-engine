@@ -63,11 +63,15 @@ def stated_letter(expl: str) -> str | None:
 
 def final_number(expl: str) -> float | None:
     """The last number the explanation concludes with (after '=', 'is', '⇒', 'answer')."""
-    hits = re.findall(rf"(?:=|⇒|→|\bis\b|\banswer\b[^0-9\-]{{0,15}})\s*(?:rs\.?|₹)?\s*({NUM})", expl or "", re.I)
+    hits = re.findall(rf"(?:=|⇒|→|\bis\b|\banswer\b[^0-9\-]{{0,15}})\s*(?:rs\.?|₹)?\s*({NUM})(\s*[√π])?", expl or "",
+                      re.I)
     if not hits:
         return None
+    num, surd = hits[-1]
+    if surd:  # e.g. "= 2√2" or "= 3π": a surd/π multiple, not the plain number 2 or 3
+        return None
     try:
-        return float(hits[-1].replace(",", ""))
+        return float(num.replace(",", ""))
     except ValueError:
         return None
 

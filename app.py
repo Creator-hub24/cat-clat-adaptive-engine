@@ -586,7 +586,10 @@ with tab_practice:
         meta = f"{q['topic']} · {q['difficulty']} · {md_escape(q.get('concept_tag', ''))}"
         st.markdown(f"**{meta}**")
         lo, hi = engine.target_seconds(q["topic"], q["difficulty"], q["question_text"])
-        st.caption(f"{badge} · Source: {q.get('source', '')}" + (f" · model: {q['model']}" if q.get("model") else "")
+        src = q.get("source", "")
+        if q.get("review_status") == "pending" and "review pending" not in src:
+            src += " (faculty review pending)"   # curated fix (key/explanation/options) not yet faculty-approved
+        st.caption(f"{badge} · Source: {src}" + (f" · model: {q['model']}" if q.get("model") else "")
                    + f" · Target time: {lo}-{hi}s")
         # model text rendered as markdown only (tables ok); raw HTML is never enabled
         st.markdown(q["question_text"].replace("\n", "  \n") if "|" not in q["question_text"] else q["question_text"])
