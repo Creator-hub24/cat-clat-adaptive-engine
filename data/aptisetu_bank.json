@@ -3,7 +3,7 @@
     "version": 1,
     "source": "Creator-hub24/aptisetu data/cat.json (CAT MCQ only)",
     "author": "Vaibhav Gupta",
-    "updated_at": "2026-12-09T18:39:35.506619+00:00"
+    "updated_at": "2026-12-09T18:43:51.814586+00:00"
   },
   "questions": [
     {
@@ -12149,9 +12149,9 @@
       "question_text": "Passage: Soils hold more carbon than the atmosphere and all living plants combined, and small changes in the amount they store could matter a great deal for the climate. This simple fact has made soil carbon an attractive target for policy. Farmers who adopt practices said to increase it, such as reduced tillage, cover crops or the spreading of compost, can in some places sell credits to companies seeking to offset their emissions. The idea is appealing: agriculture, usually counted among the sources of greenhouse gases, could become part of the solution, and farmers would be paid for improving their land.\nThe difficulty lies in measurement. The carbon content of soil varies enormously from one metre to the next, depending on texture, moisture, past use and the activity of roots and microbes. A change of the size that a new practice might produce in a few years is small compared with this variation, so detecting it requires many samples, taken to a consistent depth, before and after the change. Such sampling is expensive, and many credit schemes rely instead on models that predict the gain from the practice adopted. The models are calibrated on field trials, but the trials were conducted on particular soils in particular climates, and their results do not always transfer.\nDepth adds a further complication. Some early studies of reduced tillage found that carbon increased near the surface, where most samples were taken, but later work that sampled more deeply found that much of this gain was offset by losses lower down. Ploughing had mixed carbon through the soil; stopping it concentrated carbon near the top without necessarily increasing the total. A scheme that pays for surface gains may thus pay for a redistribution rather than an addition.\nThere is also the question of permanence. Carbon stored in soil can be released again if practices change, if the land is sold to a farmer with different methods, or if a warmer climate speeds the decomposition of organic matter. An emission avoided by not burning fuel stays avoided; carbon added to soil remains there only as long as the conditions that put it there persist. Credit schemes address this by requiring commitments over many years or by holding back a share of credits as insurance, but neither device can guarantee what will happen to a field over the century or more during which the offset emission continues to warm the planet.\nNone of this means that practices which build soil carbon are worthless. Many of them improve fertility, reduce erosion and help soils retain water, benefits that justify them regardless of their effect on the climate. The problem lies in treating the carbon they store as equivalent to a tonne of emissions avoided, so that a company may continue to emit in exchange for gains that are uncertain in size and duration. Soil carbon may be best regarded as a valuable addition to efforts to cut emissions rather than a substitute for them.\n\nAccording to the passage, why do many credit schemes rely on models rather than direct measurement?",
       "options": {
         "A": "Farmers refuse to allow sampling on their land, fearing that the results could reduce their credits.",
-        "B": "Models are required by law, since regulators do not accept direct measurements of soil carbon.",
+        "B": "Models are required by regulators who reject direct measurements of soil carbon.",
         "C": "Detecting small changes against large natural variation requires extensive and costly sampling.",
-        "D": "Soil samples cannot be taken below the surface, so direct measurement misses most stored carbon."
+        "D": "Soil sampling stops at the surface and misses the carbon stored deeper down."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -12166,7 +12166,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f4e8066c048eefd61995193340f056deccac4711c38830125bb58cfb82d6f7f8"
+      "text_hash": "9fbf2d0a6526f87211a55e30a0008ebcf4b68cba2859324431f73d71d3a36ca5"
     },
     {
       "id": "AS-VR-S1-14",
@@ -12176,10 +12176,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Soils hold more carbon than the atmosphere and all living plants combined, and small changes in the amount they store could matter a great deal for the climate. This simple fact has made soil carbon an attractive target for policy. Farmers who adopt practices said to increase it, such as reduced tillage, cover crops or the spreading of compost, can in some places sell credits to companies seeking to offset their emissions. The idea is appealing: agriculture, usually counted among the sources of greenhouse gases, could become part of the solution, and farmers would be paid for improving their land.\nThe difficulty lies in measurement. The carbon content of soil varies enormously from one metre to the next, depending on texture, moisture, past use and the activity of roots and microbes. A change of the size that a new practice might produce in a few years is small compared with this variation, so detecting it requires many samples, taken to a consistent depth, before and after the change. Such sampling is expensive, and many credit schemes rely instead on models that predict the gain from the practice adopted. The models are calibrated on field trials, but the trials were conducted on particular soils in particular climates, and their results do not always transfer.\nDepth adds a further complication. Some early studies of reduced tillage found that carbon increased near the surface, where most samples were taken, but later work that sampled more deeply found that much of this gain was offset by losses lower down. Ploughing had mixed carbon through the soil; stopping it concentrated carbon near the top without necessarily increasing the total. A scheme that pays for surface gains may thus pay for a redistribution rather than an addition.\nThere is also the question of permanence. Carbon stored in soil can be released again if practices change, if the land is sold to a farmer with different methods, or if a warmer climate speeds the decomposition of organic matter. An emission avoided by not burning fuel stays avoided; carbon added to soil remains there only as long as the conditions that put it there persist. Credit schemes address this by requiring commitments over many years or by holding back a share of credits as insurance, but neither device can guarantee what will happen to a field over the century or more during which the offset emission continues to warm the planet.\nNone of this means that practices which build soil carbon are worthless. Many of them improve fertility, reduce erosion and help soils retain water, benefits that justify them regardless of their effect on the climate. The problem lies in treating the carbon they store as equivalent to a tonne of emissions avoided, so that a company may continue to emit in exchange for gains that are uncertain in size and duration. Soil carbon may be best regarded as a valuable addition to efforts to cut emissions rather than a substitute for them.\n\nThe finding about reduced tillage described in the third paragraph implies that:",
       "options": {
-        "A": "deeper soil layers contain no carbon, since ploughing had moved all of it close to the surface",
+        "A": "deeper soil layers hold no carbon, ploughing having moved it close to the surface",
         "B": "a measured increase in surface carbon need not mean that the soil as a whole holds more carbon",
-        "C": "ploughing increases the total carbon stored in soil by mixing organic matter down through it",
-        "D": "reduced tillage always lowers the total amount of carbon in soil, since surface gains are outweighed below"
+        "C": "ploughing increases the total carbon stored in soil by mixing organic matter down through the layers",
+        "D": "reduced tillage always lowers the total amount of carbon in soil"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -12194,7 +12194,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "5c16c3b8543f6a8122d3b8116954ad778cb0503860858af2815b3a3fb8cfc1c9"
+      "text_hash": "5f801e4f06fb8dbeb3b4aa33a388dd55f60c2ac33e377b1c802247f189617beb"
     },
     {
       "id": "AS-VR-S1-15",
@@ -12205,9 +12205,9 @@
       "question_text": "Passage: Soils hold more carbon than the atmosphere and all living plants combined, and small changes in the amount they store could matter a great deal for the climate. This simple fact has made soil carbon an attractive target for policy. Farmers who adopt practices said to increase it, such as reduced tillage, cover crops or the spreading of compost, can in some places sell credits to companies seeking to offset their emissions. The idea is appealing: agriculture, usually counted among the sources of greenhouse gases, could become part of the solution, and farmers would be paid for improving their land.\nThe difficulty lies in measurement. The carbon content of soil varies enormously from one metre to the next, depending on texture, moisture, past use and the activity of roots and microbes. A change of the size that a new practice might produce in a few years is small compared with this variation, so detecting it requires many samples, taken to a consistent depth, before and after the change. Such sampling is expensive, and many credit schemes rely instead on models that predict the gain from the practice adopted. The models are calibrated on field trials, but the trials were conducted on particular soils in particular climates, and their results do not always transfer.\nDepth adds a further complication. Some early studies of reduced tillage found that carbon increased near the surface, where most samples were taken, but later work that sampled more deeply found that much of this gain was offset by losses lower down. Ploughing had mixed carbon through the soil; stopping it concentrated carbon near the top without necessarily increasing the total. A scheme that pays for surface gains may thus pay for a redistribution rather than an addition.\nThere is also the question of permanence. Carbon stored in soil can be released again if practices change, if the land is sold to a farmer with different methods, or if a warmer climate speeds the decomposition of organic matter. An emission avoided by not burning fuel stays avoided; carbon added to soil remains there only as long as the conditions that put it there persist. Credit schemes address this by requiring commitments over many years or by holding back a share of credits as insurance, but neither device can guarantee what will happen to a field over the century or more during which the offset emission continues to warm the planet.\nNone of this means that practices which build soil carbon are worthless. Many of them improve fertility, reduce erosion and help soils retain water, benefits that justify them regardless of their effect on the climate. The problem lies in treating the carbon they store as equivalent to a tonne of emissions avoided, so that a company may continue to emit in exchange for gains that are uncertain in size and duration. Soil carbon may be best regarded as a valuable addition to efforts to cut emissions rather than a substitute for them.\n\nThe author's contrast between avoided fuel emissions and stored soil carbon in the fourth paragraph assumes that:",
       "options": {
         "A": "farmers are generally dishonest about their practices and are likely to resume ploughing once their credits are paid",
-        "B": "soil carbon credits are cheaper than other offsets, which is why companies prefer them to cutting their own emissions",
+        "B": "soil carbon credits are cheaper than other offsets and preferred by companies to cutting their own emissions",
         "C": "the warming effect of an emission that a credit offsets continues over a period long enough for stored soil carbon to be released",
-        "D": "warmer climates slow down the decomposition of organic matter in soil, so stored soil carbon becomes more secure as the planet heats up"
+        "D": "warmer climates slow down the decomposition of organic matter in soil and make stored soil carbon more secure as the planet heats up"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -12222,7 +12222,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "9169d3d4b7c25dd4d4adbd6e13cc7c4a586967d9ff5349eed4f190c33f01d8e1"
+      "text_hash": "da3ff14b904bbe1bdfd8ca49d0b75325c9a024b7c887ccce4b958c7eb2f46ceb"
     },
     {
       "id": "AS-VR-S1-16",
@@ -12233,9 +12233,9 @@
       "question_text": "Passage: Soils hold more carbon than the atmosphere and all living plants combined, and small changes in the amount they store could matter a great deal for the climate. This simple fact has made soil carbon an attractive target for policy. Farmers who adopt practices said to increase it, such as reduced tillage, cover crops or the spreading of compost, can in some places sell credits to companies seeking to offset their emissions. The idea is appealing: agriculture, usually counted among the sources of greenhouse gases, could become part of the solution, and farmers would be paid for improving their land.\nThe difficulty lies in measurement. The carbon content of soil varies enormously from one metre to the next, depending on texture, moisture, past use and the activity of roots and microbes. A change of the size that a new practice might produce in a few years is small compared with this variation, so detecting it requires many samples, taken to a consistent depth, before and after the change. Such sampling is expensive, and many credit schemes rely instead on models that predict the gain from the practice adopted. The models are calibrated on field trials, but the trials were conducted on particular soils in particular climates, and their results do not always transfer.\nDepth adds a further complication. Some early studies of reduced tillage found that carbon increased near the surface, where most samples were taken, but later work that sampled more deeply found that much of this gain was offset by losses lower down. Ploughing had mixed carbon through the soil; stopping it concentrated carbon near the top without necessarily increasing the total. A scheme that pays for surface gains may thus pay for a redistribution rather than an addition.\nThere is also the question of permanence. Carbon stored in soil can be released again if practices change, if the land is sold to a farmer with different methods, or if a warmer climate speeds the decomposition of organic matter. An emission avoided by not burning fuel stays avoided; carbon added to soil remains there only as long as the conditions that put it there persist. Credit schemes address this by requiring commitments over many years or by holding back a share of credits as insurance, but neither device can guarantee what will happen to a field over the century or more during which the offset emission continues to warm the planet.\nNone of this means that practices which build soil carbon are worthless. Many of them improve fertility, reduce erosion and help soils retain water, benefits that justify them regardless of their effect on the climate. The problem lies in treating the carbon they store as equivalent to a tonne of emissions avoided, so that a company may continue to emit in exchange for gains that are uncertain in size and duration. Soil carbon may be best regarded as a valuable addition to efforts to cut emissions rather than a substitute for them.\n\nWhich of the following best summarises the author's conclusion?",
       "options": {
         "A": "Soil carbon practices have real benefits, but their carbon gains are too uncertain to be treated as equivalent to avoided emissions.",
-        "B": "Practices that increase soil carbon should be abandoned, since their gains are uncertain in size and may not last.",
-        "C": "Soil carbon credits are fraudulent and should be banned, because companies use them to keep emitting without any real cost.",
-        "D": "Better models calibrated on many more field trials will soon make soil carbon credits fully reliable substitutes for cutting emissions."
+        "B": "Practices that increase soil carbon should be abandoned, their gains being uncertain in size and duration.",
+        "C": "Soil carbon credits are fraudulent and should be banned to stop companies from emitting at no real cost.",
+        "D": "Better models calibrated on many more field trials will soon turn soil carbon credits into reliable substitutes for cutting emissions."
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -12250,7 +12250,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "9cf748db69c84bc84697adeeb723ab2d099fc3ea69fc0a7afe54b3c53e524f7f"
+      "text_hash": "02a63dc8037253ffd7a327d1926e9f23d7905015ddaaf80c93bceca790752d19"
     },
     {
       "id": "AS-VR-S2-01",
@@ -12260,10 +12260,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: For most of the twentieth century, a newspaper sold two products at once. It sold news to readers and it sold readers to advertisers, and the second sale paid for most of the first. The arrangement had a curious consequence: the paper's revenue depended on how many people bought it, but not much on which articles they read. A reader who bought the paper for the sports results subsidised the foreign correspondent whose dispatches she never opened. Editors could therefore publish reporting that few people wanted, on the reasonable assumption that the bundle as a whole would sell.\nDigital distribution unbundled the product. Each article now travels separately, through search engines and social feeds, and each can be measured: how many people clicked, how long they stayed, whether they shared it. Advertising, too, is sold against individual pages rather than the publication as a whole. The subsidy that once flowed invisibly from popular sections to unpopular ones has become visible, and an article that attracts few readers is now recognisable as a cost rather than as part of a package.\nIt would be easy to conclude that measurement has simply made news more trivial, and there is some evidence of this. But the more interesting effect is on what counts as an audience. A local council meeting, reported in print, reached every subscriber who glanced at the page; reported online, it reaches the few hundred people who search for it. Those few hundred may be precisely the people who care most: residents affected by a planning decision, officials whose conduct is under scrutiny. Measured by clicks the report is a failure; measured by its consequences it may be among the most valuable things the publication does. The metrics are not wrong about how many people read the article. They are silent on why it mattered.\nSome publications have responded by moving towards subscriptions, on the theory that readers who pay directly will value the reporting that advertising cannot support. The model has succeeded for a small number of national titles with large and affluent audiences. For most local outlets the numbers are harder. A town of fifty thousand people may contain enough readers to support a newspaper through advertising but not enough willing subscribers to sustain a newsroom, especially when much of what the paper reports can be found, in summary, for free elsewhere.\nThe result is a peculiar pattern of abundance and scarcity. National and international news, which is reported by many outlets and can be monetised at scale, is more plentiful than ever. Reporting on institutions that affect small populations, such as school boards, district courts and municipal budgets, has thinned in many places to almost nothing. This is not a failure of demand in the usual sense. It reflects the loss of a mechanism that once allowed the many to pay, unknowingly, for information whose value lay in its use by the few.\n\nThe main argument of the passage is that:",
       "options": {
-        "A": "advertisers are responsible for the decline of foreign reporting, since they now pay only for individual pages that attract many readers",
-        "B": "subscriptions are the best solution to the problems of local journalism, because readers who pay directly will value reporting that advertising cannot support",
+        "A": "advertisers are responsible for the decline of foreign reporting by paying for individual pages that attract many readers",
+        "B": "subscriptions are the best solution to the problems of local journalism, with readers who pay directly valuing reporting that advertising does not support",
         "C": "the unbundling of news has removed a hidden cross-subsidy, leaving reporting valuable to small, concerned audiences without a means of support",
-        "D": "digital media have made all news coverage more trivial, since every article is now judged by its clicks and shares"
+        "D": "digital media have made news coverage more trivial by judging each article by its clicks and shares"
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -12278,7 +12278,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "134f279dccae2b029e9cb0a761697d37b85a83f0061274c5dcf1fb9ad71f7b65"
+      "text_hash": "337b4e71c68b180ed23f4c0bff552ed02a89f459b81a30adfd631cd6358ed8c8"
     },
     {
       "id": "AS-VR-S2-02",
@@ -12290,8 +12290,8 @@
       "options": {
         "A": "click counts are frequently inaccurate and overstate how many people actually read local reporting online",
         "B": "the value of some reporting lies in its effects through a small readership rather than in the size of that readership",
-        "C": "local readers do not use the internet, so online figures understate how many of them follow council meetings",
-        "D": "editors should ignore audience data entirely, and decide what to publish only on the basis of each article's civic importance"
+        "C": "local readers do not use the internet, and online figures understate how many follow council meetings",
+        "D": "editors should ignore audience data entirely and decide what to publish on the basis of each article's civic importance"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -12306,7 +12306,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "fcff7e584a99c7d3556466646dfa10e99ec562e442aeb1feac70fb1e940812e9"
+      "text_hash": "818502038068b11312ac164011fa745dad84a789421a979a832b027a03b2038c"
     },
     {
       "id": "AS-VR-S2-03",
@@ -12317,9 +12317,9 @@
       "question_text": "Passage: For most of the twentieth century, a newspaper sold two products at once. It sold news to readers and it sold readers to advertisers, and the second sale paid for most of the first. The arrangement had a curious consequence: the paper's revenue depended on how many people bought it, but not much on which articles they read. A reader who bought the paper for the sports results subsidised the foreign correspondent whose dispatches she never opened. Editors could therefore publish reporting that few people wanted, on the reasonable assumption that the bundle as a whole would sell.\nDigital distribution unbundled the product. Each article now travels separately, through search engines and social feeds, and each can be measured: how many people clicked, how long they stayed, whether they shared it. Advertising, too, is sold against individual pages rather than the publication as a whole. The subsidy that once flowed invisibly from popular sections to unpopular ones has become visible, and an article that attracts few readers is now recognisable as a cost rather than as part of a package.\nIt would be easy to conclude that measurement has simply made news more trivial, and there is some evidence of this. But the more interesting effect is on what counts as an audience. A local council meeting, reported in print, reached every subscriber who glanced at the page; reported online, it reaches the few hundred people who search for it. Those few hundred may be precisely the people who care most: residents affected by a planning decision, officials whose conduct is under scrutiny. Measured by clicks the report is a failure; measured by its consequences it may be among the most valuable things the publication does. The metrics are not wrong about how many people read the article. They are silent on why it mattered.\nSome publications have responded by moving towards subscriptions, on the theory that readers who pay directly will value the reporting that advertising cannot support. The model has succeeded for a small number of national titles with large and affluent audiences. For most local outlets the numbers are harder. A town of fifty thousand people may contain enough readers to support a newspaper through advertising but not enough willing subscribers to sustain a newsroom, especially when much of what the paper reports can be found, in summary, for free elsewhere.\nThe result is a peculiar pattern of abundance and scarcity. National and international news, which is reported by many outlets and can be monetised at scale, is more plentiful than ever. Reporting on institutions that affect small populations, such as school boards, district courts and municipal budgets, has thinned in many places to almost nothing. This is not a failure of demand in the usual sense. It reflects the loss of a mechanism that once allowed the many to pay, unknowingly, for information whose value lay in its use by the few.\n\nWhich of the following situations most closely parallels the \"mechanism\" whose loss is described in the final paragraph?",
       "options": {
         "A": "A single membership fee at a public library pays for the whole collection, including specialised reference works that few members ever consult.",
-        "B": "A streaming service charges subscribers a separate fee for each film they watch, so that popular films earn the most revenue.",
+        "B": "A streaming service charges subscribers a separate fee for each film they watch, with popular films earning the most revenue.",
         "C": "A software firm offers a free version of its product supported by advertising, alongside a paid version without advertisements.",
-        "D": "A charity asks each of its donors to fund a specific project of their own choosing, so that every project is paid for only by the people who care about it most."
+        "D": "A charity asks each of its donors to fund a specific project of their own choosing, and each project is paid for by the people who care about it most."
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -12334,7 +12334,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "4ac17121c98862fe08e3aec602abd940275611b7b5e4b864284dad3270feb9b9"
+      "text_hash": "ef9f72ad5ebc7be46bb848ade9b0fee63cfc8847ebc99d986201f6560b7c3e1c"
     },
     {
       "id": "AS-VR-S2-04",
@@ -12344,10 +12344,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: For most of the twentieth century, a newspaper sold two products at once. It sold news to readers and it sold readers to advertisers, and the second sale paid for most of the first. The arrangement had a curious consequence: the paper's revenue depended on how many people bought it, but not much on which articles they read. A reader who bought the paper for the sports results subsidised the foreign correspondent whose dispatches she never opened. Editors could therefore publish reporting that few people wanted, on the reasonable assumption that the bundle as a whole would sell.\nDigital distribution unbundled the product. Each article now travels separately, through search engines and social feeds, and each can be measured: how many people clicked, how long they stayed, whether they shared it. Advertising, too, is sold against individual pages rather than the publication as a whole. The subsidy that once flowed invisibly from popular sections to unpopular ones has become visible, and an article that attracts few readers is now recognisable as a cost rather than as part of a package.\nIt would be easy to conclude that measurement has simply made news more trivial, and there is some evidence of this. But the more interesting effect is on what counts as an audience. A local council meeting, reported in print, reached every subscriber who glanced at the page; reported online, it reaches the few hundred people who search for it. Those few hundred may be precisely the people who care most: residents affected by a planning decision, officials whose conduct is under scrutiny. Measured by clicks the report is a failure; measured by its consequences it may be among the most valuable things the publication does. The metrics are not wrong about how many people read the article. They are silent on why it mattered.\nSome publications have responded by moving towards subscriptions, on the theory that readers who pay directly will value the reporting that advertising cannot support. The model has succeeded for a small number of national titles with large and affluent audiences. For most local outlets the numbers are harder. A town of fifty thousand people may contain enough readers to support a newspaper through advertising but not enough willing subscribers to sustain a newsroom, especially when much of what the paper reports can be found, in summary, for free elsewhere.\nThe result is a peculiar pattern of abundance and scarcity. National and international news, which is reported by many outlets and can be monetised at scale, is more plentiful than ever. Reporting on institutions that affect small populations, such as school boards, district courts and municipal budgets, has thinned in many places to almost nothing. This is not a failure of demand in the usual sense. It reflects the loss of a mechanism that once allowed the many to pay, unknowingly, for information whose value lay in its use by the few.\n\nAccording to the passage, subscriptions are a difficult model for most local outlets because:",
       "options": {
-        "A": "local readers are unwilling to pay for any news at all, preferring the free summaries they find elsewhere",
+        "A": "local readers are unwilling to pay for any news, preferring the free summaries they find elsewhere",
         "B": "a small population may not provide enough paying subscribers, particularly when summaries are available for free",
         "C": "national titles prevent local outlets from offering subscriptions by dominating the market for paying readers",
-        "D": "advertisers refuse to support subscription papers, so local outlets that switch to subscriptions lose their main income"
+        "D": "advertisers refuse to support subscription papers, and outlets that switch to subscriptions lose their main income"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -12362,7 +12362,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "3b305b46bef89dfa918d445ff35a36f5bbffe28292caeabcd9b3b1214037e8c9"
+      "text_hash": "e61964455afc2c0ea1e15a2ebdb6291a081a673f24b0e47793427f706a9caee2"
     },
     {
       "id": "AS-VR-S2-05",
@@ -12373,9 +12373,9 @@
       "question_text": "Passage: The domestication of plants and animals is usually told as a story of human mastery. People selected the wild grasses whose seeds stayed on the stalk, the wolves that tolerated their presence, the goats that could be penned, and over many generations they turned these species into crops and livestock suited to human purposes. The story is not false, but it describes only one direction of a relationship in which influence ran both ways.\nConsider the cereals. Harvesting a wild grass whose seeds stay attached to the stalk until cut favours plants with that trait, because those are the seeds that end up in the next year's planting. The early farmers who did this were not necessarily aiming at the result; they were simply harvesting what was easiest to gather, and the plants that suited the method multiplied. At the same time, the crops reshaped the people who grew them. Settled cultivation required fixed dwellings, storage, the defence of fields and a calendar organised around sowing and harvest. Skeletal remains from early farming communities often show signs of heavier labour, poorer dental health and shorter stature than those of the foragers who preceded them. If domestication was a bargain, the human side of it was not obviously advantageous in the short term.\nThis has led some writers to describe domestication as something done to humans as much as by them, and to note with some irony that wheat now covers vast areas of the earth, cared for by a species that devotes enormous effort to its propagation. The image is provocative, but it should not be taken literally. Plants have no intentions, and talk of wheat domesticating people is a metaphor for the fact that a practice, once adopted, created conditions that made it hard to abandon. Growing populations depended on the harvest; land cleared for fields could no longer support the game and wild plants that foragers had used; knowledge of foraging faded within a few generations. The trap, if it was one, was built from the accumulated consequences of reasonable choices.\nThe two-way view also changes how we think about animals. Dogs, it now seems likely, were not simply captured and tamed. Wolves that were less fearful of people could scavenge around their camps, and over time such populations diverged from their wilder relatives. Humans selected dogs, but dogs also selected humans: the groups that tolerated them gained protection and help in hunting, and these benefits may have shaped which communities flourished.\nNone of this denies that humans, unlike their crops and animals, could reflect on what they were doing. But reflection came late in a process that had begun without anyone intending it. The history of domestication may be better understood as the gradual formation of a partnership whose terms neither party chose than as the triumph of human design over nature.\n\nWhich of the following best states the main point of the passage?",
       "options": {
         "A": "Wheat, in a literal sense, domesticated human beings, using farmers to spread itself across vast areas of the earth.",
-        "B": "Domestication was a deliberate human project that succeeded completely in turning wild species into crops and livestock suited entirely to human purposes.",
+        "B": "Domestication was a deliberate human project in which people turned wild species, over many generations, into crops and livestock suited to their purposes.",
         "C": "Domestication was a reciprocal process in which humans were reshaped by the species they cultivated, largely without intending the outcome.",
-        "D": "Early farmers were healthier than the foragers who preceded them, which is why settled cultivation spread so widely."
+        "D": "Early farmers were healthier than the foragers who preceded them, and settled cultivation spread for that reason."
       },
       "correct_answer": "C",
       "trap_type": "-",
@@ -12390,7 +12390,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "00f3b7dd13cc30bbb08531f1a938a7dc7757533782d90243722b23fffd4f1314"
+      "text_hash": "b1fba6a9edf29e8d78aed5d0d6e80fea23f2fdc4fd20a2868f751f29df0db27f"
     },
     {
       "id": "AS-VR-S2-06",
@@ -12400,9 +12400,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: The domestication of plants and animals is usually told as a story of human mastery. People selected the wild grasses whose seeds stayed on the stalk, the wolves that tolerated their presence, the goats that could be penned, and over many generations they turned these species into crops and livestock suited to human purposes. The story is not false, but it describes only one direction of a relationship in which influence ran both ways.\nConsider the cereals. Harvesting a wild grass whose seeds stay attached to the stalk until cut favours plants with that trait, because those are the seeds that end up in the next year's planting. The early farmers who did this were not necessarily aiming at the result; they were simply harvesting what was easiest to gather, and the plants that suited the method multiplied. At the same time, the crops reshaped the people who grew them. Settled cultivation required fixed dwellings, storage, the defence of fields and a calendar organised around sowing and harvest. Skeletal remains from early farming communities often show signs of heavier labour, poorer dental health and shorter stature than those of the foragers who preceded them. If domestication was a bargain, the human side of it was not obviously advantageous in the short term.\nThis has led some writers to describe domestication as something done to humans as much as by them, and to note with some irony that wheat now covers vast areas of the earth, cared for by a species that devotes enormous effort to its propagation. The image is provocative, but it should not be taken literally. Plants have no intentions, and talk of wheat domesticating people is a metaphor for the fact that a practice, once adopted, created conditions that made it hard to abandon. Growing populations depended on the harvest; land cleared for fields could no longer support the game and wild plants that foragers had used; knowledge of foraging faded within a few generations. The trap, if it was one, was built from the accumulated consequences of reasonable choices.\nThe two-way view also changes how we think about animals. Dogs, it now seems likely, were not simply captured and tamed. Wolves that were less fearful of people could scavenge around their camps, and over time such populations diverged from their wilder relatives. Humans selected dogs, but dogs also selected humans: the groups that tolerated them gained protection and help in hunting, and these benefits may have shaped which communities flourished.\nNone of this denies that humans, unlike their crops and animals, could reflect on what they were doing. But reflection came late in a process that had begun without anyone intending it. The history of domestication may be better understood as the gradual formation of a partnership whose terms neither party chose than as the triumph of human design over nature.\n\nThe author's comment that \"the trap, if it was one, was built from the accumulated consequences of reasonable choices\" suggests that:",
       "options": {
-        "A": "foraging was always more productive than farming, so the switch to agriculture lowered food supplies everywhere",
+        "A": "foraging was more productive than farming, and the switch to agriculture lowered food supplies",
         "B": "the difficulty of returning to foraging arose from cumulative effects rather than from any single mistaken decision",
-        "C": "early farmers were foolish to adopt agriculture, since its costs to their health were obvious from the start",
+        "C": "early farmers were foolish to adopt agriculture when its costs to their health were obvious from the start",
         "D": "agriculture was imposed on early foraging communities by outsiders who wanted to control their land and their harvests"
       },
       "correct_answer": "B",
@@ -12418,7 +12418,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "a1ef92578c10a63efe50d545a8ebdfb515a443896d8920277e3e5a69cf8ba30c"
+      "text_hash": "dc9f76a976541c6b34bc735cc5e897c68342a86fdd9f4e35afe5f571280be729"
     },
     {
       "id": "AS-VR-S2-07",
@@ -12452,10 +12452,10 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: The domestication of plants and animals is usually told as a story of human mastery. People selected the wild grasses whose seeds stayed on the stalk, the wolves that tolerated their presence, the goats that could be penned, and over many generations they turned these species into crops and livestock suited to human purposes. The story is not false, but it describes only one direction of a relationship in which influence ran both ways.\nConsider the cereals. Harvesting a wild grass whose seeds stay attached to the stalk until cut favours plants with that trait, because those are the seeds that end up in the next year's planting. The early farmers who did this were not necessarily aiming at the result; they were simply harvesting what was easiest to gather, and the plants that suited the method multiplied. At the same time, the crops reshaped the people who grew them. Settled cultivation required fixed dwellings, storage, the defence of fields and a calendar organised around sowing and harvest. Skeletal remains from early farming communities often show signs of heavier labour, poorer dental health and shorter stature than those of the foragers who preceded them. If domestication was a bargain, the human side of it was not obviously advantageous in the short term.\nThis has led some writers to describe domestication as something done to humans as much as by them, and to note with some irony that wheat now covers vast areas of the earth, cared for by a species that devotes enormous effort to its propagation. The image is provocative, but it should not be taken literally. Plants have no intentions, and talk of wheat domesticating people is a metaphor for the fact that a practice, once adopted, created conditions that made it hard to abandon. Growing populations depended on the harvest; land cleared for fields could no longer support the game and wild plants that foragers had used; knowledge of foraging faded within a few generations. The trap, if it was one, was built from the accumulated consequences of reasonable choices.\nThe two-way view also changes how we think about animals. Dogs, it now seems likely, were not simply captured and tamed. Wolves that were less fearful of people could scavenge around their camps, and over time such populations diverged from their wilder relatives. Humans selected dogs, but dogs also selected humans: the groups that tolerated them gained protection and help in hunting, and these benefits may have shaped which communities flourished.\nNone of this denies that humans, unlike their crops and animals, could reflect on what they were doing. But reflection came late in a process that had begun without anyone intending it. The history of domestication may be better understood as the gradual formation of a partnership whose terms neither party chose than as the triumph of human design over nature.\n\nThe author's use of skeletal evidence in the second paragraph to suggest that domestication was not \"obviously advantageous\" to early farmers assumes that:",
       "options": {
-        "A": "shorter stature is always caused by heavier labour, rather than by diet, disease or any other condition of life",
+        "A": "shorter stature among farmers was caused by heavier labour rather than by diet or disease",
         "B": "the skeletal differences reflect the farmers' way of life rather than differences in the populations that happened to be sampled",
-        "C": "foragers never suffered at any time from poor health, heavy labour or shortages of food before farming reached their region of the world",
-        "D": "early farmers kept careful records of their health, which confirm what their skeletal remains suggest about them"
+        "C": "foragers were free of poor health, heavy labour and food shortages in the centuries before farming reached their region of the world",
+        "D": "early farmers kept careful records of their health, and those records confirm what their skeletal remains suggest about them"
       },
       "correct_answer": "B",
       "trap_type": "-",
@@ -12470,7 +12470,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "b78b31739ce6ae805dfdb4e8708317b502f5615ce2f2c847d5df311dba674eae"
+      "text_hash": "1b20afb26ace0aac881893f253498e88c559cda05a0ba734b0b503fc315a7a44"
     },
     {
       "id": "AS-VR-S2-09",
@@ -12480,9 +12480,9 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Musicians have long been wary of explanations of music, and their wariness is often mistaken for anti-intellectualism. It is not. Few performers object to analysis that describes how a piece is built: the key relationships that organise a sonata, the rhythmic patterns that give a dance its character. What they resist is the suggestion that such description accounts for why the music moves us, as though one could understand a joke by diagramming its grammar.\nThe suspicion has some basis. Analysis is good at identifying features that recur, because recurrence is what makes a feature visible. It is less good at the particular moment in a performance where a phrase is held a fraction longer than expected and a listener's breath catches. That effect depends on the expectation the music has built up, on the performer's timing and on the listener's attention at that instant, and a description of the score cannot capture it, because the score does not contain it. Two performances of the same notes can produce entirely different experiences, and the difference lies largely in features that notation leaves undetermined. A composer can mark a pause or a slowing, but not its exact length, and the same marking is realised differently by every performer who has ever played it.\nYet the resistance can be overstated. Listeners who learn to hear the structure of a piece often report that their experience deepens rather than diminishes. Knowing that a theme will return, transformed, after a long departure allows a listener to feel the return as a homecoming rather than as a repetition. Analysis, in such cases, does not explain the emotion so much as prepare the ground for it. It trains the listener to perceive relationships that the untrained ear passes over, and the perception is itself part of what is felt.\nThere is also a more modest role for explanation, which is to make articulate what performers already know. Teachers who can say why a passage should be shaped one way rather than another pass on more than those who can only demonstrate, because the student can carry the reasoning to music the teacher never played. Such reasoning is rarely complete; it typically stops at a point where the teacher says that it simply sounds better. But a partial explanation that guides practice is not worthless merely because it does not reach all the way down.\nThe dispute may thus rest on a confusion about what explanation is for. If it is meant to replace the experience of music with an account that could be understood without listening, it will fail, and musicians are right to resist it. If it is meant to direct attention, refine perception and transmit skill, it has a long and useful history, and the musicians who distrust it most often rely on it, without naming it, every time they teach.\n\nThe author's main purpose is to:",
       "options": {
-        "A": "prove that scores fully determine musical experience, so that analysis of notation explains all of a listener's feelings",
-        "B": "show that performers are generally anti-intellectual and resist any analysis of how a piece of music is built",
-        "C": "argue that musical analysis should be abandoned, since it cannot account for why a piece of music moves us",
+        "A": "prove that the score determines musical experience, with analysis of the notation explaining what a listener feels at each moment",
+        "B": "show that performers are generally anti-intellectual and resist analysis of how a piece of music is built",
+        "C": "argue that musical analysis should be abandoned as unable to account for why music moves us",
         "D": "clarify the conditions under which explanation of music is valuable and those under which musicians rightly resist it"
       },
       "correct_answer": "D",
@@ -12498,7 +12498,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "2b0ba3c7991cbd73519b74b5c1653d706960421dbe0709baa9872f6673e428e3"
+      "text_hash": "405d732f38fb7d22542a1707aaace7fbe3c25bd717e759138d343354202e0855"
     },
     {
       "id": "AS-VR-S2-10",
@@ -12509,8 +12509,8 @@
       "question_text": "Passage: Musicians have long been wary of explanations of music, and their wariness is often mistaken for anti-intellectualism. It is not. Few performers object to analysis that describes how a piece is built: the key relationships that organise a sonata, the rhythmic patterns that give a dance its character. What they resist is the suggestion that such description accounts for why the music moves us, as though one could understand a joke by diagramming its grammar.\nThe suspicion has some basis. Analysis is good at identifying features that recur, because recurrence is what makes a feature visible. It is less good at the particular moment in a performance where a phrase is held a fraction longer than expected and a listener's breath catches. That effect depends on the expectation the music has built up, on the performer's timing and on the listener's attention at that instant, and a description of the score cannot capture it, because the score does not contain it. Two performances of the same notes can produce entirely different experiences, and the difference lies largely in features that notation leaves undetermined. A composer can mark a pause or a slowing, but not its exact length, and the same marking is realised differently by every performer who has ever played it.\nYet the resistance can be overstated. Listeners who learn to hear the structure of a piece often report that their experience deepens rather than diminishes. Knowing that a theme will return, transformed, after a long departure allows a listener to feel the return as a homecoming rather than as a repetition. Analysis, in such cases, does not explain the emotion so much as prepare the ground for it. It trains the listener to perceive relationships that the untrained ear passes over, and the perception is itself part of what is felt.\nThere is also a more modest role for explanation, which is to make articulate what performers already know. Teachers who can say why a passage should be shaped one way rather than another pass on more than those who can only demonstrate, because the student can carry the reasoning to music the teacher never played. Such reasoning is rarely complete; it typically stops at a point where the teacher says that it simply sounds better. But a partial explanation that guides practice is not worthless merely because it does not reach all the way down.\nThe dispute may thus rest on a confusion about what explanation is for. If it is meant to replace the experience of music with an account that could be understood without listening, it will fail, and musicians are right to resist it. If it is meant to direct attention, refine perception and transmit skill, it has a long and useful history, and the musicians who distrust it most often rely on it, without naming it, every time they teach.\n\nAccording to the passage, why is analysis less successful at accounting for a phrase held \"a fraction longer than expected\"?",
       "options": {
         "A": "The effect depends on features of performance and listening that the score does not record.",
-        "B": "Such moments never recur in other pieces, so analysis has no pattern from which to describe them.",
-        "C": "Listeners cannot perceive differences in timing as small as a fraction of a beat in a performance.",
+        "B": "Such moments do not recur in other pieces, leaving analysis no pattern to describe.",
+        "C": "Listeners are unable to perceive differences in timing as small as a fraction of a beat.",
         "D": "Analysts dislike discussing individual performances and prefer to study the written score alone."
       },
       "correct_answer": "A",
@@ -12526,7 +12526,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "d9cbf9fcaf97d60909e0750f6ae66ca83a4e5f295e8905d6842baf957ad5bc99"
+      "text_hash": "fc80f8f0932fdb93608d8b7e450981ad06684aad77bfa2ff8c0083eeed51c1f8"
     },
     {
       "id": "AS-VR-S2-11",
@@ -12561,8 +12561,8 @@
       "question_text": "Passage: Musicians have long been wary of explanations of music, and their wariness is often mistaken for anti-intellectualism. It is not. Few performers object to analysis that describes how a piece is built: the key relationships that organise a sonata, the rhythmic patterns that give a dance its character. What they resist is the suggestion that such description accounts for why the music moves us, as though one could understand a joke by diagramming its grammar.\nThe suspicion has some basis. Analysis is good at identifying features that recur, because recurrence is what makes a feature visible. It is less good at the particular moment in a performance where a phrase is held a fraction longer than expected and a listener's breath catches. That effect depends on the expectation the music has built up, on the performer's timing and on the listener's attention at that instant, and a description of the score cannot capture it, because the score does not contain it. Two performances of the same notes can produce entirely different experiences, and the difference lies largely in features that notation leaves undetermined. A composer can mark a pause or a slowing, but not its exact length, and the same marking is realised differently by every performer who has ever played it.\nYet the resistance can be overstated. Listeners who learn to hear the structure of a piece often report that their experience deepens rather than diminishes. Knowing that a theme will return, transformed, after a long departure allows a listener to feel the return as a homecoming rather than as a repetition. Analysis, in such cases, does not explain the emotion so much as prepare the ground for it. It trains the listener to perceive relationships that the untrained ear passes over, and the perception is itself part of what is felt.\nThere is also a more modest role for explanation, which is to make articulate what performers already know. Teachers who can say why a passage should be shaped one way rather than another pass on more than those who can only demonstrate, because the student can carry the reasoning to music the teacher never played. Such reasoning is rarely complete; it typically stops at a point where the teacher says that it simply sounds better. But a partial explanation that guides practice is not worthless merely because it does not reach all the way down.\nThe dispute may thus rest on a confusion about what explanation is for. If it is meant to replace the experience of music with an account that could be understood without listening, it will fail, and musicians are right to resist it. If it is meant to direct attention, refine perception and transmit skill, it has a long and useful history, and the musicians who distrust it most often rely on it, without naming it, every time they teach.\n\nThe author would most likely agree that a teacher's explanation that \"stops at a point where the teacher says that it simply sounds better\":",
       "options": {
         "A": "shows that the teacher does not really understand the music that he or she is teaching",
-        "B": "is worthless because it is incomplete and never explains why the passage sounds better",
-        "C": "should be replaced by demonstration alone, since words cannot convey musical judgement",
+        "B": "is worthless because it is incomplete and leaves the reason unexplained",
+        "C": "should be replaced by demonstration, which conveys musical judgement better than words",
         "D": "can still be valuable if it helps the student apply the reasoning elsewhere"
       },
       "correct_answer": "D",
@@ -12578,7 +12578,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "cc4a3a952e569079a868c66166d9d91fb59af102ea588ef2128fb64106ba1269"
+      "text_hash": "94207d6e7fa344e2d0b222f3970badac96dc7ea24e36f77cf1878ef8080a626f"
     },
     {
       "id": "AS-VR-S2-13",
@@ -12589,9 +12589,9 @@
       "question_text": "Passage: Modern governments rely heavily on numbers. Unemployment rates, inflation figures, school rankings and hospital waiting times are published, debated and used to allocate resources and judge performance. The reliance is often attributed to a faith in objectivity, as though officials believed that numbers simply describe reality while words distort it. A more interesting explanation is that numbers are used precisely where trust in judgement is weak.\nWhere officials share a common background, know one another and are trusted by the public, decisions can rest on discretion. A senior civil servant may decide which schools need more funding on the basis of her experience, and her decision will be accepted because she is believed to know what she is doing. Where such trust is absent, because the public suspects favouritism or because decisions must be defended to outsiders, discretion becomes a liability. A rule that allocates funds according to a published formula protects the official from accusations of bias, even if the formula captures less than her judgement would have. The number is less accurate but more defensible.\nThis explains a pattern that might otherwise seem puzzling: quantification tends to advance not where expertise is strongest but where it is most exposed to challenge. Professions secure in their authority, such as medicine for much of the twentieth century, could resist external measurement; those whose standing was contested, or who answered to a sceptical public, adopted numbers more readily. The move to quantify can thus be read as a sign of weakness rather than strength, a way of borrowing the authority of impersonal method when personal authority is insufficient.\nThe trade has costs. A formula can only use what can be counted, and the things that are easiest to count are not always the things that matter most. Once a number determines rewards, those subject to it learn to improve the number, sometimes at the expense of what it was meant to indicate. Hospitals judged by waiting times may find ways to start the clock later; schools judged by examination results may teach to the test. The original judgement that the formula replaced would have noticed such manoeuvres; the formula cannot.\nYet it would be wrong to wish simply for a return to discretion. The trust that made discretion workable was often the trust of a narrow group in its own members, and the decisions it produced could be partial in ways that its beneficiaries did not notice. Numbers opened decisions to scrutiny by people who had previously been excluded from them. The task is not to choose between numbers and judgement but to recognise what each can and cannot do, and to resist the temptation, common to both, of treating a defensible decision as if it were a correct one.\n\nAccording to the passage, governments rely on numbers mainly because:",
       "options": {
         "A": "quantification offers a defensible basis for decisions where trust in personal judgement is weak",
-        "B": "officials lack the experience and training needed to make decisions about funding on their own",
-        "C": "the public prefers numbers to words, since words are widely believed to distort reality",
-        "D": "numbers are always more accurate than human judgement, which tends to be biased by favouritism and personal ties"
+        "B": "officials lack the experience and training needed to make decisions about school funding on their own",
+        "C": "the public prefers numbers to words, which it believes distort reality",
+        "D": "numbers are more accurate than human judgement, which favouritism and personal ties tend to bias"
       },
       "correct_answer": "A",
       "trap_type": "-",
@@ -12606,7 +12606,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "8dfd73f22d801014f1da4f390d1a00fd6e6f014a582b5e3389dafbfbb54b93c9"
+      "text_hash": "aeb7ee112a56be8075b9a6127ef113057d33a6d7acbc277899de10fab453649f"
     },
     {
       "id": "AS-VR-S2-14",
@@ -12617,8 +12617,8 @@
       "question_text": "Passage: Modern governments rely heavily on numbers. Unemployment rates, inflation figures, school rankings and hospital waiting times are published, debated and used to allocate resources and judge performance. The reliance is often attributed to a faith in objectivity, as though officials believed that numbers simply describe reality while words distort it. A more interesting explanation is that numbers are used precisely where trust in judgement is weak.\nWhere officials share a common background, know one another and are trusted by the public, decisions can rest on discretion. A senior civil servant may decide which schools need more funding on the basis of her experience, and her decision will be accepted because she is believed to know what she is doing. Where such trust is absent, because the public suspects favouritism or because decisions must be defended to outsiders, discretion becomes a liability. A rule that allocates funds according to a published formula protects the official from accusations of bias, even if the formula captures less than her judgement would have. The number is less accurate but more defensible.\nThis explains a pattern that might otherwise seem puzzling: quantification tends to advance not where expertise is strongest but where it is most exposed to challenge. Professions secure in their authority, such as medicine for much of the twentieth century, could resist external measurement; those whose standing was contested, or who answered to a sceptical public, adopted numbers more readily. The move to quantify can thus be read as a sign of weakness rather than strength, a way of borrowing the authority of impersonal method when personal authority is insufficient.\nThe trade has costs. A formula can only use what can be counted, and the things that are easiest to count are not always the things that matter most. Once a number determines rewards, those subject to it learn to improve the number, sometimes at the expense of what it was meant to indicate. Hospitals judged by waiting times may find ways to start the clock later; schools judged by examination results may teach to the test. The original judgement that the formula replaced would have noticed such manoeuvres; the formula cannot.\nYet it would be wrong to wish simply for a return to discretion. The trust that made discretion workable was often the trust of a narrow group in its own members, and the decisions it produced could be partial in ways that its beneficiaries did not notice. Numbers opened decisions to scrutiny by people who had previously been excluded from them. The task is not to choose between numbers and judgement but to recognise what each can and cannot do, and to resist the temptation, common to both, of treating a defensible decision as if it were a correct one.\n\nThe author's claim that quantification \"can thus be read as a sign of weakness rather than strength\" implies that:",
       "options": {
         "A": "professions that adopt numbers are incompetent and could not make good decisions on their own",
-        "B": "medicine has never used numbers, since doctors were always trusted to rely on their own judgement",
-        "C": "strong professions always produce better outcomes than those that are measured by formulas",
+        "B": "medicine has avoided numbers, its doctors trusted to rely on their own judgement",
+        "C": "strong professions produce better outcomes than those that are measured by formulas",
         "D": "the adoption of measurement may indicate that a profession's personal authority is contested"
       },
       "correct_answer": "D",
@@ -12634,7 +12634,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "f2c78a071569854ed3b0399863daa159210bd0ed47ad4f2b32356e124109e2f0"
+      "text_hash": "05c1ff94670bbde872d751559f673e7c7a207afe9430bdfe59655bf56049dc7e"
     },
     {
       "id": "AS-VR-S2-15",
@@ -12644,7 +12644,7 @@
       "concept_tag": "Reading Comprehension",
       "question_text": "Passage: Modern governments rely heavily on numbers. Unemployment rates, inflation figures, school rankings and hospital waiting times are published, debated and used to allocate resources and judge performance. The reliance is often attributed to a faith in objectivity, as though officials believed that numbers simply describe reality while words distort it. A more interesting explanation is that numbers are used precisely where trust in judgement is weak.\nWhere officials share a common background, know one another and are trusted by the public, decisions can rest on discretion. A senior civil servant may decide which schools need more funding on the basis of her experience, and her decision will be accepted because she is believed to know what she is doing. Where such trust is absent, because the public suspects favouritism or because decisions must be defended to outsiders, discretion becomes a liability. A rule that allocates funds according to a published formula protects the official from accusations of bias, even if the formula captures less than her judgement would have. The number is less accurate but more defensible.\nThis explains a pattern that might otherwise seem puzzling: quantification tends to advance not where expertise is strongest but where it is most exposed to challenge. Professions secure in their authority, such as medicine for much of the twentieth century, could resist external measurement; those whose standing was contested, or who answered to a sceptical public, adopted numbers more readily. The move to quantify can thus be read as a sign of weakness rather than strength, a way of borrowing the authority of impersonal method when personal authority is insufficient.\nThe trade has costs. A formula can only use what can be counted, and the things that are easiest to count are not always the things that matter most. Once a number determines rewards, those subject to it learn to improve the number, sometimes at the expense of what it was meant to indicate. Hospitals judged by waiting times may find ways to start the clock later; schools judged by examination results may teach to the test. The original judgement that the formula replaced would have noticed such manoeuvres; the formula cannot.\nYet it would be wrong to wish simply for a return to discretion. The trust that made discretion workable was often the trust of a narrow group in its own members, and the decisions it produced could be partial in ways that its beneficiaries did not notice. Numbers opened decisions to scrutiny by people who had previously been excluded from them. The task is not to choose between numbers and judgement but to recognise what each can and cannot do, and to resist the temptation, common to both, of treating a defensible decision as if it were a correct one.\n\nWhich of the following best exemplifies the problem described in the fourth paragraph?",
       "options": {
-        "A": "A government replaces a decision-making committee with an independent auditor, so that its spending can be checked by outsiders.",
+        "A": "A government replaces a decision-making committee with an independent auditor who checks its spending.",
         "B": "A school is praised by parents for its examination results, which have risen steadily in each of the last five years.",
         "C": "A city publishes crime statistics showing a steady decline in burglary, and the figures are widely reported in local newspapers as a success.",
         "D": "Police officers, assessed by the number of cases closed, begin recording minor incidents as resolved without investigating them."
@@ -12662,7 +12662,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "85b64523dcdc7c5b1788d9356f9fcba6b70ba122b44878794faf7f30be2f4fba"
+      "text_hash": "dcc4f86cdea08b7524aef6cef80c499053dfcb117fdcd29f602953f90242b4eb"
     },
     {
       "id": "AS-VR-S2-16",
@@ -12673,8 +12673,8 @@
       "question_text": "Passage: Modern governments rely heavily on numbers. Unemployment rates, inflation figures, school rankings and hospital waiting times are published, debated and used to allocate resources and judge performance. The reliance is often attributed to a faith in objectivity, as though officials believed that numbers simply describe reality while words distort it. A more interesting explanation is that numbers are used precisely where trust in judgement is weak.\nWhere officials share a common background, know one another and are trusted by the public, decisions can rest on discretion. A senior civil servant may decide which schools need more funding on the basis of her experience, and her decision will be accepted because she is believed to know what she is doing. Where such trust is absent, because the public suspects favouritism or because decisions must be defended to outsiders, discretion becomes a liability. A rule that allocates funds according to a published formula protects the official from accusations of bias, even if the formula captures less than her judgement would have. The number is less accurate but more defensible.\nThis explains a pattern that might otherwise seem puzzling: quantification tends to advance not where expertise is strongest but where it is most exposed to challenge. Professions secure in their authority, such as medicine for much of the twentieth century, could resist external measurement; those whose standing was contested, or who answered to a sceptical public, adopted numbers more readily. The move to quantify can thus be read as a sign of weakness rather than strength, a way of borrowing the authority of impersonal method when personal authority is insufficient.\nThe trade has costs. A formula can only use what can be counted, and the things that are easiest to count are not always the things that matter most. Once a number determines rewards, those subject to it learn to improve the number, sometimes at the expense of what it was meant to indicate. Hospitals judged by waiting times may find ways to start the clock later; schools judged by examination results may teach to the test. The original judgement that the formula replaced would have noticed such manoeuvres; the formula cannot.\nYet it would be wrong to wish simply for a return to discretion. The trust that made discretion workable was often the trust of a narrow group in its own members, and the decisions it produced could be partial in ways that its beneficiaries did not notice. Numbers opened decisions to scrutiny by people who had previously been excluded from them. The task is not to choose between numbers and judgement but to recognise what each can and cannot do, and to resist the temptation, common to both, of treating a defensible decision as if it were a correct one.\n\nThe final paragraph serves primarily to:",
       "options": {
         "A": "summarise the history of measurement in medicine, which resisted external measurement for much of the twentieth century",
-        "B": "argue for a return to discretionary decision-making by trusted senior officials, whose judgement captures more than any formula can",
-        "C": "reject quantification as harmful, since numbers can be gamed by the people who are judged by them",
+        "B": "argue for a return to discretionary decision-making by trusted senior officials, whose judgement captures more than a formula does",
+        "C": "reject quantification as harmful to the institutions that rely on it",
         "D": "balance the preceding criticism by noting the benefits of numbers and warning against confusing defensibility with correctness"
       },
       "correct_answer": "D",
@@ -12690,7 +12690,7 @@
       "verification": [
         "independent solve"
       ],
-      "text_hash": "699ef5e6b5827ee0d09ab7bb8b7f1844de4c49915f8f3424128748230fa79373"
+      "text_hash": "2ad1695bd93356ca39606539594b5278a6cb0151afaf7aa11ebd035e3f5075a5"
     }
   ]
 }

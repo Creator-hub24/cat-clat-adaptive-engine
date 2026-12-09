@@ -2888,7 +2888,7 @@
    "id": "AS-VR-S1-13",
    "letter": "B",
    "old": "Models are required by law.",
-   "new": "Models are required by law, since regulators do not accept direct measurements of soil carbon.",
+   "new": "Models are required by regulators who reject direct measurements of soil carbon.",
    "trap": "not stated",
    "why_wrong": "No legal requirement is mentioned; schemes choose models because sampling is expensive."
   },
@@ -2896,7 +2896,7 @@
    "id": "AS-VR-S1-13",
    "letter": "D",
    "old": "Soil samples cannot be taken below the surface.",
-   "new": "Soil samples cannot be taken below the surface, so direct measurement misses most stored carbon.",
+   "new": "Soil sampling stops at the surface and misses the carbon stored deeper down.",
    "trap": "contradiction",
    "why_wrong": "Para 3 describes later work that 'sampled more deeply'."
   },
@@ -2904,7 +2904,7 @@
    "id": "AS-VR-S1-14",
    "letter": "A",
    "old": "deeper soil layers contain no carbon",
-   "new": "deeper soil layers contain no carbon, since ploughing had moved all of it close to the surface",
+   "new": "deeper soil layers hold no carbon, ploughing having moved it close to the surface",
    "trap": "contradiction",
    "why_wrong": "Gains were 'offset by losses lower down', so deeper layers hold carbon."
   },
@@ -2912,7 +2912,7 @@
    "id": "AS-VR-S1-14",
    "letter": "C",
    "old": "ploughing increases the total carbon stored in soil",
-   "new": "ploughing increases the total carbon stored in soil by mixing organic matter down through it",
+   "new": "ploughing increases the total carbon stored in soil by mixing organic matter down through the layers",
    "trap": "not claimed",
    "why_wrong": "Ploughing is said to mix carbon through the soil, not to increase the total."
   },
@@ -2920,7 +2920,7 @@
    "id": "AS-VR-S1-14",
    "letter": "D",
    "old": "reduced tillage always lowers the total carbon in soil",
-   "new": "reduced tillage always lowers the total amount of carbon in soil, since surface gains are outweighed below",
+   "new": "reduced tillage always lowers the total amount of carbon in soil",
    "trap": "overstatement",
    "why_wrong": "The passage says only that the total does not 'necessarily' increase, not that it always falls."
   },
@@ -2936,7 +2936,7 @@
    "id": "AS-VR-S1-15",
    "letter": "B",
    "old": "soil carbon credits are cheaper than other offsets",
-   "new": "soil carbon credits are cheaper than other offsets, which is why companies prefer them to cutting their own emissions",
+   "new": "soil carbon credits are cheaper than other offsets and preferred by companies to cutting their own emissions",
    "trap": "not relied on",
    "why_wrong": "Prices of offsets play no part in the contrast between permanence of the two."
   },
@@ -2944,7 +2944,7 @@
    "id": "AS-VR-S1-15",
    "letter": "D",
    "old": "warmer climates slow the decomposition of organic matter",
-   "new": "warmer climates slow down the decomposition of organic matter in soil, so stored soil carbon becomes more secure as the planet heats up",
+   "new": "warmer climates slow down the decomposition of organic matter in soil and make stored soil carbon more secure as the planet heats up",
    "trap": "reversal",
    "why_wrong": "The passage says a warmer climate 'speeds the decomposition of organic matter'."
   },
@@ -2952,7 +2952,7 @@
    "id": "AS-VR-S1-16",
    "letter": "B",
    "old": "Practices that increase soil carbon should be abandoned.",
-   "new": "Practices that increase soil carbon should be abandoned, since their gains are uncertain in size and may not last.",
+   "new": "Practices that increase soil carbon should be abandoned, their gains being uncertain in size and duration.",
    "trap": "contradiction",
    "why_wrong": "The practices improve fertility and reduce erosion, 'benefits that justify them'."
   },
@@ -2960,7 +2960,7 @@
    "id": "AS-VR-S1-16",
    "letter": "C",
    "old": "Soil carbon credits are fraudulent and should be banned.",
-   "new": "Soil carbon credits are fraudulent and should be banned, because companies use them to keep emitting without any real cost.",
+   "new": "Soil carbon credits are fraudulent and should be banned to stop companies from emitting at no real cost.",
    "trap": "too strong",
    "why_wrong": "The author calls the gains uncertain and urges treating them as an addition, not fraud or a ban."
   },
@@ -2968,7 +2968,7 @@
    "id": "AS-VR-S1-16",
    "letter": "D",
    "old": "Better models will soon make soil carbon credits fully reliable.",
-   "new": "Better models calibrated on many more field trials will soon make soil carbon credits fully reliable substitutes for cutting emissions.",
+   "new": "Better models calibrated on many more field trials will soon turn soil carbon credits into reliable substitutes for cutting emissions.",
    "trap": "never claimed",
    "why_wrong": "The author says soil carbon is an addition to cutting emissions, 'rather than a substitute for them'."
   },
@@ -2976,7 +2976,7 @@
    "id": "AS-VR-S2-01",
    "letter": "A",
    "old": "advertisers are responsible for the decline of foreign reporting",
-   "new": "advertisers are responsible for the decline of foreign reporting, since they now pay only for individual pages that attract many readers",
+   "new": "advertisers are responsible for the decline of foreign reporting by paying for individual pages that attract many readers",
    "trap": "unsupported",
    "why_wrong": "The passage blames the loss of the bundle, not advertisers, and its focus is local reporting."
   },
@@ -2984,7 +2984,7 @@
    "id": "AS-VR-S2-01",
    "letter": "B",
    "old": "subscriptions are the best solution to the problems of local journalism",
-   "new": "subscriptions are the best solution to the problems of local journalism, because readers who pay directly will value reporting that advertising cannot support",
+   "new": "subscriptions are the best solution to the problems of local journalism, with readers who pay directly valuing reporting that advertising does not support",
    "trap": "overstatement",
    "why_wrong": "Subscriptions worked for a few national titles; 'For most local outlets the numbers are harder.'"
   },
@@ -2992,7 +2992,7 @@
    "id": "AS-VR-S2-01",
    "letter": "D",
    "old": "digital media have made all news coverage more trivial",
-   "new": "digital media have made all news coverage more trivial, since every article is now judged by its clicks and shares",
+   "new": "digital media have made news coverage more trivial by judging each article by its clicks and shares",
    "trap": "set aside",
    "why_wrong": "The author calls this conclusion 'easy' and turns to 'the more interesting effect'."
   },
@@ -3008,7 +3008,7 @@
    "id": "AS-VR-S2-02",
    "letter": "C",
    "old": "local readers do not use the internet",
-   "new": "local readers do not use the internet, so online figures understate how many of them follow council meetings",
+   "new": "local readers do not use the internet, and online figures understate how many follow council meetings",
    "trap": "unsupported",
    "why_wrong": "The passage says the few hundred interested readers do find the report online."
   },
@@ -3016,7 +3016,7 @@
    "id": "AS-VR-S2-02",
    "letter": "D",
    "old": "editors should ignore audience data entirely",
-   "new": "editors should ignore audience data entirely, and decide what to publish only on the basis of each article's civic importance",
+   "new": "editors should ignore audience data entirely and decide what to publish on the basis of each article's civic importance",
    "trap": "extreme",
    "why_wrong": "The author says metrics are silent on value, not that audience data should be ignored."
   },
@@ -3024,7 +3024,7 @@
    "id": "AS-VR-S2-03",
    "letter": "B",
    "old": "A streaming service charges extra for each film watched.",
-   "new": "A streaming service charges subscribers a separate fee for each film they watch, so that popular films earn the most revenue.",
+   "new": "A streaming service charges subscribers a separate fee for each film they watch, with popular films earning the most revenue.",
    "trap": "unbundled",
    "why_wrong": "Pay-per-item is the opposite of many paying unknowingly for what few use."
   },
@@ -3040,7 +3040,7 @@
    "id": "AS-VR-S2-03",
    "letter": "D",
    "old": "A charity asks donors to fund a specific project of their choosing.",
-   "new": "A charity asks each of its donors to fund a specific project of their own choosing, so that every project is paid for only by the people who care about it most.",
+   "new": "A charity asks each of its donors to fund a specific project of their own choosing, and each project is paid for by the people who care about it most.",
    "trap": "unbundled",
    "why_wrong": "Donors pay knowingly for chosen projects; there is no hidden subsidy from the many."
   },
@@ -3048,7 +3048,7 @@
    "id": "AS-VR-S2-04",
    "letter": "A",
    "old": "local readers are unwilling to pay for any news",
-   "new": "local readers are unwilling to pay for any news at all, preferring the free summaries they find elsewhere",
+   "new": "local readers are unwilling to pay for any news, preferring the free summaries they find elsewhere",
    "trap": "overstatement",
    "why_wrong": "The passage says there may not be 'enough willing subscribers', not that no one will pay."
   },
@@ -3064,7 +3064,7 @@
    "id": "AS-VR-S2-04",
    "letter": "D",
    "old": "advertisers refuse to support subscription papers",
-   "new": "advertisers refuse to support subscription papers, so local outlets that switch to subscriptions lose their main income",
+   "new": "advertisers refuse to support subscription papers, and outlets that switch to subscriptions lose their main income",
    "trap": "not stated",
    "why_wrong": "No advertiser boycott of subscription papers is mentioned."
   },
@@ -3080,7 +3080,7 @@
    "id": "AS-VR-S2-05",
    "letter": "B",
    "old": "Domestication was a deliberate human project that succeeded completely.",
-   "new": "Domestication was a deliberate human project that succeeded completely in turning wild species into crops and livestock suited entirely to human purposes.",
+   "new": "Domestication was a deliberate human project in which people turned wild species, over many generations, into crops and livestock suited to their purposes.",
    "trap": "qualified view",
    "why_wrong": "This is the 'human mastery' story the author says describes only one direction of the relationship."
   },
@@ -3088,7 +3088,7 @@
    "id": "AS-VR-S2-05",
    "letter": "D",
    "old": "Early farmers were healthier than foragers.",
-   "new": "Early farmers were healthier than the foragers who preceded them, which is why settled cultivation spread so widely.",
+   "new": "Early farmers were healthier than the foragers who preceded them, and settled cultivation spread for that reason.",
    "trap": "contradiction",
    "why_wrong": "Skeletal remains show heavier labour, poorer teeth and shorter stature among early farmers."
   },
@@ -3096,7 +3096,7 @@
    "id": "AS-VR-S2-06",
    "letter": "A",
    "old": "foraging was always more productive than farming",
-   "new": "foraging was always more productive than farming, so the switch to agriculture lowered food supplies everywhere",
+   "new": "foraging was more productive than farming, and the switch to agriculture lowered food supplies",
    "trap": "unsupported",
    "why_wrong": "Productivity is never compared; growing populations came to depend on the harvest."
   },
@@ -3104,7 +3104,7 @@
    "id": "AS-VR-S2-06",
    "letter": "C",
    "old": "early farmers were foolish to adopt agriculture",
-   "new": "early farmers were foolish to adopt agriculture, since its costs to their health were obvious from the start",
+   "new": "early farmers were foolish to adopt agriculture when its costs to their health were obvious from the start",
    "trap": "contradiction",
    "why_wrong": "The sentence calls them 'reasonable choices'."
   },
@@ -3120,23 +3120,23 @@
    "id": "AS-VR-S2-08",
    "letter": "A",
    "old": "shorter stature is always caused by heavier labour",
-   "new": "shorter stature is always caused by heavier labour, rather than by diet, disease or any other condition of life",
+   "new": "shorter stature among farmers was caused by heavier labour rather than by diet or disease",
    "trap": "too narrow",
-   "why_wrong": "The argument needs only that differences reflect the farming way of life, not one specific cause."
+   "why_wrong": "The argument needs only that differences reflect the farming way of life as a whole, not one specific cause."
   },
   {
    "id": "AS-VR-S2-08",
    "letter": "C",
    "old": "foragers never suffered from poor health",
-   "new": "foragers never suffered at any time from poor health, heavy labour or shortages of food before farming reached their region of the world",
+   "new": "foragers were free of poor health, heavy labour and food shortages in the centuries before farming reached their region of the world",
    "trap": "extreme",
-   "why_wrong": "The argument compares averages; it does not need foragers to have been free of all hardship."
+   "why_wrong": "The argument compares averages; it does not need foragers to have been free of hardship."
   },
   {
    "id": "AS-VR-S2-08",
    "letter": "D",
    "old": "early farmers kept careful records of their health",
-   "new": "early farmers kept careful records of their health, which confirm what their skeletal remains suggest about them",
+   "new": "early farmers kept careful records of their health, and those records confirm what their skeletal remains suggest about them",
    "trap": "irrelevant",
    "why_wrong": "The argument rests on skeletal remains, not on written records."
   },
@@ -3144,7 +3144,7 @@
    "id": "AS-VR-S2-09",
    "letter": "A",
    "old": "prove that scores fully determine musical experience",
-   "new": "prove that scores fully determine musical experience, so that analysis of notation explains all of a listener's feelings",
+   "new": "prove that the score determines musical experience, with analysis of the notation explaining what a listener feels at each moment",
    "trap": "contradiction",
    "why_wrong": "Para 2: the effect depends on features 'that notation leaves undetermined'."
   },
@@ -3152,7 +3152,7 @@
    "id": "AS-VR-S2-09",
    "letter": "B",
    "old": "show that performers are generally anti-intellectual",
-   "new": "show that performers are generally anti-intellectual and resist any analysis of how a piece of music is built",
+   "new": "show that performers are generally anti-intellectual and resist analysis of how a piece of music is built",
    "trap": "contradiction",
    "why_wrong": "Para 1: their wariness 'is often mistaken for anti-intellectualism. It is not.'"
   },
@@ -3160,7 +3160,7 @@
    "id": "AS-VR-S2-09",
    "letter": "C",
    "old": "argue that musical analysis should be abandoned",
-   "new": "argue that musical analysis should be abandoned, since it cannot account for why a piece of music moves us",
+   "new": "argue that musical analysis should be abandoned as unable to account for why music moves us",
    "trap": "contradiction",
    "why_wrong": "Paras 3 and 4 describe analysis deepening listening and transmitting skill."
   },
@@ -3168,7 +3168,7 @@
    "id": "AS-VR-S2-10",
    "letter": "B",
    "old": "Such moments never recur in other pieces.",
-   "new": "Such moments never recur in other pieces, so analysis has no pattern from which to describe them.",
+   "new": "Such moments do not recur in other pieces, leaving analysis no pattern to describe.",
    "trap": "overstatement",
    "why_wrong": "The passage says analysis favours recurring features, not that such moments never recur."
   },
@@ -3176,7 +3176,7 @@
    "id": "AS-VR-S2-10",
    "letter": "C",
    "old": "Listeners cannot perceive differences in timing.",
-   "new": "Listeners cannot perceive differences in timing as small as a fraction of a beat in a performance.",
+   "new": "Listeners are unable to perceive differences in timing as small as a fraction of a beat.",
    "trap": "contradiction",
    "why_wrong": "The listener's 'breath catches' at exactly such a moment, so the difference is perceived."
   },
@@ -3200,7 +3200,7 @@
    "id": "AS-VR-S2-12",
    "letter": "B",
    "old": "is worthless because it is incomplete",
-   "new": "is worthless because it is incomplete and never explains why the passage sounds better",
+   "new": "is worthless because it is incomplete and leaves the reason unexplained",
    "trap": "contradiction",
    "why_wrong": "'A partial explanation that guides practice is not worthless merely because it does not reach all the way down.'"
   },
@@ -3208,7 +3208,7 @@
    "id": "AS-VR-S2-12",
    "letter": "C",
    "old": "should be replaced by demonstration alone",
-   "new": "should be replaced by demonstration alone, since words cannot convey musical judgement",
+   "new": "should be replaced by demonstration, which conveys musical judgement better than words",
    "trap": "reversal",
    "why_wrong": "Teachers who explain 'pass on more than those who can only demonstrate'."
   },
@@ -3216,7 +3216,7 @@
    "id": "AS-VR-S2-13",
    "letter": "B",
    "old": "officials lack the experience to make decisions",
-   "new": "officials lack the experience and training needed to make decisions about funding on their own",
+   "new": "officials lack the experience and training needed to make decisions about school funding on their own",
    "trap": "wrong reason",
    "why_wrong": "The issue is public trust in judgement, not officials' lack of experience."
   },
@@ -3224,7 +3224,7 @@
    "id": "AS-VR-S2-13",
    "letter": "C",
    "old": "the public prefers numbers to words",
-   "new": "the public prefers numbers to words, since words are widely believed to distort reality",
+   "new": "the public prefers numbers to words, which it believes distort reality",
    "trap": "rejected explanation",
    "why_wrong": "This is the 'faith in objectivity' view the author sets aside for a more interesting explanation."
   },
@@ -3232,7 +3232,7 @@
    "id": "AS-VR-S2-13",
    "letter": "D",
    "old": "numbers are always more accurate than human judgement",
-   "new": "numbers are always more accurate than human judgement, which tends to be biased by favouritism and personal ties",
+   "new": "numbers are more accurate than human judgement, which favouritism and personal ties tend to bias",
    "trap": "contradiction",
    "why_wrong": "Para 2: 'The number is less accurate but more defensible.'"
   },
@@ -3248,7 +3248,7 @@
    "id": "AS-VR-S2-14",
    "letter": "B",
    "old": "medicine has never used numbers",
-   "new": "medicine has never used numbers, since doctors were always trusted to rely on their own judgement",
+   "new": "medicine has avoided numbers, its doctors trusted to rely on their own judgement",
    "trap": "overstatement",
    "why_wrong": "Medicine could resist external measurement for much of the twentieth century; that is not 'never used numbers'."
   },
@@ -3256,7 +3256,7 @@
    "id": "AS-VR-S2-14",
    "letter": "C",
    "old": "strong professions always produce better outcomes",
-   "new": "strong professions always produce better outcomes than those that are measured by formulas",
+   "new": "strong professions produce better outcomes than those that are measured by formulas",
    "trap": "unsupported",
    "why_wrong": "The claim is about authority, not about which professions produce better outcomes."
   },
@@ -3264,7 +3264,7 @@
    "id": "AS-VR-S2-15",
    "letter": "A",
    "old": "A government replaces a committee with an independent auditor.",
-   "new": "A government replaces a decision-making committee with an independent auditor, so that its spending can be checked by outsiders.",
+   "new": "A government replaces a decision-making committee with an independent auditor who checks its spending.",
    "trap": "no gaming",
    "why_wrong": "This is a change in oversight; no one improves a number at the expense of its purpose."
   },
@@ -3296,7 +3296,7 @@
    "id": "AS-VR-S2-16",
    "letter": "B",
    "old": "argue for a return to discretionary decision-making",
-   "new": "argue for a return to discretionary decision-making by trusted senior officials, whose judgement captures more than any formula can",
+   "new": "argue for a return to discretionary decision-making by trusted senior officials, whose judgement captures more than a formula does",
    "trap": "contradiction",
    "why_wrong": "'It would be wrong to wish simply for a return to discretion.'"
   },
@@ -3304,7 +3304,7 @@
    "id": "AS-VR-S2-16",
    "letter": "C",
    "old": "reject quantification as harmful",
-   "new": "reject quantification as harmful, since numbers can be gamed by the people who are judged by them",
+   "new": "reject quantification as harmful to the institutions that rely on it",
    "trap": "contradiction",
    "why_wrong": "The paragraph notes that numbers 'opened decisions to scrutiny'."
   }
