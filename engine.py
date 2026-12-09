@@ -54,6 +54,10 @@ SLOW_CREDIT = 0.6
 B_MIN, B_MAX = -3.0, 3.0                                # calibrated irt_b is clamped to this range
 THETA_MIN, THETA_MAX = -4.0, 4.0                        # ability can never run off to infinity
 K_START, K_MIN, K_HALF_LIFE = 0.9, 0.2, 8               # K = max(K_MIN, K_START / (1 + n / K_HALF_LIFE))
+OFF_LEVEL_EPS = 0.001                                   # off-level answers stop this far below a band's entry
+# Legacy streak keys of the old 2-up/2-down engine. Always saved as 0 alongside {level, theta, n} so that a
+# rollback to the old engine.py (which does st["run_correct"] += 1) can still read new profiles.
+LEGACY_KEYS = ("run_correct", "run_wrong")
 
 
 def _theta_for_level(level: str) -> float:
@@ -62,7 +66,7 @@ def _theta_for_level(level: str) -> float:
 
 
 def new_topic_state(level: str = "Easy") -> dict:
-    return {"level": level, "theta": _theta_for_level(level), "n": 0}
+    return {"level": level, "theta": _theta_for_level(level), "n": 0, "run_correct": 0, "run_wrong": 0}
 
 
 def p_correct(theta: float, b: float) -> float:
@@ -75,19 +79,11 @@ def item_b(difficulty: str, irt_b: float | None = None) -> float:
     if irt_b is not None and not isinstance(irt_b, bool):
         try:
             b = float(irt_b)
-        except (TypeError, ValueError):
+        except (TypeError, ValueError, OverflowError):
             b = None
         if b is not None and math.isfinite(b):
             return min(B_MAX, max(B_MIN, b))
     return BAND_B.get(difficulty, 0.0)
-
-
-def band_range(difficulty: str) -> tuple[float, float]:
-    """Theta range of a band: [its entry threshold, the next band's entry threshold)."""
-    i = DIFFICULTIES.index(difficulty) if difficulty in DIFFICULTIES else 0
-    lo = LEVEL_UP_AT.get(DIFFICULTIES[i], -math.inf)
-    hi = LEVEL_UP_AT[DIFFICULTIES[i + 1]] if i + 1 < len(DIFFICULTIES) else math.inf
-    return lo, hi
 
 
 def level_for_theta(theta: float, current: str = "Easy") -> str:
@@ -117,9 +113,41 @@ def _upgrade_state(state: dict | None) -> dict:
     except (TypeError, ValueError, OverflowError):
         n = 0
     st["n"] = max(0, n)
-    st.pop("run_correct", None)
-    st.pop("run_wrong", None)
+    for key in LEGACY_KEYS:   # kept (as 0) for rollback safety; the rating model does not use streaks
+        st[key] = 0
     return st
+
+
+def _limit_off_level(old: float, new: float, level: str, item_band: str) -> float:
+    """Design choice (A2): off-level answers may only move theta TOWARD the item's band, never past it.
+
+    Without a limit, Manual mode or a fallback to another band lets a student farm the rating, e.g. 60
+    fast-correct Easy answers drifted theta to CAT-Level, and 40 slow-correct CAT answers from Easy
+    promoted too (the CAT band has no upper bound, so a "stay inside the item's band" cap never applies).
+    Promotion into a band therefore needs on-level evidence (answers at the served level). Each rule is
+    easy to explain and on-level adaptivity is untouched:
+      * item EASIER than the served level: a correct answer cannot raise theta above that item's band
+        ceiling (the entry threshold of the next band); wrong answers still lower it freely;
+      * item HARDER than the served level: a correct answer cannot lift theta into that band (it stops
+        OFF_LEVEL_EPS below the band's entry threshold), and a wrong answer cannot push theta below that
+        band's floor (entry threshold minus HYSTERESIS), since failing a too-hard item says little;
+      * item AT the served level: unrestricted (normal adaptive behaviour).
+    Accepted trade-off: in Manual mode, correct CAT-Level answers alone stop at the top of Moderate;
+    reaching CAT-Level needs Moderate answers in Adaptive mode.
+    A limit never moves theta against the direction of the update, i.e. it only caps the change."""
+    if item_band not in DIFFICULTIES or level not in DIFFICULTIES or item_band == level:
+        return new
+    item_i, level_i = DIFFICULTIES.index(item_band), DIFFICULTIES.index(level)
+    if item_i < level_i:
+        if new > old:
+            ceiling = LEVEL_UP_AT[DIFFICULTIES[item_i + 1]] - OFF_LEVEL_EPS
+            return min(new, max(old, ceiling))
+        return new
+    entry = LEVEL_UP_AT[item_band]
+    if new > old:
+        return min(new, max(old, entry - OFF_LEVEL_EPS))
+    floor = entry - HYSTERESIS
+    return max(new, min(old, floor))
 
 
 def update_level(state: dict | None, correct: bool, slow: bool, difficulty: str | None = None,
@@ -129,11 +157,10 @@ def update_level(state: dict | None, correct: bool, slow: bool, difficulty: str 
     `difficulty` is the band of the item answered (defaults to the topic's current level); `irt_b` is the
     item's calibrated difficulty when known.
 
-    Off-level answers (an item from a band other than the topic's current level, e.g. Manual mode) can move
-    the rating only within that item's own band: right answers on easier items can't lift it past the top of
-    that easier band, and wrong answers on harder items can't push it below the bottom of that harder band.
-    So 60 fast-correct Easy answers never make a student CAT-Level, and missing a CAT-Level question while
-    practising above your level never drags you down a band."""
+    Off-level answers (an item from a band other than the topic's current level, e.g. Manual mode) only move
+    the rating toward that item's band, never past it (see _limit_off_level): 60 fast-correct Easy answers
+    never make a student CAT-Level, correct CAT-Level answers alone stop at the top of Moderate, and missing
+    a CAT-Level question while practising above your level never drags you below that band's floor."""
     st = _upgrade_state(state)
     band = difficulty if difficulty in DIFFICULTIES else st["level"]
     b = item_b(band, irt_b)
@@ -141,12 +168,7 @@ def update_level(state: dict | None, correct: bool, slow: bool, difficulty: str 
     k = max(K_MIN, K_START / (1 + st["n"] / K_HALF_LIFE))
     old = st["theta"]
     new = old + k * (score - p_correct(old, b))
-    if band != st["level"]:
-        lo, hi = band_range(band)
-        if new > old:
-            new = min(new, max(old, hi - 1e-3))
-        elif new < old:
-            new = max(new, min(old, lo))
+    new = _limit_off_level(old, new, st["level"], band)
     st["theta"] = round(min(THETA_MAX, max(THETA_MIN, new)), 4)
     st["n"] += 1
     st["level"] = level_for_theta(st["theta"], st["level"])

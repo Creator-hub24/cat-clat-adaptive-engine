@@ -65,7 +65,10 @@ def test_step_size_shrinks_with_experience():
 def test_old_saved_profiles_still_load():
     old = {"level": "Moderate", "run_correct": 1, "run_wrong": 0}
     st = engine.update_level(old, True, False)
-    assert set(st) == {"level", "theta", "n"} and st["n"] == 1
+    assert set(st) == {"level", "theta", "n", "run_correct", "run_wrong"} and st["n"] == 1
+    # legacy streak keys are kept (as 0) so a rollback to the old 2-up/2-down engine can read new profiles
+    assert st["run_correct"] == 0 and st["run_wrong"] == 0
+    assert set(engine.new_topic_state()) == {"level", "theta", "n", "run_correct", "run_wrong"}
     assert engine.update_level({"level": "bogus"}, False, False)["level"] == "Easy"
     assert engine.rating(engine.new_topic_state("Moderate")) > engine.rating(engine.new_topic_state("Easy"))
 
