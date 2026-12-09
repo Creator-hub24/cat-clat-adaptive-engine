@@ -603,6 +603,606 @@
    "new": "publication incentives will soon change to reward slower, corroborated results over new records",
    "trap": "contradiction",
    "why_wrong": "The passage says corroboration 'fits poorly with the incentives of publication'; no change is predicted."
+  },
+  {
+   "id": "AS-VR-M3-01",
+   "letter": "A",
+   "old": "public services should be run exactly like markets",
+   "new": "public services should be run exactly like markets, with providers competing for every user",
+   "trap": "not endorsed",
+   "why_wrong": "The author warns that the market mechanism needs conditions that public services often lack."
+  },
+  {
+   "id": "AS-VR-M3-01",
+   "letter": "B",
+   "old": "parents are unable to judge the quality of schools",
+   "new": "parents are unable to judge the quality of schools, so school choice should be withdrawn",
+   "trap": "partial",
+   "why_wrong": "Judging quality is one of three conditions, used as an example; the author does not call for withdrawing choice."
+  },
+  {
+   "id": "AS-VR-M3-01",
+   "letter": "D",
+   "old": "choice in public services always harms the poor",
+   "new": "choice in public services always harms the poor and should therefore be abandoned",
+   "trap": "extreme",
+   "why_wrong": "The author says 'None of this shows that choice is a mistake'."
+  },
+  {
+   "id": "AS-VR-M3-03",
+   "letter": "A",
+   "old": "fail only because parents cannot judge school quality",
+   "new": "fail only because parents cannot judge school quality until years after they have chosen",
+   "trap": "wrong cause",
+   "why_wrong": "The stated problem in the scheme is access (only families with cars), not judging quality."
+  },
+  {
+   "id": "AS-VR-M3-03",
+   "letter": "B",
+   "old": "satisfy all three conditions for choice to work",
+   "new": "satisfy all three conditions for choice to work, since funding follows each pupil it attracts",
+   "trap": "half-right",
+   "why_wrong": "Funding following pupils meets the third condition, but the uneven cost of travel fails the second."
+  },
+  {
+   "id": "AS-VR-M3-03",
+   "letter": "D",
+   "old": "be preferable to having no choice at all in every case",
+   "new": "be preferable to having no choice at all in every case, whatever its effect on how pupils are sorted",
+   "trap": "extreme",
+   "why_wrong": "The author makes no such sweeping judgement and warns that choice can sort users by circumstance."
+  },
+  {
+   "id": "AS-VR-M3-04",
+   "letter": "A",
+   "old": "show that abandoned providers always improve",
+   "new": "show that providers abandoned by others always improve once the pressure of competition is removed",
+   "trap": "unsupported",
+   "why_wrong": "Nothing suggests abandoned providers improve; the clause warns about who is left with them."
+  },
+  {
+   "id": "AS-VR-M3-04",
+   "letter": "B",
+   "old": "suggest that choice should be limited to wealthy families",
+   "new": "suggest that choice should be limited to wealthy families who are best equipped to choose well",
+   "trap": "distortion",
+   "why_wrong": "The author points out a cost to those least able to choose; he does not propose restricting choice to the wealthy."
+  },
+  {
+   "id": "AS-VR-M3-04",
+   "letter": "C",
+   "old": "introduce an entirely new argument against choice",
+   "new": "introduce an entirely new argument against choice, one that the passage has not raised at any earlier point",
+   "trap": "wrong function",
+   "why_wrong": "The uneven-cost point was raised in paragraphs 3 and 5; the clause sums it up."
+  },
+  {
+   "id": "AS-VR-M3-06",
+   "letter": "B",
+   "old": "corals can self-fertilise if necessary",
+   "new": "corals can self-fertilise if necessary, so a mistimed release does little real harm",
+   "trap": "contradiction",
+   "why_wrong": "The passage says the species 'depends on cross-fertilisation'."
+  },
+  {
+   "id": "AS-VR-M3-06",
+   "letter": "C",
+   "old": "the eggs released on the wrong night are biologically defective",
+   "new": "the eggs released on the wrong night are biologically defective and so cannot develop into larvae at all",
+   "trap": "out of scope",
+   "why_wrong": "Nothing is said about defective eggs; the problem is that few other colonies' gametes are present."
+  },
+  {
+   "id": "AS-VR-M3-06",
+   "letter": "D",
+   "old": "artificial light destroys coral gametes",
+   "new": "artificial light near the coast destroys coral gametes before they can be fertilised",
+   "trap": "misreading",
+   "why_wrong": "Artificial light is said to blur the darkness cue, not to destroy gametes."
+  },
+  {
+   "id": "AS-VR-M3-07",
+   "letter": "A",
+   "old": "corals will stop responding to darkness",
+   "new": "corals will stop responding to darkness altogether once coastal waters become warmer",
+   "trap": "not required",
+   "why_wrong": "The warming worry concerns gamete maturation versus the lunar window; the darkness cue is not involved."
+  },
+  {
+   "id": "AS-VR-M3-07",
+   "letter": "B",
+   "old": "all coral species spawn on the same night",
+   "new": "all coral species on a reef spawn on exactly the same night, whatever the water temperature",
+   "trap": "not required",
+   "why_wrong": "The concern is within-species timing; it does not need every species to share one night."
+  },
+  {
+   "id": "AS-VR-M3-07",
+   "letter": "C",
+   "old": "the lunar cycle will itself change as oceans warm",
+   "new": "the lunar cycle itself will shift as the oceans warm, carrying the spawning window along with the ripening of gametes",
+   "trap": "reversal",
+   "why_wrong": "The worry depends on the moon keeping its schedule while maturation moves; if both moved together there would be no mismatch."
+  },
+  {
+   "id": "AS-VR-M3-09",
+   "letter": "A",
+   "old": "should be abolished in the digital age",
+   "new": "should be abolished in the digital age, since permanent records make them pointless",
+   "trap": "not proposed",
+   "why_wrong": "The author asks whether legal forgetting can keep its purpose; abolition is never proposed."
+  },
+  {
+   "id": "AS-VR-M3-09",
+   "letter": "B",
+   "old": "exist mainly because evidence becomes unreliable over time",
+   "new": "exist mainly because evidence becomes unreliable over time, as memories fade, witnesses die and documents decay",
+   "trap": "rejected view",
+   "why_wrong": "The author says this practical description 'misses much of their purpose'."
+  },
+  {
+   "id": "AS-VR-M3-09",
+   "letter": "C",
+   "old": "are unique to modern legal systems",
+   "new": "are unique to modern legal systems, having appeared only with permanent digital records",
+   "trap": "contradiction",
+   "why_wrong": "Such devices exist 'in almost every legal tradition'; digital records make them harder, not newer."
+  },
+  {
+   "id": "AS-VR-M3-10",
+   "letter": "A",
+   "old": "prove that evidence decay is irrelevant to the law",
+   "new": "prove that evidence decay is wholly irrelevant to how the law sets limitation periods",
+   "trap": "extreme",
+   "why_wrong": "The author says decay is not the only rationale, not that it is irrelevant."
+  },
+  {
+   "id": "AS-VR-M3-10",
+   "letter": "B",
+   "old": "argue that limitation periods should be lengthened",
+   "new": "argue that limitation periods should be lengthened wherever the evidence is well preserved",
+   "trap": "not argued",
+   "why_wrong": "The author explains limitation periods; he never proposes changing their length."
+  },
+  {
+   "id": "AS-VR-M3-10",
+   "letter": "D",
+   "old": "criticise legal systems for inconsistency",
+   "new": "criticise legal systems for applying limitation rules inconsistently across kinds of claim",
+   "trap": "reversal",
+   "why_wrong": "The observation is about the rules being uniform, and it is used to explain them, not criticise them."
+  },
+  {
+   "id": "AS-VR-M3-12",
+   "letter": "A",
+   "old": "A debtor is discharged from bankruptcy and starts a new business.",
+   "new": "A debtor is discharged from bankruptcy, starts a new business and borrows money from a bank to expand it.",
+   "trap": "opposite case",
+   "why_wrong": "This shows legal forgetting working as designed; nothing undoes it outside the courtroom."
+  },
+  {
+   "id": "AS-VR-M3-12",
+   "letter": "B",
+   "old": "A company destroys its old financial records after ten years.",
+   "new": "A company destroys its old financial records after ten years, as the law permits it to do.",
+   "trap": "irrelevant",
+   "why_wrong": "Destroying records is not legal forgetting being undone by permanent records in wider society."
+  },
+  {
+   "id": "AS-VR-M3-12",
+   "letter": "D",
+   "old": "A court refuses to hear a claim filed after the limitation period expired.",
+   "new": "A court refuses to hear a claim that was filed after the limitation period expired, even though every document relating to it survives.",
+   "trap": "opposite case",
+   "why_wrong": "This is a limitation period working inside the courtroom, not forgetting undone by digital records outside it."
+  },
+  {
+   "id": "AS-VR-M3-15",
+   "letter": "A",
+   "old": "prove that authorities always intend to evict residents",
+   "new": "prove that authorities always intend to evict the residents of any settlement they map",
+   "trap": "extreme",
+   "why_wrong": "The sentence describes a possible misuse ('anyone who wishes to clear it'), not a universal intention."
+  },
+  {
+   "id": "AS-VR-M3-15",
+   "letter": "B",
+   "old": "argue that mapping projects should stop",
+   "new": "argue that mapping projects should stop, since visibility brings more risks than benefits",
+   "trap": "extreme",
+   "why_wrong": "The author says such projects have won services; the conclusion is about who controls the map, not stopping it."
+  },
+  {
+   "id": "AS-VR-M3-15",
+   "letter": "C",
+   "old": "show that maps are usually inaccurate",
+   "new": "show that maps of informal settlements are usually inaccurate and quickly fall out of date",
+   "trap": "contradiction",
+   "why_wrong": "The sentence stresses a 'precise' map; inaccuracy is not its point."
+  },
+  {
+   "id": "AS-VR-M4-03",
+   "letter": "A",
+   "old": "complete acceptance",
+   "new": "complete acceptance, treating boredom as a proven source of new ideas",
+   "trap": "contradiction",
+   "why_wrong": "The author says the evidence 'is thinner than its popularity suggests'."
+  },
+  {
+   "id": "AS-VR-M4-03",
+   "letter": "B",
+   "old": "outright rejection on moral grounds",
+   "new": "outright rejection of it on moral grounds, as an excuse for idleness",
+   "trap": "extreme",
+   "why_wrong": "The author doubts the claim on evidential grounds (modest effects, a possible confound), not moral ones."
+  },
+  {
+   "id": "AS-VR-M4-03",
+   "letter": "D",
+   "old": "indifference",
+   "new": "indifference, since the question has no bearing on boredom's real value",
+   "trap": "contradiction",
+   "why_wrong": "The author engages with the claim, weighs the studies and offers a 'more defensible position'."
+  },
+  {
+   "id": "AS-VR-M4-04",
+   "letter": "A",
+   "old": "A researcher studies boredom in laboratory conditions.",
+   "new": "A researcher studies boredom under laboratory conditions by asking volunteers to sit alone in an empty room for an hour.",
+   "trap": "irrelevant",
+   "why_wrong": "Studying boredom says nothing about answering the signal with the nearest stimulus instead of a change."
+  },
+  {
+   "id": "AS-VR-M4-04",
+   "letter": "B",
+   "old": "A child who is bored on a long journey invents a game.",
+   "new": "A child who is bored on a long car journey invents a game with the number plates of passing cars and forgets the time.",
+   "trap": "wrong concept",
+   "why_wrong": "This illustrates the creativity claim, not relief that blocks reflection."
+  },
+  {
+   "id": "AS-VR-M4-04",
+   "letter": "C",
+   "old": "A student bored in a lecture decides to switch to a course that suits her better.",
+   "new": "A student who is bored in a lecture decides to switch to a course that suits her better, after thinking carefully about what she actually wants to study.",
+   "trap": "opposite case",
+   "why_wrong": "Here the signal prompts reflection and a change, which is the signal working as intended."
+  },
+  {
+   "id": "AS-VR-M4-05",
+   "letter": "A",
+   "old": "recipes should be protected by copyright",
+   "new": "recipes should be protected by copyright, just as novels, songs and photographs are as soon as they are made",
+   "trap": "not endorsed",
+   "why_wrong": "Extending the law is one view the author reports; the evidence 'does not settle the question'."
+  },
+  {
+   "id": "AS-VR-M4-05",
+   "letter": "B",
+   "old": "economic theory accurately predicts behaviour in professional kitchens",
+   "new": "economic theory accurately predicts behaviour in professional kitchens, where copying has steadily discouraged invention",
+   "trap": "contradiction",
+   "why_wrong": "Cuisine is 'notably inventive' despite copying, and the link is 'less direct than the simple economic model assumes'."
+  },
+  {
+   "id": "AS-VR-M4-05",
+   "letter": "C",
+   "old": "chain restaurants are the main threat to culinary creativity",
+   "new": "chain restaurants are the main threat to culinary creativity, since they copy famous dishes across hundreds of outlets",
+   "trap": "partial",
+   "why_wrong": "Chains are an example of where norms work less well, not the passage's central point."
+  },
+  {
+   "id": "AS-VR-M4-06",
+   "letter": "A",
+   "old": "critics review new dishes",
+   "new": "critics review new dishes and publicise which chefs have copied them without acknowledgement",
+   "trap": "reversal",
+   "why_wrong": "Critics are part of how the norms are enforced; their reviews are not a weak point."
+  },
+  {
+   "id": "AS-VR-M4-06",
+   "letter": "B",
+   "old": "chefs share techniques with trusted peers",
+   "new": "chefs share techniques with trusted peers who belong to the same small, interconnected community",
+   "trap": "reversal",
+   "why_wrong": "Sharing with trusted peers is expected behaviour, and a small community is where the norms work best."
+  },
+  {
+   "id": "AS-VR-M4-06",
+   "letter": "D",
+   "old": "the dish is newly invented",
+   "new": "the dish is newly invented and its creator has not yet become well known among colleagues",
+   "trap": "not stated",
+   "why_wrong": "The passage lists distance, large chains and outsiders as weak points; new dishes are not among them."
+  },
+  {
+   "id": "AS-VR-M4-07",
+   "letter": "A",
+   "old": "Most diners cannot tell whether a dish has been copied.",
+   "new": "Most diners cannot tell whether a dish they are served has been copied from another restaurant or invented in its own kitchen.",
+   "trap": "irrelevant",
+   "why_wrong": "Diners' ability to spot copying says nothing about whether lack of protection drives invention."
+  },
+  {
+   "id": "AS-VR-M4-07",
+   "letter": "B",
+   "old": "Chefs in countries that protect recipes produce new dishes as often as chefs elsewhere.",
+   "new": "Chefs working in countries that protect recipes by law produce new dishes just as often as chefs working in countries that leave their recipes entirely unprotected.",
+   "trap": "weakener",
+   "why_wrong": "If protection makes no difference to invention, the claim that its absence fosters invention is weakened."
+  },
+  {
+   "id": "AS-VR-M4-07",
+   "letter": "D",
+   "old": "Large chains copy dishes more often than small restaurants.",
+   "new": "Large chains copy famous dishes more often than small restaurants do, and rarely acknowledge the chefs who first created them.",
+   "trap": "irrelevant",
+   "why_wrong": "How often chains copy does not bear on whether the absence of protection makes chefs more inventive."
+  },
+  {
+   "id": "AS-VR-M4-08",
+   "letter": "B",
+   "old": "show that cookbooks are poorly written",
+   "new": "show that cookbooks are poorly written, setting out cooking steps as flatly as furniture instructions",
+   "trap": "out of scope",
+   "why_wrong": "The comparison concerns legal classification; the quality of cookbook writing is never judged."
+  },
+  {
+   "id": "AS-VR-M4-08",
+   "letter": "C",
+   "old": "criticise the law for undervaluing chefs",
+   "new": "criticise the law for undervaluing chefs by treating their dishes no better than flat-pack furniture",
+   "trap": "added judgement",
+   "why_wrong": "The analogy explains the law's reasoning; the author does not criticise the law for it."
+  },
+  {
+   "id": "AS-VR-M4-08",
+   "letter": "D",
+   "old": "suggest that recipes are less creative than furniture",
+   "new": "suggest that recipes are less creative than furniture design, since both are merely functional",
+   "trap": "added judgement",
+   "why_wrong": "The passage compares recipes to assembly directions, not to furniture design, and makes no ranking of creativity."
+  },
+  {
+   "id": "AS-VR-M4-09",
+   "letter": "A",
+   "old": "genetic sequencing is too expensive to use widely",
+   "new": "genetic sequencing is too expensive to be used widely in surveys of soil and seawater",
+   "trap": "not stated",
+   "why_wrong": "Cost is never mentioned; sequencing 'changed the problem rather than solved it' through definitional thresholds."
+  },
+  {
+   "id": "AS-VR-M4-09",
+   "letter": "B",
+   "old": "biologists have been careless in their counting",
+   "new": "biologists have been careless in counting the species they have already described",
+   "trap": "contradiction",
+   "why_wrong": "Paragraph 1: 'The disagreement does not arise because biologists are careless.'"
+  },
+  {
+   "id": "AS-VR-M4-09",
+   "letter": "C",
+   "old": "species become extinct faster than they are described",
+   "new": "species become extinct faster than taxonomists can describe and name them",
+   "trap": "not stated",
+   "why_wrong": "Extinction rates are never offered as the reason for the spread of estimates."
+  },
+  {
+   "id": "AS-VR-M4-10",
+   "letter": "A",
+   "old": "relies on genetic data",
+   "new": "relies on genetic data drawn from microbes that have never been grown in a laboratory",
+   "trap": "wrong method",
+   "why_wrong": "Genetic sampling is a separate development; the description-rate method projects a curve of described species."
+  },
+  {
+   "id": "AS-VR-M4-10",
+   "letter": "B",
+   "old": "uses ratios from temperate forests",
+   "new": "uses ratios from temperate forests that may not hold in tropical canopies",
+   "trap": "wrong method",
+   "why_wrong": "This is the flaw of the ratio-extrapolation method, not of the description-rate method."
+  },
+  {
+   "id": "AS-VR-M4-10",
+   "letter": "D",
+   "old": "ignores plants entirely",
+   "new": "ignores plants entirely, counting only insects described in thoroughly surveyed regions",
+   "trap": "not stated",
+   "why_wrong": "The criticism is uneven taxonomic effort; nothing is said about ignoring plants."
+  },
+  {
+   "id": "AS-VR-M4-11",
+   "letter": "A",
+   "old": "the ratio of insects to plants in tropical forests",
+   "new": "the ratio of insects to plants measured in thoroughly surveyed tropical forests",
+   "trap": "wrong driver",
+   "why_wrong": "The ratio method feeds insect estimates; the trillion-species figures rest on microbial genetic counts."
+  },
+  {
+   "id": "AS-VR-M4-11",
+   "letter": "B",
+   "old": "the number of taxonomists working on large animals",
+   "new": "the number of taxonomists working on large, attractive or economically important animals",
+   "trap": "wrong driver",
+   "why_wrong": "Taxonomic effort affects the description-rate method, not the very large microbial estimates."
+  },
+  {
+   "id": "AS-VR-M4-11",
+   "letter": "D",
+   "old": "the rate of extinction in deep-sea sediments",
+   "new": "the rate at which species are going extinct in deep-sea sediments and tropical canopies",
+   "trap": "not stated",
+   "why_wrong": "Extinction rates are never linked to the size of the estimates."
+  },
+  {
+   "id": "AS-VR-M4-12",
+   "letter": "B",
+   "old": "the number of species can never be estimated",
+   "new": "the number of species on Earth can never be estimated, because every method depends on unverifiable assumptions",
+   "trap": "contradiction",
+   "why_wrong": "The author says the difficulties do not make the question meaningless, and plant and animal estimates are converging."
+  },
+  {
+   "id": "AS-VR-M4-12",
+   "letter": "C",
+   "old": "microbial species should not be counted at all",
+   "new": "microbial species should not be counted at all, since the definitions applied to them were designed for quite different kinds of organisms",
+   "trap": "beyond the text",
+   "why_wrong": "The author notes that the definitions may not suit microbes; he never says microbes should not be counted."
+  },
+  {
+   "id": "AS-VR-M4-12",
+   "letter": "D",
+   "old": "estimates for animals and plants are as uncertain as those for microbes",
+   "new": "estimates for animals and plants are just as uncertain as those for microbes, since all of them depend on definitions",
+   "trap": "contradiction",
+   "why_wrong": "Plant and animal estimates are 'converging on figures in the low millions', unlike microbial ones."
+  },
+  {
+   "id": "AS-VR-M4-13",
+   "letter": "A",
+   "old": "waiting rooms should be abolished",
+   "new": "waiting rooms should be abolished everywhere and replaced by systems that message visitors when their turn approaches",
+   "trap": "extreme",
+   "why_wrong": "Messaging systems 'assume that visitors have phones'; for many people the waiting room 'remains the only place available'."
+  },
+  {
+   "id": "AS-VR-M4-13",
+   "letter": "B",
+   "old": "clinics are the worst-designed public buildings",
+   "new": "clinics are the worst-designed public buildings, since their waiting rooms are crowded and windowless",
+   "trap": "unsupported",
+   "why_wrong": "Clinics are one setting for the studies cited; no ranking of public buildings is made."
+  },
+  {
+   "id": "AS-VR-M4-13",
+   "letter": "C",
+   "old": "shorter waits are always more important than better information",
+   "new": "shorter waits always matter more to visitors than better information about how long the wait will last",
+   "trap": "contradiction",
+   "why_wrong": "Paragraph 2: 'Uncertainty seems to matter more than duration'."
+  },
+  {
+   "id": "AS-VR-M4-15",
+   "letter": "A",
+   "old": "thinks waiting areas have no effect on behaviour",
+   "new": "thinks waiting areas have no effect at all on how visitors and staff behave",
+   "trap": "extreme",
+   "why_wrong": "The author says people 'adjust their expectations and behaviour' to design signals; only the direction of cause is uncertain."
+  },
+  {
+   "id": "AS-VR-M4-15",
+   "letter": "B",
+   "old": "is certain that bad design causes hostility",
+   "new": "is certain that bad design is what causes the hostility that staff report in such offices",
+   "trap": "extreme",
+   "why_wrong": "The author says the cause 'is difficult to establish'."
+  },
+  {
+   "id": "AS-VR-M4-15",
+   "letter": "C",
+   "old": "believes staff exaggerate such reports",
+   "new": "believes staff exaggerate their reports of confrontations to win better offices",
+   "trap": "not suggested",
+   "why_wrong": "Nothing questions the honesty of the staff reports."
+  },
+  {
+   "id": "AS-VR-M4-16",
+   "letter": "A",
+   "old": "concede that waiting-room improvements are merely cosmetic",
+   "new": "concede that waiting-room improvements are merely cosmetic, since they cost so little compared with improving the services",
+   "trap": "reversal",
+   "why_wrong": "The paragraph raises the 'cosmetic' objection only to answer it."
+  },
+  {
+   "id": "AS-VR-M4-16",
+   "letter": "B",
+   "old": "summarise the research on clinic satisfaction",
+   "new": "summarise the research showing that patients rate consultations lower after crowded, windowless waits",
+   "trap": "inaccurate",
+   "why_wrong": "The paragraph cites no research; it answers an objection."
+  },
+  {
+   "id": "AS-VR-M4-16",
+   "letter": "C",
+   "old": "recommend that institutions spend less on services",
+   "new": "recommend that institutions spend less on their services and more on the rooms where people wait",
+   "trap": "distortion",
+   "why_wrong": "The paragraph says waiting-room improvements are cheap; it never suggests cutting spending on services."
+  },
+  {
+   "id": "AS-VR-M5-01",
+   "letter": "B",
+   "old": "proving that markets never lock in inferior technologies",
+   "new": "proving that markets never lock in inferior technologies, whatever the switching costs involved",
+   "trap": "extreme",
+   "why_wrong": "The author says 'None of this shows that lock-in never happens'."
+  },
+  {
+   "id": "AS-VR-M5-01",
+   "letter": "C",
+   "old": "explaining the mechanical history of the typewriter",
+   "new": "explaining the mechanical history of the typewriter and the reasons for its original keyboard layout",
+   "trap": "background only",
+   "why_wrong": "The mechanical origin is mentioned in one sentence; the passage is about the evidence for the story."
+  },
+  {
+   "id": "AS-VR-M5-01",
+   "letter": "D",
+   "old": "arguing that the rival keyboard layout was superior",
+   "new": "arguing that the rival keyboard layout was superior but was defeated by the costs of retraining typists",
+   "trap": "reversal",
+   "why_wrong": "This is the original story the author disputes; later comparisons 'found little difference'."
+  },
+  {
+   "id": "AS-VR-M5-03",
+   "letter": "B",
+   "old": "the inventor of the rival layout promoted it in textbooks",
+   "new": "the inventor of the rival layout promoted it in economics textbooks to advertise his keyboard",
+   "trap": "misplaced detail",
+   "why_wrong": "The inventor ran some of the small studies; nothing says he promoted the story in textbooks."
+  },
+  {
+   "id": "AS-VR-M5-03",
+   "letter": "C",
+   "old": "employers insisted that it be taught",
+   "new": "employers insisted that it be taught to economists because they bought machines for trained typists",
+   "trap": "unsupported",
+   "why_wrong": "Employers appear only inside the lock-in story; they had no role in its spread through teaching."
+  },
+  {
+   "id": "AS-VR-M5-03",
+   "letter": "D",
+   "old": "its evidence was unusually strong",
+   "new": "its evidence was unusually strong, resting on large studies of experienced typists",
+   "trap": "contradiction",
+   "why_wrong": "The story spread 'on so little evidence', resting on 'a few small studies'."
+  },
+  {
+   "id": "AS-VR-M5-04",
+   "letter": "A",
+   "old": "A company changes its software standard at great cost.",
+   "new": "A company abandons the software standard that its staff were trained on and switches to a rival one at great cost, even though no other firm in its industry is yet willing to switch with it.",
+   "trap": "wrong topic",
+   "why_wrong": "This concerns switching costs between standards, not a famous illustration outrunning its evidence."
+  },
+  {
+   "id": "AS-VR-M5-04",
+   "letter": "B",
+   "old": "A theory is abandoned after a single experiment contradicts it.",
+   "new": "A scientific theory is abandoned by its supporters after a single experiment appears to contradict it, even though that experiment has never been repeated or checked.",
+   "trap": "opposite pattern",
+   "why_wrong": "The lesson is about a famous example being repeated without checking, not a theory dropped too quickly."
+  },
+  {
+   "id": "AS-VR-M5-04",
+   "letter": "C",
+   "old": "A new keyboard layout is adopted by a large employer.",
+   "new": "A new keyboard layout is adopted by a large employer, who retrains all of its typists and finds that their typing speeds hardly change.",
+   "trap": "wrong topic",
+   "why_wrong": "This bears on whether layouts differ in speed, not on how a neat illustration spreads without evidence."
   }
  ],
  "verify_codes": [
