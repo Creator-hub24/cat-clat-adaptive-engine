@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import importlib
 import json
 import os
 import random
@@ -20,6 +21,11 @@ import guard
 import payments
 import prompts
 import store as storage
+
+# A redeploy replaces the files, but the running Streamlit process can keep an older `bank` module in memory while
+# this script is new. Reload it if it lacks something this file calls (else AttributeError on the Practice tab).
+if not all(hasattr(qbank, n) for n in ("verification_badge", "servable_imports", "serving_pool", "pick_unseen")):
+    qbank = importlib.reload(qbank)
 
 APP_DIR = Path(__file__).parent
 try:
