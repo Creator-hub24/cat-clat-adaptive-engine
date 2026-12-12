@@ -122,9 +122,6 @@ def test_guest_cannot_practise_when_sign_in_and_storage_are_set_up(monkeypatch):
                           "server_metadata_url": "https://accounts.google.com/.well-known/openid-configuration"}
     at.run()
     assert not at.exception
-    next(b for b in at.button if b.label == "Next question").click().run()
-    assert not at.exception
-    assert any(guard.SIGN_IN_TO_PRACTISE_MESSAGE == w.value for w in at.warning)
-    assert not any(r.label == "Your answer" for r in at.radio)  # no question was served
-    next(b for b in at.button if b.label == "Daily micro-challenge").click().run()
-    assert any(r.label == "Your answer" for r in at.radio)      # guests can still try the daily one
+    # signed-out users now stop at the sign-in screen (see tests/test_hard_label_signin.py): no Practice, no daily
+    assert [b.label for b in at.button] == ["Sign in with Google"]
+    assert not any(r.label == "Your answer" for r in at.radio)  # no question is served

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import importlib
+import inspect
 import json
 import os
 import random
@@ -22,10 +23,18 @@ import payments
 import prompts
 import store as storage
 
-# A redeploy replaces the files, but the running Streamlit process can keep an older `bank` module in memory while
-# this script is new. Reload it if it lacks something this file calls (else AttributeError on the Practice tab).
+# A redeploy replaces the files, but the running Streamlit process can keep older local modules in memory while
+# this script is new. Reload any module that lacks something this file calls (else AttributeError on the Practice
+# tab, or a TypeError when pressing Submit).
 if not all(hasattr(qbank, n) for n in ("verification_badge", "servable_imports", "serving_pool", "pick_unseen")):
     qbank = importlib.reload(qbank)
+if not (all(hasattr(engine, n) for n in ("update_level", "rating", "new_topic_state", "target_seconds"))
+        and {"difficulty", "irt_b"} <= set(inspect.signature(engine.update_level).parameters)):
+    engine = importlib.reload(engine)
+if not all(hasattr(families, n) for n in ("get_family", "family_topics", "theme_css")):
+    families = importlib.reload(families)
+if not all(hasattr(storage, n) for n in ("SupabaseStore", "user_id_hash", "question_ref", "export_data")):
+    storage = importlib.reload(storage)
 
 APP_DIR = Path(__file__).parent
 try:
@@ -40,6 +49,11 @@ FREE_DAILY_QUESTION_CAP = guard.FREE_DAILY_QUESTION_CAP  # free: total questions
 REVIEW_INTERVALS = engine.REVIEW_INTERVALS  # 3 -> 7 -> 15 questions
 SECTIONS, DIFFICULTIES = FAMILY["sections"], prompts.DIFFICULTIES
 REQUIRED_KEYS = engine.REQUIRED_KEYS
+
+
+def level_label(d: str) -> str:
+    """Display name of a difficulty band. Display only: the stored value stays 'CAT-Level' everywhere."""
+    return FAMILY["level_labels"].get(d, d)
 
 
 # ---------------------------------------------------------------- data / retrieval
@@ -379,7 +393,7 @@ def record_answer(q: dict, choice: str, seconds: float):
     s.topic_levels[q["topic"]] = engine.update_level(lvl, correct, tclass == "Right but too slow",
                                                      difficulty=q["difficulty"], irt_b=q.get("irt_b"))
     after = s.topic_levels[q["topic"]]["level"]
-    s.level_change = None if after == before else f"{q['topic']}: {before} → {after}"
+    s.level_change = None if after == before else f"{q['topic']}: {level_label(before)} → {level_label(after)}"
     n = len(s.attempts)
     if not correct:
         engine.schedule_mistake(s.error_log, q, choice, n)
@@ -419,6 +433,20 @@ def report_question(q: dict, reason: str):
 st.set_page_config(page_title=FAMILY["name"], page_icon=FAMILY["icon"], layout="wide")
 if families.theme_css(FAMILY):  # mgmt_law: none, so its look is unchanged
     st.markdown(families.theme_css(FAMILY), unsafe_allow_html=True)  # static CSS from families.py only
+
+# ---- Mandatory sign-in: when Google sign-in is set up, nobody sees the app (sidebar, tabs, daily challenge)
+# until they sign in. Local runs and tests without auth secrets keep guest mode.
+if auth_configured() and not logged_in():
+    st.title(FAMILY["sidebar_title"])
+    st.subheader(FAMILY["name"])
+    st.write(FAMILY["tagline"])
+    st.write("Sign in to start practising. It's free, it takes a few seconds, and your progress, "
+             "streaks and error log are saved for you.")
+    st.caption("Privacy: we store only a pseudonymous hashed ID, never your email.")
+    if st.button("Sign in with Google", type="primary"):
+        st.login()
+    st.stop()
+
 init_state()
 hydrate_from_store()
 s = st.session_state
@@ -429,7 +457,6 @@ with st.sidebar:
     if FAMILY["coming_soon"]:
         st.info("Coming soon: questions for this app are being prepared.")
         st.stop()
-    _lbl = FAMILY["level_labels"]
     exam = st.radio("Exam", list(SECTIONS), horizontal=True)
     topic = st.selectbox("Section / topic", SECTIONS[exam])
     mode = st.radio("Difficulty mode", ["Adaptive", "Manual"], horizontal=True,
@@ -437,12 +464,12 @@ with st.sidebar:
     level = (s.topic_levels.get(topic) or engine.new_topic_state())["level"]
     if mode == "Adaptive":
         difficulty = level
-        st.info(f"Your level in {topic}: **{_lbl.get(level, level)}**")
+        st.info(f"Your level in {topic}: **{level_label(level)}**")
     else:
-        difficulty = st.select_slider("Difficulty", DIFFICULTIES, value=level, format_func=lambda d: _lbl.get(d, d))
+        difficulty = st.select_slider("Difficulty", DIFFICULTIES, value=level, format_func=level_label)
     with st.expander("My level per topic"):
         st.dataframe(pd.DataFrame([{"Topic": t,
-                                    "Level": _lbl.get(ts["level"], ts["level"]),
+                                    "Level": level_label(ts["level"]),
                                     "Rating": engine.rating(ts) if ts.get("n") else "-",
                                     "Answers": ts.get("n", 0)}
                                    for sec in SECTIONS.values() for t in sec
@@ -589,7 +616,7 @@ with tab_practice:
         st.info("Pick a section and difficulty in the sidebar, then hit **Next question**.")
     else:
         badge = qbank.verification_badge(q)
-        meta = f"{q['topic']} · {q['difficulty']} · {md_escape(q.get('concept_tag', ''))}"
+        meta = f"{q['topic']} · {level_label(q['difficulty'])} · {md_escape(q.get('concept_tag', ''))}"
         st.markdown(f"**{meta}**")
         lo, hi = engine.target_seconds(q["topic"], q["difficulty"], q["question_text"])
         src = q.get("source", "")
@@ -636,7 +663,7 @@ with tab_review:
     else:
         n = len(s.attempts)
         rows = [{"Question": v["question"]["id"], "Topic": v["question"]["topic"],
-                 "Difficulty": v["question"]["difficulty"], "Trap": v["question"].get("trap_type", ""),
+                 "Difficulty": level_label(v["question"]["difficulty"]), "Trap": v["question"].get("trap_type", ""),
                  "Your answer": v["your_answer"], "Stage": f"{v['stage'] + 1}/{len(REVIEW_INTERVALS)}",
                  "Due": "now" if v["due_at"] <= n else f"in {v['due_at'] - n} questions"}
                 for v in s.error_log.values() if v["question"].get("topic") in FAMILY_TOPICS]
@@ -653,6 +680,7 @@ with tab_analytics:
         m3.metric("Topics touched", df.topic.nunique())
         pivot = (df.pivot_table(index="topic", columns="difficulty", values="correct", aggfunc="mean")
                  .reindex(columns=[d for d in DIFFICULTIES if d in df.difficulty.unique()]) * 100)
+        pivot = pivot.rename(columns=level_label)  # display names only; stored attempts keep their raw values
         fig = px.imshow(pivot.round(0), text_auto=True, color_continuous_scale="RdYlGn",
                         zmin=0, zmax=100, aspect="auto", labels=dict(color="Accuracy %"))
         fig.update_layout(title="Accuracy % by topic x difficulty")

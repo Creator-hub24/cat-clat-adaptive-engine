@@ -5,7 +5,7 @@
 ### What we store (only if you sign in)
 - A **pseudonymous user ID**: an HMAC-SHA256 hash of your lowercased email, made with a secret key ("pepper") that only the server knows. It can't be reversed back into your email.
 - Your **attempts**: question ID, topic, difficulty, whether you got it right, the trap type, time taken in seconds with its speed category, and a timestamp.
-- Your **adaptive level** per topic (Easy / Moderate / CAT-Level).
+- Your **adaptive level** per topic (Easy / Moderate / Hard).
 - Your **streak**, today's **AI-question count**, your **error log / review queue**, and your **plan** (free/pro) with the **Pro expiry date**.
 - During an upgrade, a **payment reference ID** (derived from your hashed ID) so the payment can be matched to your account.
 - **App errors** (when something fails, such as a payment check): which part of the app failed, the error type and a short error message, with no user ID attached.
