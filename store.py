@@ -9,6 +9,7 @@ import copy
 import datetime as dt
 import hashlib
 import hmac
+import re
 
 ATTEMPT_FIELDS = ("question_id", "topic", "difficulty", "correct", "trap_type", "time_taken_s",
                   "timing_class", "created_at")
@@ -18,8 +19,13 @@ PROFILE_DEFAULTS = {
     "streak": 0, "best_streak": 0, "usage_day": None, "ai_used": 0,
     "plan": "free", "pro_until": None, "review_queue": {}, "pending_payment_ref": None,
     "topic_levels": {}, "pro_purchases": 0,
+    "utm_source": None, "utm_medium": None, "utm_campaign": None,
 }
-OPTIONAL_COLUMNS = ("pro_purchases",)  # added by supabase/migrations/2026-10-27_pro_purchases.sql
+# Columns added by later migrations: dropped (and the save retried) when the database doesn't have them yet.
+# pro_purchases: supabase/migrations/2026-10-27_pro_purchases.sql; utm_*: 2026-12-12_utm_tracking.sql
+OPTIONAL_COLUMNS = ("pro_purchases", "utm_source", "utm_medium", "utm_campaign")
+UTM_FIELDS = ("utm_source", "utm_medium", "utm_campaign")
+UTM_TABLE = "utm_visits"          # anonymous landing visits by source; holds NO user identifier
 DEFAULT_FAMILY = "mgmt_law"
 # Per-app Pro (supabase/migrations/2026-10-28_pro_entitlements.sql): one row per (user_id, exam_family).
 ENTITLEMENT_FIELDS = ("pro_until", "pro_purchases", "pending_payment_ref")
@@ -33,6 +39,32 @@ USER_TABLES = ("attempts", ENTITLEMENT_TABLE, "usage_guard", "abuse_events")
 GUARD_TABLE = "usage_guard"      # per (user_id, exam_family): session token, IST-day AI count, cooldown
 ABUSE_TABLE = "abuse_events"     # append-only log of speed-check triggers (for manual review only)
 ERROR_TABLE = "app_errors"       # app errors for the owner to review; holds NO user identifier
+
+
+def clean_utm(params) -> dict[str, str]:
+    """Campaign tags from the page URL (st.query_params or any mapping). Each value is lowercased, reduced to
+    a-z 0-9 _ - and cut to 60 characters. Nothing is returned unless utm_source is present, so unrelated query
+    parameters never create noise."""
+    out: dict[str, str] = {}
+    try:
+        for k in UTM_FIELDS:
+            v = params.get(k) if params is not None else None
+            if isinstance(v, (list, tuple)):
+                v = v[0] if v else None
+            if v is None:
+                continue
+            v = re.sub(r"[^a-z0-9_-]+", "_", str(v).strip().lower()).strip("_-")[:60].strip("_-")
+            if v:
+                out[k] = v
+    except Exception:
+        return {}
+    return out if out.get("utm_source") else {}
+
+
+def clean_utm_visit(family: str, utm: dict) -> dict:
+    """A landing-visit row: app + campaign tags only (no user identifier, no cookie, no IP)."""
+    return {"exam_family": str(family)[:30], "utm_source": utm["utm_source"],
+            "utm_medium": utm.get("utm_medium"), "utm_campaign": utm.get("utm_campaign")}
 
 
 def clean_error(family, where, err):
@@ -135,6 +167,7 @@ class MemoryStore:
         self.consumed: dict[str, dict] = {}  # shared across families, like the DB table
         self.abuse: list[dict] = []
         self.errors: list[dict] = []
+        self.utm_visits: list[dict] = []
 
     def consume_payment(self, ref, uid, plan=None):
         """True = first use of this payment ref (extend Pro); False = already used (do not extend)."""
@@ -171,6 +204,13 @@ class MemoryStore:
     def log_error(self, where, err):
         self.errors.append(clean_error(self.family, where, err))
         return True
+
+    def log_utm_visit(self, exam_family, utm) -> bool:
+        try:
+            self.utm_visits.append(clean_utm_visit(exam_family, utm))
+            return True
+        except Exception:
+            return False
 
     def add_report(self, report):
         self.reports.append(clean_report(report))
@@ -349,6 +389,14 @@ class SupabaseStore:
         # Never let logging an error cause a second error.
         try:
             self.db.table(ERROR_TABLE).insert(clean_error(self.family, where, err)).execute()
+            return True
+        except Exception:
+            return False
+
+    def log_utm_visit(self, exam_family, utm) -> bool:
+        """Count an anonymous landing visit by source. Never raises: False if the table isn't created yet."""
+        try:
+            self.db.table(UTM_TABLE).insert(clean_utm_visit(exam_family, utm)).execute()
             return True
         except Exception:
             return False
