@@ -22,7 +22,7 @@ def test_default_family_is_mgmt_law_and_unchanged(monkeypatch):
     monkeypatch.delenv("EXAM_FAMILY", raising=False)
     f = families.get_family()
     assert f["key"] == "mgmt_law" and f["accent"] is None and families.theme_css(f) == ""
-    assert f["title"] == "CAT/CLAT Adaptive Mock Test & Analytics Engine" and f["icon"] == "🎯"
+    assert f["title"] == "AptiSetu Adapt - CAT/CLAT/IPMAT" and f["icon"] == "🎯"
     assert f["sections"] == prompts.SECTIONS
     assert list(prompts.SECTIONS) == ["CAT", "CLAT", "IPMAT"]
     assert families.resolve_family("nonsense") == families.resolve_family("") == "mgmt_law"

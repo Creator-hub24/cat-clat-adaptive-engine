@@ -22,7 +22,7 @@ RETRY_WAIT_S = 60
 LOAD_TIMEOUT_MS = 90_000
 WAKE_TIMEOUT_MS = 180_000
 WAKE_BUTTON = re.compile(r"get this app back up", re.I)
-APP_MARKER = re.compile(os.environ.get("APP_MARKER", r"Adaptive Mock Test"), re.I)
+APP_MARKER = re.compile(os.environ.get("APP_MARKER", r"AptiSetu Adapt|Adaptive Mock Test"), re.I)
 
 
 def _app_loaded(page, timeout_ms: int) -> bool:

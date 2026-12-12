@@ -146,7 +146,10 @@ def test_signed_out_users_only_see_the_sign_in_screen(monkeypatch):
     assert [b.label for b in at.button] == ["Sign in with Google"]
     assert at.button[0].proto.type == "primary"
     assert fam["title"] in [t.value for t in at.title]
-    assert fam["sidebar_title"] in [t.value for t in at.subheader]
+    md = [m.value for m in at.main.markdown]
+    assert any("What it is:" in m and "CAT, CLAT, and IPMAT" in m for m in md)
+    assert any("How it helps:" in m for m in md)
+    assert any("How to use:" in m and "**Start**" in m for m in md)
     assert any("never your email" in c.value for c in at.caption)
     assert not at.sidebar.children or not list(at.sidebar.radio)
     assert not at.tabs and not at.radio and not at.select_slider and not at.selectbox
