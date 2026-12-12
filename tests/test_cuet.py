@@ -314,7 +314,7 @@ def test_app_boots_as_cuet(monkeypatch):
     assert "CUET UG Adaptive Practice Engine" in [t.value for t in at.title]
     exam = next(r for r in at.sidebar.radio if r.label == "Exam")
     assert list(exam.options) == list(SECTIONS)
-    next(b for b in at.button if b.label == "Next question").click().run()
+    next(b for b in at.button if b.label in ("Start", "Next question")).click().run()
     assert not at.exception
     answer = next(r for r in at.radio if r.label == "Your answer")
     assert len(answer.options) == 4

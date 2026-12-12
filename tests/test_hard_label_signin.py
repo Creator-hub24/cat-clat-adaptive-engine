@@ -42,7 +42,7 @@ def _manual(at, label):
 
 
 def _answer(at, right: bool):
-    next(b for b in at.button if b.label == "Next question").click().run()
+    next(b for b in at.button if b.label in ("Start", "Next question")).click().run()
     assert not at.exception, [e.value for e in at.exception]
     q = at.session_state["current"]
     keys = list(q["options"])
@@ -145,7 +145,8 @@ def test_signed_out_users_only_see_the_sign_in_screen(monkeypatch):
     fam = families.FAMILIES["mgmt_law"]
     assert [b.label for b in at.button] == ["Sign in with Google"]
     assert at.button[0].proto.type == "primary"
-    assert fam["sidebar_title"] in [t.value for t in at.title]
+    assert fam["title"] in [t.value for t in at.title]
+    assert fam["sidebar_title"] in [t.value for t in at.subheader]
     assert any("never your email" in c.value for c in at.caption)
     assert not at.sidebar.children or not list(at.sidebar.radio)
     assert not at.tabs and not at.radio and not at.select_slider and not at.selectbox
@@ -160,14 +161,14 @@ def test_signed_in_users_get_the_full_app(monkeypatch):
     at.run()
     assert not at.exception, [e.value for e in at.exception]
     labels = [b.label for b in at.button]
-    assert "Next question" in labels and "Daily micro-challenge" in labels and "Sign out" in labels
+    assert "Start" in labels and "Daily micro-challenge" in labels and "Sign out" in labels
     assert "Sign in with Google" not in labels and at.tabs and at.sidebar.radio
 
 
 def test_guest_mode_still_works_without_auth(monkeypatch):
     at = _app(monkeypatch)                                          # no secrets: auth not configured
     labels = [b.label for b in at.button]
-    assert "Next question" in labels and "Daily micro-challenge" in labels
+    assert "Start" in labels and "Daily micro-challenge" in labels
     assert at.tabs and at.sidebar.radio
     assert any("Guest mode" in c.value for c in at.sidebar.caption)
     next(b for b in at.button if b.label == "Daily micro-challenge").click().run()
