@@ -24,7 +24,7 @@ FAMILIES: dict[str, dict] = {
             "CLAT": ["CLAT RC", "CLAT Logical Reasoning", "CLAT Legal Reasoning", "CLAT Current Affairs & GK"],
             "IPMAT": ["IPMAT Quant", "IPMAT Verbal"],
         },
-        "level_labels": {},
+        "level_labels": {"CAT-Level": "Hard"},
         "coming_soon": False,
     },
     "sarkari": {

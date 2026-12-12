@@ -32,7 +32,7 @@ A practice engine that writes CAT and CLAT questions the way a senior faculty me
 ## 4. Core features (v0.1)
 | # | Feature | Description | Status |
 |---|---|---|---|
-| F1 | Controlled question generation | Exam → section → difficulty (Easy / Moderate / CAT-Level). Structured prompt with a rubric, topic rules and retrieved few-shot examples; strict JSON output validated before display. | ✅ |
+| F1 | Controlled question generation | Exam → section → difficulty (Easy / Moderate / Hard). Structured prompt with a rubric, topic rules and retrieved few-shot examples; strict JSON output validated before display. | ✅ |
 | F2 | Pedagogical feedback loop | After each answer: the correct key, the **trap type** of the main distractor, and a step-by-step coach's explanation including the shortcut. | ✅ |
 | F3 | Error log + spaced repetition | Wrong answers enter a queue and come back after 3, 7 and 15 further questions, then graduate. | ✅ (saved when signed in) |
 | F4 | Weakness heatmap | Accuracy % by topic × difficulty, plus a "traps you fall for most" chart. | ✅ |
@@ -67,7 +67,7 @@ Weak question banks make questions "harder" by using bigger numbers. Actual CAT 
 |---|---|---|---|
 | Easy | One concept, direct application | < 60 s | Successive % change: +20% then −20% |
 | Moderate | Two linked concepts, or one twist | 90–120 s | Time & work where one worker leaves early |
-| CAT-Level | Needs an insight (negative remainder, invariant, factorisation trick). Brute force is possible but slow. | 2–3 min elegant / 6+ min brute | 7^2026 mod 50 via 7² ≡ −1; counting (x−6)(y−6)=36 |
+| Hard | Needs an insight (negative remainder, invariant, factorisation trick). Brute force is possible but slow. | 2–3 min elegant / 6+ min brute | 7^2026 mod 50 via 7² ≡ −1; counting (x−6)(y−6)=36 |
 
 Rules the prompt enforces:
 1. Difficulty comes from the idea, not from arithmetic.
