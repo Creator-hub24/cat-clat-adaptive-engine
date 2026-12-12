@@ -13,8 +13,8 @@ LAUNCH_SEATS = 500  # "Founding 500": the first 500 paying users of each app get
 # plan key -> (amount in paise, days of Pro, description). The user picks a plan; the amount is fixed per plan.
 PLANS = {
     "launch": (19900, 30, "Founding 500 offer - first month"),
-    "monthly": (49900, 30, "Pro (30 days)"),
-    "quarterly": (99900, 90, "Pro (3 months)"),
+    "monthly": (24900, 30, "Pro (30 days)"),
+    "quarterly": (59900, 90, "Pro (3 months)"),
 }
 LAUNCH_PRICE_PAISE, PRO_PRICE_PAISE, QUARTERLY_PRICE_PAISE = (PLANS[k][0] for k in ("launch", "monthly", "quarterly"))
 

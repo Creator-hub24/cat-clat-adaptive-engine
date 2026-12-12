@@ -33,6 +33,9 @@ if not (all(hasattr(engine, n) for n in ("update_level", "rating", "new_topic_st
     engine = importlib.reload(engine)
 if not all(hasattr(families, n) for n in ("get_family", "family_topics", "theme_css")):
     families = importlib.reload(families)
+# Pricing: a stale payments module in memory would keep showing the previous prices after a redeploy.
+if (getattr(payments, "PRO_PRICE_PAISE", None), getattr(payments, "QUARTERLY_PRICE_PAISE", None)) != (24900, 59900):
+    payments = importlib.reload(payments)
 if not all(hasattr(storage, n) for n in ("SupabaseStore", "user_id_hash", "question_ref", "export_data",
                                          "clean_utm", "UTM_FIELDS")):
     storage = importlib.reload(storage)
@@ -561,11 +564,14 @@ with st.sidebar:
         claims = launch_claims()
         offer = payments.plans_for(profile_from_state(), claims, s.get("paid_before", False))
         launch = offer[0] == "launch"
-        st.subheader("Go Pro · ₹499/month or ₹999 for 3 months")
+        st.subheader(f"Go Pro · ₹{payments.PRO_PRICE_PAISE // 100}/month or ₹{payments.QUARTERLY_PRICE_PAISE // 100} for 3 months")
         if launch:
             left = payments.LAUNCH_SEATS - claims
             st.markdown(f"🚀 **Founding 500 offer: first month** ~~₹{payments.PRO_PRICE_PAISE // 100}~~ "
                         f"**₹{payments.LAUNCH_PRICE_PAISE // 100}** · {left} of {payments.LAUNCH_SEATS} spots left")
+        _m, _q = payments.PRO_PRICE_PAISE // 100, payments.QUARTERLY_PRICE_PAISE // 100
+        st.markdown(f"🎉 **Launch offer:** ₹{_m}/month (under ₹{_m // 30 + 1}/day) or ₹{_q} for 3 months, "
+                    f"save ₹{(_m * 3 - _q)} (under ₹{_q // 3 + 1}/month)!")
         st.markdown(f"**{guard.PRO_PITCH}**")
         st.caption("Each payment unlocks Pro for its plan's period (30 days, or 90 days on the 3-month plan). "
                    "There is no auto-debit: when it ends, you pay again only if you want to continue.")
@@ -578,7 +584,7 @@ with st.sidebar:
         else:
             labels = {"launch": f"First month ₹{payments.LAUNCH_PRICE_PAISE // 100} (Founding 500)",
                       "monthly": f"Monthly · ₹{payments.PRO_PRICE_PAISE // 100}",
-                      "quarterly": f"3 months · ₹{payments.QUARTERLY_PRICE_PAISE // 100} (best value)"}
+                      "quarterly": f"3 months · ₹{payments.QUARTERLY_PRICE_PAISE // 100} (save ₹{(payments.PRO_PRICE_PAISE * 3 - payments.QUARTERLY_PRICE_PAISE) // 100} · best value)"}
             clicked = [plan for plan in offer if st.button(labels[plan], width="stretch", key=f"buy_{plan}")]
             chosen = clicked[0] if clicked else None
             if chosen:

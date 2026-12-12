@@ -31,7 +31,7 @@ class FakeHttp:
 
 def test_plan_prices_and_days():
     assert {k: v[:2] for k, v in payments.PLANS.items()} == {
-        "launch": (19900, 30), "monthly": (49900, 30), "quarterly": (99900, 90)}
+        "launch": (19900, 30), "monthly": (24900, 30), "quarterly": (59900, 90)}
     assert payments.LAUNCH_SEATS == 500 and not hasattr(payments, "MRP_PAISE")
 
 
@@ -43,7 +43,7 @@ def test_plans_for_launch_seats():
     assert payments.plans_for(new, None) == ["monthly", "quarterly"]     # can't count => never over-promise
     assert payments.plans_for({"pro_purchases": 1}, 0) == ["monthly", "quarterly"]  # launch is first month only
     assert payments.plans_for({"pro_until": "2026-01-01"}, 0) == ["monthly", "quarterly"]
-    assert payments.price_for(new, 0) == 19900 and payments.price_for(new, 500) == 49900
+    assert payments.price_for(new, 0) == 19900 and payments.price_for(new, 500) == 24900
 
 
 def test_plans_payable():
@@ -60,8 +60,8 @@ def test_extend_pro_days_and_marker():
 
 def test_create_link_plans():
     h = FakeHttp()
-    for plan, amt, desc in [("launch", 19900, "Founding 500"), ("monthly", 49900, "Pro (30 days)"),
-                            ("quarterly", 99900, "Pro (3 months)")]:
+    for plan, amt, desc in [("launch", 19900, "Founding 500"), ("monthly", 24900, "Pro (30 days)"),
+                            ("quarterly", 59900, "Pro (3 months)")]:
         out = payments.create_link("k", "s", "u" * 64, plan, http=h)
         assert h.posted["amount"] == amt and desc in h.posted["description"]
         assert h.posted["notes"]["plan"] == plan and out["plan"] == plan and out["amount"] == amt
@@ -75,17 +75,17 @@ def test_paid_plan_matches_amount_and_allowed():
         return {"status": "paid", "reference_id": "r", "amount": amt, "amount_paid": amt, "currency": "INR",
                 "notes": notes, **kw}
     allp = ["launch", "monthly", "quarterly"]
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(99900, "quarterly")])) == "quarterly"
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(59900, "quarterly")])) == "quarterly"
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(19900, "launch")])) == "launch"
     # launch link no longer accepted once the user has bought Pro before
     assert payments.paid_plan("k", "s", "r", ["monthly", "quarterly"], http=FakeHttp([link(19900, "launch")])) is None
     # amount must match the plan note: a Rs 499 link can't claim 3 months
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(49900, "quarterly")])) is None
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(49900)])) == "monthly"  # older link, no note
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(99900, status="created")])) is None
-    assert payments.paid_plan("k", "s", "r2", allp, http=FakeHttp([link(99900)])) is None
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(99900)]), exam_family="cuet") is None
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([{**link(99900), "amount_paid": 49900}])) is None
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(24900, "quarterly")])) is None
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(24900)])) == "monthly"  # older link, no note
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(59900, status="created")])) is None
+    assert payments.paid_plan("k", "s", "r2", allp, http=FakeHttp([link(59900)])) is None
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(59900)]), exam_family="cuet") is None
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([{**link(59900), "amount_paid": 49900}])) is None
 
 
 def test_launch_claims_counted_per_family():
