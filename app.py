@@ -33,7 +33,8 @@ if not (all(hasattr(engine, n) for n in ("update_level", "rating", "new_topic_st
     engine = importlib.reload(engine)
 if not all(hasattr(families, n) for n in ("get_family", "family_topics", "theme_css")):
     families = importlib.reload(families)
-if not all(hasattr(storage, n) for n in ("SupabaseStore", "user_id_hash", "question_ref", "export_data")):
+if not all(hasattr(storage, n) for n in ("SupabaseStore", "user_id_hash", "question_ref", "export_data",
+                                         "clean_utm", "UTM_FIELDS")):
     storage = importlib.reload(storage)
 
 APP_DIR = Path(__file__).parent
@@ -161,7 +162,9 @@ def profile_from_state() -> dict:
     return {"streak": s.streak, "best_streak": s.best_streak, "usage_day": s.day,
             "ai_used": s.ai_used, "plan": s.plan, "pro_until": s.pro_until,
             "review_queue": s.error_log, "pending_payment_ref": s.get("pending_ref"),
-            "topic_levels": s.topic_levels, "pro_purchases": s.get("pro_purchases", 0)}
+            "topic_levels": s.topic_levels, "pro_purchases": s.get("pro_purchases", 0),
+            "utm_source": s.get("utm_source"), "utm_medium": s.get("utm_medium"),
+            "utm_campaign": s.get("utm_campaign")}
 
 
 def persist():
@@ -207,6 +210,9 @@ def hydrate_from_store():
     s.plan, s.pro_until = profile["plan"], profile["pro_until"]
     s.pending_ref = profile.get("pending_payment_ref")
     s.pro_purchases = int(profile.get("pro_purchases") or 0)
+    for k in storage.UTM_FIELDS:
+        s[k] = profile.get(k)
+    apply_first_touch()
     # A payment recorded for this account in this app (kept even after "Delete my data") means not a
     # first-time buyer, so the Rs 199 launch offer can't be claimed again by deleting and signing back in.
     try:
@@ -225,6 +231,39 @@ def hydrate_from_store():
     s.cooldown_until = g.get("cooldown_until")
     db.save_guard(uid, {"session_token": s.session_token,
                         "session_started_at": dt.datetime.now(dt.timezone.utc).isoformat()})
+
+
+def record_utm_visit() -> None:
+    """Read utm_* from the page URL (before the sign-in gate, since Google's redirect drops them). Keep them
+    for this session and count the landing once per session in utm_visits: no user ID, no cookie."""
+    s = st.session_state
+    try:
+        utm = storage.clean_utm(st.query_params)
+    except Exception:
+        return
+    if not utm:
+        return
+    s["_utm"] = utm
+    if s.get("_utm_logged"):
+        return
+    s["_utm_logged"] = True
+    try:
+        db = get_store()
+        if db is not None and hasattr(db, "log_utm_visit"):
+            db.log_utm_visit(FAMILY["key"], utm)
+    except Exception:
+        pass  # tracking must never break the app
+
+
+def apply_first_touch() -> None:
+    """First-touch attribution: a signed-in profile with no utm_source yet takes this session's tags (once);
+    an existing utm_source is never overwritten. Called while loading the profile, before its first save."""
+    s = st.session_state
+    utm = s.get("_utm")
+    if not utm or s.get("utm_source") or not utm.get("utm_source"):
+        return
+    for k in storage.UTM_FIELDS:
+        s[k] = utm.get(k)   # saved by the persist() that ends hydrate_from_store
 
 
 def needs_sign_in() -> bool:
@@ -433,6 +472,8 @@ def report_question(q: dict, reason: str):
 st.set_page_config(page_title=FAMILY["name"], page_icon=FAMILY["icon"], layout="wide")
 if families.theme_css(FAMILY):  # mgmt_law: none, so its look is unchanged
     st.markdown(families.theme_css(FAMILY), unsafe_allow_html=True)  # static CSS from families.py only
+
+record_utm_visit()
 
 # ---- Mandatory sign-in: when Google sign-in is set up, nobody sees the app (sidebar, tabs, daily challenge)
 # until they sign in. Local runs and tests without auth secrets keep guest mode.

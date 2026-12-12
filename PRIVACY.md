@@ -9,6 +9,7 @@
 - Your **streak**, today's **AI-question count**, your **error log / review queue**, and your **plan** (free/pro) with the **Pro expiry date**.
 - During an upgrade, a **payment reference ID** (derived from your hashed ID) so the payment can be matched to your account.
 - **App errors** (when something fails, such as a payment check): which part of the app failed, the error type and a short error message, with no user ID attached.
+- **Where you came from** (only if the link you opened carries a campaign tag such as `?utm_source=whatsapp`): the tag is counted as an anonymous visit (app and tag only, no user ID, no cookie, no IP address), and your account keeps the first tag as the source you joined from.
 - **Question reports** (when anyone presses "Report this question") are stored with only the topic, a question reference and the reason. No user ID is attached, so a report cannot be linked to you, and that includes signed-in users.
 
 ### What we never store

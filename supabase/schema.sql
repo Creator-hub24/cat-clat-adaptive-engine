@@ -119,3 +119,19 @@ create table if not exists public.app_errors (
 create index if not exists app_errors_created_idx on public.app_errors (created_at desc);
 alter table public.app_errors enable row level security;
 revoke all on public.app_errors from anon, authenticated;
+
+-- v0.8: campaign source tracking, see supabase/migrations/2026-12-12_utm_tracking.sql
+alter table public.profiles add column if not exists utm_source   text;
+alter table public.profiles add column if not exists utm_medium   text;
+alter table public.profiles add column if not exists utm_campaign text;
+create table if not exists public.utm_visits (
+  id            bigserial primary key,
+  exam_family   text not null default 'mgmt_law',
+  utm_source    text not null,
+  utm_medium    text,
+  utm_campaign  text,
+  created_at    timestamptz not null default now()
+);
+create index if not exists utm_visits_source_idx on public.utm_visits (exam_family, utm_source, created_at desc);
+alter table public.utm_visits enable row level security;
+revoke all on public.utm_visits from anon, authenticated;
