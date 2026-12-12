@@ -437,8 +437,9 @@ if families.theme_css(FAMILY):  # mgmt_law: none, so its look is unchanged
 # ---- Mandatory sign-in: when Google sign-in is set up, nobody sees the app (sidebar, tabs, daily challenge)
 # until they sign in. Local runs and tests without auth secrets keep guest mode.
 if auth_configured() and not logged_in():
-    st.title(FAMILY["sidebar_title"])
-    st.subheader(FAMILY["name"])
+    # FAMILY["title"] is the heading scripts/wake.py (keep-awake) looks for, so it finds the signed-out screen too
+    st.title(FAMILY["title"])
+    st.subheader(FAMILY["sidebar_title"])
     st.write(FAMILY["tagline"])
     st.write("Sign in to start practising. It's free, it takes a few seconds, and your progress, "
              "streaks and error log are saved for you.")
@@ -576,7 +577,10 @@ tab_practice, tab_review, tab_analytics, tab_privacy = st.tabs(
 
 with tab_practice:
     b1, b2, b3 = st.columns(3)
-    if b1.button("Next question", type="primary", width="stretch"):
+    # First visit (no question on screen and nothing answered yet): the button invites the student to "Start".
+    first_time = s.current is None and not s.attempts
+    next_label = "Start" if first_time else "Next question"
+    if b1.button(next_label, type="primary", width="stretch"):
         # No live AI at runtime for anyone: every question comes from the verified bank, freshest
         # scheduled AI questions first, then the rest of the bank (no repeats, rejected items excluded).
         # Practice needs sign-in (when auth + storage are set up). Free: 10 questions per IST day, counted on
@@ -613,7 +617,7 @@ with tab_practice:
 
     q = s.current
     if q is None:
-        st.info("Pick a section and difficulty in the sidebar, then hit **Next question**.")
+        st.info(f"Pick a section and difficulty in the sidebar, then hit **{next_label}**.")
     else:
         badge = qbank.verification_badge(q)
         meta = f"{q['topic']} · {level_label(q['difficulty'])} · {md_escape(q.get('concept_tag', ''))}"
