@@ -11,10 +11,10 @@ DEFAULT_FAMILY = "mgmt_law"
 
 FAMILIES: dict[str, dict] = {
     "mgmt_law": {
-        "name": "CAT/CLAT Adaptive Engine",
-        "title": "CAT/CLAT Adaptive Mock Test & Analytics Engine",
-        "sidebar_title": "🎯 Adaptive Engine",
-        "tagline": "Questions built like a faculty member builds them: every wrong option is a named trap.",
+        "name": "AptiSetu Adapt - CAT/CLAT/IPMAT",
+        "title": "AptiSetu Adapt - CAT/CLAT/IPMAT",
+        "sidebar_title": "🎯 AptiSetu Adapt",
+        "tagline": "Adaptive CAT, CLAT & IPMAT practice with trap analysis, speed tracking, and spaced revision.",
         "icon": "🎯",
         "badge": "🔥",
         "accent": None,  # None = no injected CSS: keeps the current (default) look exactly

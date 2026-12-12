@@ -439,10 +439,19 @@ if families.theme_css(FAMILY):  # mgmt_law: none, so its look is unchanged
 if auth_configured() and not logged_in():
     # FAMILY["title"] is the heading scripts/wake.py (keep-awake) looks for, so it finds the signed-out screen too
     st.title(FAMILY["title"])
-    st.subheader(FAMILY["sidebar_title"])
-    st.write(FAMILY["tagline"])
-    st.write("Sign in to start practising. It's free, it takes a few seconds, and your progress, "
-             "streaks and error log are saved for you.")
+    if FAMILY["key"] == families.DEFAULT_FAMILY:
+        st.markdown("**What it is:** An adaptive practice engine for CAT, CLAT, and IPMAT that adjusts question "
+                    "difficulty (Easy, Moderate, Hard) to your level in every topic.")
+        st.markdown("**How it helps:** Every wrong option flags the exact trap behind it, tracks your speed and "
+                    "accuracy on a topic heatmap, and brings your mistakes back for spaced revision.")
+    else:
+        st.write(FAMILY["tagline"])
+        st.markdown("**What it is:** An adaptive practice engine that adjusts question difficulty "
+                    "(Easy, Moderate, Exam-Level) to your level in every topic.")
+        st.markdown("**How it helps:** Every wrong option flags the exact trap behind it, tracks your speed and "
+                    "accuracy on a topic heatmap, and brings your mistakes back for spaced revision.")
+    st.markdown("**How to use:** Sign in with Google (free), pick your exam and topic in the sidebar, and hit "
+                "**Start**. Your progress, streaks, and error log save automatically.")
     st.caption("Privacy: we store only a pseudonymous hashed ID, never your email.")
     if st.button("Sign in with Google", type="primary"):
         st.login()
