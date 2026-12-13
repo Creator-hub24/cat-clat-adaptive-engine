@@ -60,20 +60,17 @@ def test_extend_pro_drops_only_the_applied_ref():
     assert p["pending_payment_ref"] is None  # old behaviour without ref
 
 
-# ---------------------------------------------------------------- launch offer after Delete my data
-def test_delete_keeps_payment_record_and_blocks_second_launch():
+# ---------------------------------------------------------------- payment record after Delete my data
+def test_delete_keeps_payment_record_and_blocks_replay():
     m, uid = store.MemoryStore("mgmt_law"), "u" * 64
-    m.consume_payment("ref1", uid, "launch")
+    m.consume_payment("ref1", uid, "monthly")
     m.save_profile(uid, payments.extend_pro({}, ref="ref1"))
-    assert m.launch_claims() == 1
     m.delete_all(uid)
     prof, _ = m.load(uid)
     assert not prof.get("pro_until") and int(prof.get("pro_purchases") or 0) == 0  # progress/Pro are gone
-    assert m.launch_claims() == 1          # seat count did not go back down
-    assert m.paid_before(uid)              # ...and the user is no longer a first-time buyer
-    assert payments.plans_for(prof, 0, paid_before=m.paid_before(uid)) == ["monthly", "quarterly"]
-    assert "launch" not in payments.plans_payable(prof, paid_before=True)
-    assert m.consume_payment("ref1", uid, "launch") is False  # the old ref can't be applied again
+    assert m.paid_before(uid)              # ...but the payment record is kept
+    assert payments.plans_for(prof, paid_before=m.paid_before(uid)) == ["monthly", "quarterly"]
+    assert m.consume_payment("ref1", uid, "monthly") is False  # the old ref can't be applied again
 
 
 def test_paid_before_is_per_app():
@@ -81,7 +78,7 @@ def test_paid_before_is_per_app():
     cuet.consumed = law.consumed
     law.consume_payment("p1", "u", "monthly")
     assert law.paid_before("u") and not cuet.paid_before("u")
-    assert payments.plans_for({}, 0, paid_before=cuet.paid_before("u"))[0] == "launch"
+    assert payments.plans_for({}, paid_before=cuet.paid_before("u")) == ["monthly", "quarterly"]
 
 
 def test_supabase_delete_skips_payments_and_paid_before_degrades():

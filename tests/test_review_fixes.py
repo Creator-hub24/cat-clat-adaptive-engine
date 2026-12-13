@@ -144,8 +144,8 @@ def test_all_bank_verify_code_still_passes():
 
 def test_supabase_consume_payment_records_plan_and_tolerates_old_table():
     st, db = _sb()
-    assert st.consume_payment("plink_1", "u", "launch") is True
-    assert db.table.return_value.insert.call_args[0][0]["plan"] == "launch"
+    assert st.consume_payment("plink_1", "u", "quarterly") is True
+    assert db.table.return_value.insert.call_args[0][0]["plan"] == "quarterly"
     calls = []
 
     def ins(row):
@@ -158,15 +158,6 @@ def test_supabase_consume_payment_records_plan_and_tolerates_old_table():
     db2.table.return_value.insert.side_effect = ins
     assert st2.consume_payment("plink_2", "u", "monthly") is True
     assert len(calls) == 2 and "plan" not in calls[1]
-
-
-def test_supabase_launch_claims():
-    st, db = _sb()
-    q = db.table.return_value.select.return_value.eq.return_value.eq.return_value
-    q.execute.return_value.count = 7
-    assert st.launch_claims() == 7
-    q.execute.side_effect = Exception("column consumed_payments.plan does not exist")
-    assert st.launch_claims() is None
 
 
 def test_launch_offer_migration():

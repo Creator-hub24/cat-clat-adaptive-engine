@@ -17,7 +17,7 @@ This practice engine is built and run by Vaibhav Gupta. By using it, signing in 
 - Plans and prices are shown in the app before you pay, in Indian rupees (₹).
 - Each payment unlocks Pro for its plan's period (30 days, or 90 days on the 3-month plan). There is no auto-debit and nothing renews by itself.
 - Payments are handled by Razorpay. We never see or store card, UPI or bank details.
-- Prices and offers (including the Founding 500 offer) can change for new purchases. A change never affects a plan that is already active.
+- Prices and offers can change for new purchases. A change never affects a plan that is already active.
 
 ### Refund policy
 - **Paid but Pro did not unlock:** if your payment went through but Pro is not active within 48 hours, you get a full refund.

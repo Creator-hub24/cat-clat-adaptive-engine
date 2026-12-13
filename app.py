@@ -33,8 +33,10 @@ if not (all(hasattr(engine, n) for n in ("update_level", "rating", "new_topic_st
     engine = importlib.reload(engine)
 if not all(hasattr(families, n) for n in ("get_family", "family_topics", "theme_css")):
     families = importlib.reload(families)
-# Pricing: a stale payments module in memory would keep showing the previous prices after a redeploy.
-if (getattr(payments, "PRO_PRICE_PAISE", None), getattr(payments, "QUARTERLY_PRICE_PAISE", None)) != (24900, 59900):
+# Pricing: a stale payments module in memory would keep showing the previous prices (or the retired
+# "launch" plan) after a redeploy.
+if ((getattr(payments, "PRO_PRICE_PAISE", None), getattr(payments, "QUARTERLY_PRICE_PAISE", None)) != (24900, 59900)
+        or "launch" in getattr(payments, "PLANS", {})):
     payments = importlib.reload(payments)
 if not all(hasattr(storage, n) for n in ("SupabaseStore", "user_id_hash", "question_ref", "export_data",
                                          "clean_utm", "UTM_FIELDS")):
@@ -216,12 +218,6 @@ def hydrate_from_store():
     for k in storage.UTM_FIELDS:
         s[k] = profile.get(k)
     apply_first_touch()
-    # A payment recorded for this account in this app (kept even after "Delete my data") means not a
-    # first-time buyer, so the Rs 199 launch offer can't be claimed again by deleting and signing back in.
-    try:
-        s.paid_before = bool(db.paid_before(uid)) if hasattr(db, "paid_before") else False
-    except Exception:
-        s.paid_before = False
     today = guard.ist_today()
     # Free daily counter (profiles.usage_day / ai_used, IST day). Keep any guest-session count from today.
     session_used = s.ai_used if s.get("day") == today else 0
@@ -323,17 +319,15 @@ def apply_verified_payment(ref: str, plan: str | None = None):
 def verify_pending_payments(rz_id: str, rz_secret: str) -> None:
     """Check every pending link (not only the newest), apply each paid one exactly once, then rerun."""
     s = st.session_state
-    paid_before = s.get("paid_before", False)
     found = payments.paid_refs(rz_id, rz_secret, payments.pending_refs(s.get("pending_ref")),
-                               payments.plans_payable(profile_from_state(), paid_before), exam_family=FAMILY["key"])
+                               payments.plans_payable(), exam_family=FAMILY["key"])
     if not found:
         st.warning("Payment not found yet. If you just paid, wait a minute and retry.")
         return
     applied = already = 0
     for ref, plan in found:
-        # re-check per ref: after one launch payment is applied, a second launch link is no longer payable
-        # (TERMS: a duplicate payment is refunded); it stays pending for the owner to see and refund
-        if plan not in payments.plans_payable(profile_from_state(), paid_before):
+        # re-check per ref: only an active plan (monthly / quarterly) can be applied
+        if plan not in payments.plans_payable():
             continue
         if apply_verified_payment(ref, plan) is False:  # replay, or another session already applied it
             s.pending_ref = payments.drop_pending_ref(s.get("pending_ref"), ref)
@@ -354,12 +348,6 @@ def verify_pending_payments(rz_id: str, rz_secret: str) -> None:
     else:
         st.info("This payment was already applied to your Pro plan.")
     st.rerun()
-
-
-def launch_claims():
-    """Founding-500 seats taken in this app, or None if they can't be counted (offer stays hidden)."""
-    db = st.session_state.get("db")
-    return db.launch_claims() if db is not None and hasattr(db, "launch_claims") else None
 
 
 def user_is_pro() -> bool:
@@ -561,64 +549,61 @@ with st.sidebar:
             st.logout()
     # ---- Pro upgrade
     if not pro:
-        claims = launch_claims()
-        offer = payments.plans_for(profile_from_state(), claims, s.get("paid_before", False))
-        launch = offer[0] == "launch"
-        st.subheader(f"Go Pro · ₹{payments.PRO_PRICE_PAISE // 100}/month or ₹{payments.QUARTERLY_PRICE_PAISE // 100} for 3 months")
-        if launch:
-            left = payments.LAUNCH_SEATS - claims
-            st.markdown(f"🚀 **Founding 500 offer: first month** ~~₹{payments.PRO_PRICE_PAISE // 100}~~ "
-                        f"**₹{payments.LAUNCH_PRICE_PAISE // 100}** · {left} of {payments.LAUNCH_SEATS} spots left")
         _m, _q = payments.PRO_PRICE_PAISE // 100, payments.QUARTERLY_PRICE_PAISE // 100
-        st.markdown(f"🎉 **Launch offer:** ₹{_m}/month (under ₹{_m // 30 + 1}/day) or ₹{_q} for 3 months, "
-                    f"save ₹{(_m * 3 - _q)} (under ₹{_q // 3 + 1}/month)!")
-        st.markdown(f"**{guard.PRO_PITCH}**")
-        st.caption("Each payment unlocks Pro for its plan's period (30 days, or 90 days on the 3-month plan). "
-                   "There is no auto-debit: when it ends, you pay again only if you want to continue.")
         rz_id, rz_secret = secret("RAZORPAY_KEY_ID"), secret("RAZORPAY_KEY_SECRET")
-        if s.get("db") is not None and not getattr(s.db, "entitlements_ok", True) and FAMILY["key"] != families.DEFAULT_FAMILY:
-            st.caption("Pro coming soon for this app (database setup pending).")
-        elif not (rz_id and rz_secret and s.get("uid")):
-            st.caption("Pro coming soon." if not (rz_id and rz_secret)
-                       else "Sign in to upgrade (Pro is tied to your saved account).")
+        entitlements_blocked = (s.get("db") is not None and not getattr(s.db, "entitlements_ok", True)
+                                and FAMILY["key"] != families.DEFAULT_FAMILY)
+        if entitlements_blocked or not (rz_id and rz_secret):
+            # Pro is not live yet: show nothing but a short notice (no prices, offers or billing notes).
+            st.subheader("Go Pro")
+            st.caption("Pro coming soon for this app (database setup pending)." if entitlements_blocked
+                       else "Pro coming soon.")
         else:
-            labels = {"launch": f"First month ₹{payments.LAUNCH_PRICE_PAISE // 100} (Founding 500)",
-                      "monthly": f"Monthly · ₹{payments.PRO_PRICE_PAISE // 100}",
-                      "quarterly": f"3 months · ₹{payments.QUARTERLY_PRICE_PAISE // 100} (save ₹{(payments.PRO_PRICE_PAISE * 3 - payments.QUARTERLY_PRICE_PAISE) // 100} · best value)"}
-            clicked = [plan for plan in offer if st.button(labels[plan], width="stretch", key=f"buy_{plan}")]
-            chosen = clicked[0] if clicked else None
-            if chosen:
-                prev_refs = s.get("pending_ref")
-                try:
-                    link = payments.create_link(rz_id, rz_secret, s.uid, chosen, secret("APP_URL"),
-                                                app_name=FAMILY["name"], exam_family=FAMILY["key"])
-                    # keep earlier unpaid refs too: the user may still pay an older link
-                    s.pending_ref = payments.add_pending_ref(prev_refs, link["reference_id"])
-                    s.pay_url, s.pay_amount = link["short_url"], link["amount"]
-                    persist()
-                    if not getattr(s.db, "entitlements_ok", True) and FAMILY["key"] != families.DEFAULT_FAMILY:
-                        # the payment ref could not be stored (e.g. pro_entitlements not migrated for this app):
-                        # never show a pay button whose payment this app could not record
-                        s.pending_ref = prev_refs
-                        s.pop("pay_url", None)
-                        st.rerun()
-                except Exception as e:
-                    log_app_error("create_payment_link", e)
-                    st.error(f"Could not create payment link: {e}")
-            # the static fallback link has no reference/exam_family note, so only the default app may show it
-            static_link = secret("RAZORPAY_PAYMENT_LINK") if FAMILY["key"] == families.DEFAULT_FAMILY else None
-            pay_url = s.get("pay_url") or (static_link if not s.get("pending_ref") else None)
-            if pay_url:
-                st.link_button(f"Pay ₹{s.get('pay_amount', 0) // 100} securely on Razorpay ↗" if s.get("pay_url")
-                               else "Pay securely on Razorpay ↗", pay_url, width="stretch")
-            if s.get("pending_ref") and st.button("I've paid, verify", width="stretch"):
-                try:
-                    verify_pending_payments(rz_id, rz_secret)
-                except Exception as e:
-                    log_app_error("verify_payment", e)
-                    st.error(f"Verification failed: {e}")
-            st.caption("Payments are handled by Razorpay. We never see or store card/UPI details.")
-            st.caption("By paying, you agree to the terms and refund policy in the 🔒 Privacy, terms & my data tab.")
+            st.subheader(f"Go Pro · ₹{_m}/month or ₹{_q} for 3 months")
+            st.markdown(f"🎉 **Launch offer:** ₹{_m}/month (under ₹{_m // 30 + 1}/day) or ₹{_q} for 3 months, "
+                        f"save ₹{(_m * 3 - _q)} (under ₹{_q // 3 + 1}/month)!")
+            st.markdown(f"**{guard.PRO_PITCH}**")
+            st.caption("Each payment unlocks Pro for its plan's period (30 days, or 90 days on the 3-month plan). "
+                       "There is no auto-debit: when it ends, you pay again only if you want to continue.")
+            if not s.get("uid"):
+                st.caption("Sign in to upgrade (Pro is tied to your saved account).")
+            else:
+                labels = {"monthly": f"Monthly · ₹{_m}",
+                          "quarterly": f"3 months · ₹{_q} (save ₹{_m * 3 - _q} · best value)"}
+                clicked = [plan for plan in payments.plans_for() if st.button(labels[plan], width="stretch", key=f"buy_{plan}")]
+                chosen = clicked[0] if clicked else None
+                if chosen:
+                    prev_refs = s.get("pending_ref")
+                    try:
+                        link = payments.create_link(rz_id, rz_secret, s.uid, chosen, secret("APP_URL"),
+                                                    app_name=FAMILY["name"], exam_family=FAMILY["key"])
+                        # keep earlier unpaid refs too: the user may still pay an older link
+                        s.pending_ref = payments.add_pending_ref(prev_refs, link["reference_id"])
+                        s.pay_url, s.pay_amount = link["short_url"], link["amount"]
+                        persist()
+                        if not getattr(s.db, "entitlements_ok", True) and FAMILY["key"] != families.DEFAULT_FAMILY:
+                            # the payment ref could not be stored (e.g. pro_entitlements not migrated for this app):
+                            # never show a pay button whose payment this app could not record
+                            s.pending_ref = prev_refs
+                            s.pop("pay_url", None)
+                            st.rerun()
+                    except Exception as e:
+                        log_app_error("create_payment_link", e)
+                        st.error(f"Could not create payment link: {e}")
+                # the static fallback link has no reference/exam_family note, so only the default app may show it
+                static_link = secret("RAZORPAY_PAYMENT_LINK") if FAMILY["key"] == families.DEFAULT_FAMILY else None
+                pay_url = s.get("pay_url") or (static_link if not s.get("pending_ref") else None)
+                if pay_url:
+                    st.link_button(f"Pay ₹{s.get('pay_amount', 0) // 100} securely on Razorpay ↗" if s.get("pay_url")
+                                   else "Pay securely on Razorpay ↗", pay_url, width="stretch")
+                if s.get("pending_ref") and st.button("I've paid, verify", width="stretch"):
+                    try:
+                        verify_pending_payments(rz_id, rz_secret)
+                    except Exception as e:
+                        log_app_error("verify_payment", e)
+                        st.error(f"Verification failed: {e}")
+                st.caption("Payments are handled by Razorpay. We never see or store card/UPI details.")
+                st.caption("By paying, you agree to the terms and refund policy in the 🔒 Privacy, terms & my data tab.")
     st.divider()
     c1, c2 = st.columns(2)
     c1.metric("🔥 Streak", s.streak)
