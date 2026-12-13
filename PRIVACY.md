@@ -29,7 +29,7 @@ Without signing in you can try the daily micro-challenge. Everything lives in yo
 
 ### Your controls
 - **Download my data:** a JSON export of everything we hold about you (Privacy tab).
-- **Delete my data:** permanently deletes your progress, attempts, error log, levels and Pro status, immediately (Privacy tab, with a confirmation). We keep only the **record of each completed payment** (payment reference, your pseudonymous ID, which app and which plan; no card, UPI or bank details). We need it for accounts and refunds, to stop one payment being applied twice, and so the one-time first-month offer can't be claimed again.
+- **Delete my data:** permanently deletes your progress, attempts, error log, levels and Pro status, immediately (Privacy tab, with a confirmation). We keep only the **record of each completed payment** (payment reference, your pseudonymous ID, which app and which plan; no card, UPI or bank details). We need it for accounts and refunds, and to stop one payment being applied twice.
 
 ### No ads, no selling
 We don't show ads, don't sell or share data, and don't use your data to train models.

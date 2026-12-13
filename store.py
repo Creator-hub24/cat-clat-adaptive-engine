@@ -29,12 +29,12 @@ UTM_TABLE = "utm_visits"          # anonymous landing visits by source; holds NO
 DEFAULT_FAMILY = "mgmt_law"
 # Per-app Pro (supabase/migrations/2026-10-28_pro_entitlements.sql): one row per (user_id, exam_family).
 ENTITLEMENT_FIELDS = ("pro_until", "pro_purchases", "pending_payment_ref")
+PRO_STATE_FIELDS = ("plan", "pro_until", "pro_purchases")
 ENTITLEMENT_TABLE = "pro_entitlements"
 PAYMENTS_TABLE = "consumed_payments"  # one row per Razorpay payment ref: Pro is extended once per payment
 # Rows keyed by user_id that "Delete my data" removes. consumed_payments is deliberately NOT here: a payment
 # record (ref, hashed ID, app, plan; no card/UPI data) is kept so that (1) a paid ref can never be applied
-# twice, (2) the Founding-500 seat count stays right, and (3) deleting your data and signing in again does
-# not make you a first-time buyer for the Rs 199 offer again. PRIVACY.md says so.
+# twice, and (2) there is an audit trail of what was paid for. PRIVACY.md says so.
 USER_TABLES = ("attempts", ENTITLEMENT_TABLE, "usage_guard", "abuse_events")
 GUARD_TABLE = "usage_guard"      # per (user_id, exam_family): session token, IST-day AI count, cooldown
 ABUSE_TABLE = "abuse_events"     # append-only log of speed-check triggers (for manual review only)
@@ -176,10 +176,6 @@ class MemoryStore:
         self.consumed[ref] = {"user_id": uid, "exam_family": self.family, "plan": plan}
         return True
 
-    def launch_claims(self):
-        """How many Founding-500 (launch) payments this app has recorded."""
-        return sum(1 for v in self.consumed.values() if v["exam_family"] == self.family and v.get("plan") == "launch")
-
     def paid_before(self, uid):
         """True if this user has any recorded payment in this app (survives Delete my data)."""
         return any(v["user_id"] == uid and v["exam_family"] == self.family for v in self.consumed.values())
@@ -220,6 +216,12 @@ class MemoryStore:
         p = apply_entitlement(p, self.entitlements.get((uid, self.family)), self.family)
         return p, [{k: a[k] for k in ATTEMPT_FIELDS} for a in self.attempts
                    if a["user_id"] == uid and a.get("exam_family", DEFAULT_FAMILY) == self.family]
+
+    def load_pro(self, uid):
+        """Only the Pro fields (plan, pro_until, pro_purchases), no attempts: a cheap fresh read."""
+        p = apply_entitlement(clean_profile(self.profiles.get(uid) or {}),
+                              self.entitlements.get((uid, self.family)), self.family)
+        return {k: p[k] for k in PRO_STATE_FIELDS}
 
     def save_profile(self, uid, profile):
         row = {**clean_profile(self.profiles.get(uid) or {}), **shared_profile_row(copy.deepcopy(profile), self.family)}
@@ -271,6 +273,14 @@ class SupabaseStore:
         att = self._load_attempts(uid)
         return profile, att
 
+    def load_pro(self, uid):
+        """Only the Pro fields (plan, pro_until, pro_purchases), no attempts: a cheap fresh read. The Razorpay
+        webhook (supabase/functions/razorpay-webhook) can change them while a session is open."""
+        rows = self.db.table("profiles").select("*").eq("user_id", uid).execute().data
+        p = apply_entitlement(clean_profile(rows[0]) if rows else clean_profile({}),
+                              self._load_entitlement(uid), self.family)
+        return {k: p[k] for k in PRO_STATE_FIELDS}
+
     def _load_attempts(self, uid):
         """Only this app's attempts (attempts.exam_family). Before the migration every row is mgmt_law."""
         q = self.db.table("attempts").select(",".join(ATTEMPT_FIELDS)).eq("user_id", uid)
@@ -290,7 +300,6 @@ class SupabaseStore:
             self.db.table("profiles").upsert(row).execute()
         except Exception as e:
             # Tolerate a DB where the migration hasn't been run yet: retry without the new column(s).
-            # payments.is_first_purchase() then falls back to "pro_until present => not first".
             if not any(c in str(e) for c in OPTIONAL_COLUMNS):
                 raise
             self.db.table("profiles").upsert({k: v for k, v in row.items() if k not in OPTIONAL_COLUMNS}).execute()
@@ -312,8 +321,8 @@ class SupabaseStore:
     def consume_payment(self, ref, uid, plan=None):
         """Insert-before-extend. True = this call consumed the ref; False = it was already consumed
         (unique violation: another session/replay won, so do NOT extend); None = table unavailable
-        (caller falls back to the old behaviour). The plan is recorded so launch seats can be counted;
-        before supabase/migrations/2026-10-31_launch_offer.sql the row is inserted without it."""
+        (caller falls back to the old behaviour). The plan bought is recorded for the owner's records;
+        before supabase/migrations/2026-10-31_launch_offer.sql (adds the plan column) the row is inserted without it."""
         row = {"payment_ref": ref, "user_id": uid, "exam_family": self.family}
         rows = [{**row, "plan": plan}, row] if plan else [row]
         for i, r in enumerate(rows):
@@ -328,16 +337,6 @@ class SupabaseStore:
                     continue  # plan column not migrated yet: record the ref without it
                 return None
         return None
-
-    def launch_claims(self):
-        """Founding-500 (launch) payments recorded for this app, or None if they can't be counted
-        (migration not run): the launch offer then stays hidden rather than over-promising seats."""
-        try:
-            res = (self.db.table(PAYMENTS_TABLE).select("payment_ref", count="exact")
-                   .eq("exam_family", self.family).eq("plan", "launch").execute())
-            return int(res.count) if res.count is not None else None
-        except Exception:
-            return None
 
     def paid_before(self, uid):
         """True if this user has any recorded payment in this app. False if the table is unavailable

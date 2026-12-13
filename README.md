@@ -46,7 +46,7 @@ Start with AptiSetu for sets and mocks; use this engine to drill your weak topic
 - **Weakness heatmap:** accuracy by topic × difficulty, a speed breakdown (on time / too slow / wrong), and the traps you fall for most.
 - **Sign in first:** when Google sign-in is configured, everyone sees a welcoming sign-in screen first and the practice tabs open after signing in (only a pseudonymous hashed ID is stored, never the email). Local runs without auth secrets keep guest mode.
 - **Streaks & a daily micro-challenge** (cycles through the whole seed bank before repeating).
-- **Freemium + Pro:** Free: 10 questions/day (counted by IST day; the daily challenge and mistake reviews are not counted); **Pro: ₹249/month or ₹599 for 3 months; Founding 500 offer: the first 500 paying users of each app get their first month for ₹199**: Unlimited verified practice + fresh questions added every day. For Pro, very fast repeated question requests (a script scraping the bank) trigger a 10-minute cooldown (logged in `abuse_events`, never an automatic ban), and only the most recent sign-in per app gets new questions; paid through Razorpay Payment Links. Each payment unlocks 30 days (90 on the 3-month plan); there is no auto-debit, so you pay again only if you want to continue (run `supabase/migrations/2026-10-27_pro_purchases.sql` and `supabase/migrations/2026-10-31_launch_offer.sql` once; until the second one is run the launch offer stays hidden) (no card data touches the app).
+- **Freemium + Pro:** Free: 10 questions/day (counted by IST day; the daily challenge and mistake reviews are not counted); **Pro: ₹249/month (30 days) or ₹599 for 3 months (90 days)**: Unlimited verified practice + fresh questions added every day. For Pro, very fast repeated question requests (a script scraping the bank) trigger a 10-minute cooldown (logged in `abuse_events`, never an automatic ban), and only the most recent sign-in per app gets new questions; paid through Razorpay, either with per-user Payment Links (API keys) or with a Razorpay Payment Page plus the webhook in [supabase/functions/razorpay-webhook](supabase/functions/razorpay-webhook/index.ts) (see *Razorpay Pro payments* below). Each payment unlocks 30 days (90 on the 3-month plan); there is no auto-debit, so you pay again only if you want to continue (run `supabase/migrations/2026-10-27_pro_purchases.sql` and `supabase/migrations/2026-10-31_launch_offer.sql` once; the second adds the `consumed_payments.plan` column) (no card data touches the app).
 - **Optional Google sign-in:** saves your progress across devices. Guest mode works without it.
 - **Privacy-first:** only a hashed ID is stored (HMAC-SHA256 of your email + a server secret). No email, name or photo. One-click **Download my data** and **Delete my data**. See **[PRIVACY.md](PRIVACY.md)**.
 - **Always-on demo:** with no API key, the app serves 45 original seed questions (9 per section, across all three difficulties). All answer keys are hand-checked, and every Quant key is also verified by computation in the test suite.
@@ -86,7 +86,7 @@ cat-clat-adaptive-engine/
 ├── engine.py                     # Adaptive levels, timing, spacing, sandboxed verifier
 ├── llm.py                        # Gemini calls + verification pipeline
 ├── store.py                      # Privacy-first storage (hashed IDs, Supabase)
-├── payments.py                   # Razorpay Payment Links
+├── payments.py                   # Razorpay plans (₹249 / 30 days, ₹599 / 90 days) + Payment Links
 ├── PRIVACY.md
 ├── supabase/schema.sql
 ├── tests/
@@ -117,13 +117,50 @@ Every service is optional. If its secrets are missing, the app falls back: guest
 | Daily bank building (`scripts/build_bank.py` only; the app does not use it) | `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) |
 | Google sign-in | `[auth]` block | Google Cloud Console → OAuth client (Web). Redirect URI: `https://<your-app>.streamlit.app/oauth2callback` |
 | Saved progress | `PEPPER`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` | Supabase project → run [`supabase/schema.sql`](supabase/schema.sql) in the SQL editor |
-| Pro payments | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `APP_URL` | Razorpay Dashboard → API Keys (test mode first) |
+| Pro payments (API mode) | `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `APP_URL` | Razorpay Dashboard → API Keys (test mode first) |
+| Pro payments (Payment Page + webhook mode) | `RAZORPAY_PAYMENT_LINK` in Streamlit; `RAZORPAY_WEBHOOK_SECRET`, `USER_ID_PEPPER` in Supabase | See *Razorpay Pro payments* below |
 
 All keys are listed in [`.streamlit/secrets.toml.example`](.streamlit/secrets.toml.example).
 
 > ⚠️ `SUPABASE_SERVICE_KEY` is the service-role key. It stays server-side in Streamlit secrets and is never sent to the browser. RLS is enabled with no public policies, so the anon key can't read anything. Never change `PEPPER` after launch, because that would orphan every user's saved data.
 
 Run the tests: `pip install pytest && pytest -q tests`
+
+## 💳 Razorpay Pro payments
+
+Pro has exactly two plans, the same for everyone: **₹249 for 30 days** and **₹599 for 3 months (90 days)**. There is
+no auto-debit and no first-month offer. Until Razorpay is configured, the sidebar only shows **Go Pro** and
+*Pro coming soon.* (no prices). Choose one of two ways to take payments:
+
+**A. API mode** (`RAZORPAY_KEY_ID` + `RAZORPAY_KEY_SECRET` + `APP_URL`): the app creates a per-user Payment Link for the
+chosen plan and the student clicks **I've paid, verify**. Use either mode A or mode B, not both (see the note at the end).
+
+**B. Payment Page + webhook** (no API keys; Pro unlocks automatically):
+
+1. Razorpay Dashboard → **Payment Pages**: create a page that offers two fixed amounts, **₹249** and **₹599**
+   (Razorpay collects the payer's email). Copy its link into the Streamlit secret `RAZORPAY_PAYMENT_LINK`.
+2. Deploy the Edge Function (needs the Supabase CLI and `supabase login`; Razorpay sends no Supabase JWT, so JWT
+   verification must be off):
+   ```bash
+   supabase functions deploy razorpay-webhook --no-verify-jwt --project-ref <your-project-ref>
+   supabase secrets set RAZORPAY_WEBHOOK_SECRET=<a long random string> USER_ID_PEPPER=<same value as the app's PEPPER> --project-ref <your-project-ref>
+   # optional, only for another app: EXAM_FAMILY=cuet  (default is mgmt_law)
+   ```
+   `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are provided to Edge Functions automatically.
+3. Razorpay Dashboard → **Account & Settings → Webhooks → Add New Webhook**: URL
+   `https://<your-project-ref>.supabase.co/functions/v1/razorpay-webhook`, the same secret as
+   `RAZORPAY_WEBHOOK_SECRET`, and only the **payment.captured** event active.
+4. Make a ₹249 test payment (Razorpay test mode first) with the same Gmail you sign in with. Pro should unlock within
+   seconds (**Refresh Pro status** in the sidebar reloads it).
+
+How it works: the function verifies `X-Razorpay-Signature` (HMAC-SHA256 of the raw body), accepts only captured INR
+payments of exactly ₹249 (30 days) or ₹599 (90 days), hashes the payer email into the same pseudonymous `user_id` the
+app uses (`HMAC-SHA256(pepper, lowercased email)`; the email is never stored), inserts the payment id into
+`consumed_payments` first (a replayed webhook never extends Pro twice) and then sets
+`pro_until = max(today in IST, current pro_until) + days` in `pro_entitlements` (and `profiles` for the default app).
+Students must pay with the **same Gmail address** they signed in with; a payment made with another email unlocks that
+other (never-used) account instead, so ask the student for the payment id and fix it manually. Payments made through the app's own
+API-mode links (they carry `notes.user_id`) are ignored by the webhook, so nothing is counted twice.
 
 ## 🏦 Question bank workflow (monthly refresh)
 ```bash
@@ -192,7 +229,7 @@ Set `EXAM_FAMILY` in an app's Streamlit secrets (or env) to choose which app it 
 | `engineering` | JEE Main | coming soon |
 
 Each app has its own branding, question bank (`data/sample_bank_<family>.json`), progress and Pro
-(the Founding 500 ₹199 first month is counted per app and applies once per user per app). All apps share one Supabase project and one Razorpay
+(Pro is bought, and expires, per app). All apps share one Supabase project and one Razorpay
 account. Run `supabase/migrations/2026-10-28_exam_families.sql` once before deploying a second app.
 
 To deploy a new app: Streamlit Community Cloud → New app → same repo, branch `main`, file `app.py`, then

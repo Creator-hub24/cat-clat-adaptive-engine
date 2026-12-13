@@ -30,25 +30,24 @@ class FakeHttp:
 
 
 def test_plan_prices_and_days():
-    assert {k: v[:2] for k, v in payments.PLANS.items()} == {
-        "launch": (19900, 30), "monthly": (24900, 30), "quarterly": (59900, 90)}
-    assert payments.LAUNCH_SEATS == 500 and not hasattr(payments, "MRP_PAISE")
+    assert {k: v[:2] for k, v in payments.PLANS.items()} == {"monthly": (24900, 30), "quarterly": (59900, 90)}
+    assert "launch" not in payments.PLANS
+    assert (payments.PRO_PRICE_PAISE, payments.QUARTERLY_PRICE_PAISE, payments.PRO_DAYS) == (24900, 59900, 30)
+    assert not any(hasattr(payments, n) for n in ("LAUNCH_SEATS", "LAUNCH_PRICE_PAISE", "launch_open", "MRP_PAISE"))
 
 
-def test_plans_for_launch_seats():
-    new = store.clean_profile({})
-    assert payments.plans_for(new, 0) == ["launch", "quarterly"]
-    assert payments.plans_for(new, 499) == ["launch", "quarterly"]
-    assert payments.plans_for(new, 500) == ["monthly", "quarterly"]      # all 500 seats taken
-    assert payments.plans_for(new, None) == ["monthly", "quarterly"]     # can't count => never over-promise
-    assert payments.plans_for({"pro_purchases": 1}, 0) == ["monthly", "quarterly"]  # launch is first month only
-    assert payments.plans_for({"pro_until": "2026-01-01"}, 0) == ["monthly", "quarterly"]
-    assert payments.price_for(new, 0) == 19900 and payments.price_for(new, 500) == 24900
+def test_plans_for_is_the_same_for_everyone():
+    for profile in (store.clean_profile({}), {"pro_purchases": 1}, {"pro_until": "2026-01-01"}, None):
+        for paid_before in (False, True):
+            assert payments.plans_for(profile, paid_before) == ["monthly", "quarterly"]
+    assert payments.plans_for() == ["monthly", "quarterly"]
+    assert payments.price_for(store.clean_profile({})) == 24900
 
 
 def test_plans_payable():
-    assert payments.plans_payable(store.clean_profile({})) == ["launch", "monthly", "quarterly"]
-    assert payments.plans_payable({"pro_purchases": 1}) == ["monthly", "quarterly"]
+    assert payments.plans_payable(store.clean_profile({})) == ["monthly", "quarterly"]
+    assert payments.plans_payable({"pro_purchases": 1}, paid_before=True) == ["monthly", "quarterly"]
+    assert payments.plans_payable() == ["monthly", "quarterly"]
 
 
 def test_extend_pro_days_and_marker():
@@ -60,13 +59,14 @@ def test_extend_pro_days_and_marker():
 
 def test_create_link_plans():
     h = FakeHttp()
-    for plan, amt, desc in [("launch", 19900, "Founding 500"), ("monthly", 24900, "Pro (30 days)"),
-                            ("quarterly", 59900, "Pro (3 months)")]:
+    for plan, amt, desc in [("monthly", 24900, "Pro (30 days)"), ("quarterly", 59900, "Pro (3 months)")]:
         out = payments.create_link("k", "s", "u" * 64, plan, http=h)
         assert h.posted["amount"] == amt and desc in h.posted["description"]
         assert h.posted["notes"]["plan"] == plan and out["plan"] == plan and out["amount"] == amt
     with pytest.raises(ValueError):
         payments.create_link("k", "s", "u", 100, http=h)
+    with pytest.raises(ValueError):
+        payments.create_link("k", "s", "u", "launch", http=h)   # the Founding 500 plan is retired
 
 
 def test_paid_plan_matches_amount_and_allowed():
@@ -74,11 +74,11 @@ def test_paid_plan_matches_amount_and_allowed():
         notes = {"exam_family": "mgmt_law", **({"plan": plan} if plan else {})}
         return {"status": "paid", "reference_id": "r", "amount": amt, "amount_paid": amt, "currency": "INR",
                 "notes": notes, **kw}
-    allp = ["launch", "monthly", "quarterly"]
+    allp = ["monthly", "quarterly"]
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(59900, "quarterly")])) == "quarterly"
-    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(19900, "launch")])) == "launch"
-    # launch link no longer accepted once the user has bought Pro before
-    assert payments.paid_plan("k", "s", "r", ["monthly", "quarterly"], http=FakeHttp([link(19900, "launch")])) is None
+    # a Rs 199 (retired Founding 500) link is never accepted
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(19900, "launch")])) is None
+    assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(19900)])) is None
     # amount must match the plan note: a Rs 499 link can't claim 3 months
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(24900, "quarterly")])) is None
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(24900)])) == "monthly"  # older link, no note
@@ -86,16 +86,6 @@ def test_paid_plan_matches_amount_and_allowed():
     assert payments.paid_plan("k", "s", "r2", allp, http=FakeHttp([link(59900)])) is None
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([link(59900)]), exam_family="cuet") is None
     assert payments.paid_plan("k", "s", "r", allp, http=FakeHttp([{**link(59900), "amount_paid": 49900}])) is None
-
-
-def test_launch_claims_counted_per_family():
-    m = store.MemoryStore("cuet")
-    m.consume_payment("p1", "u1", "launch")
-    m.consume_payment("p2", "u2", "quarterly")
-    law = store.MemoryStore("mgmt_law")
-    law.consumed = m.consumed
-    law.consume_payment("p3", "u3", "launch")
-    assert m.launch_claims() == 1 and law.launch_claims() == 1
 
 
 def test_verify_paid_checks_amount():
