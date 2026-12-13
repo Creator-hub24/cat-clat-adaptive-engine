@@ -1,4 +1,4 @@
-"""Razorpay Payment Links for the Pro plan. No card data ever touches this app."""
+"""Razorpay Pro plans (Rs 249 / 30 days, Rs 599 / 90 days) and Payment Links. No card data ever touches this app."""
 from __future__ import annotations
 
 import datetime as dt
@@ -8,15 +8,13 @@ import requests
 
 API = "https://api.razorpay.com/v1"
 PRO_DAYS = 30
-LAUNCH_SEATS = 500  # "Founding 500": the first 500 paying users of each app get their first month at Rs 199
 
 # plan key -> (amount in paise, days of Pro, description). The user picks a plan; the amount is fixed per plan.
 PLANS = {
-    "launch": (19900, 30, "Founding 500 offer - first month"),
     "monthly": (24900, 30, "Pro (30 days)"),
     "quarterly": (59900, 90, "Pro (3 months)"),
 }
-LAUNCH_PRICE_PAISE, PRO_PRICE_PAISE, QUARTERLY_PRICE_PAISE = (PLANS[k][0] for k in ("launch", "monthly", "quarterly"))
+PRO_PRICE_PAISE, QUARTERLY_PRICE_PAISE = (PLANS[k][0] for k in ("monthly", "quarterly"))
 
 
 def make_reference(uid: str) -> str:
@@ -47,36 +45,20 @@ def drop_pending_ref(value, ref: str) -> str | None:
     return ",".join(refs) or None
 
 
-def is_first_purchase(profile: dict, paid_before: bool = False) -> bool:
-    """True only if this user has never had Pro. Uses the explicit pro_purchases counter, and also
-    treats any pro_until ever set as a past purchase (covers DBs without the pro_purchases column).
-    paid_before: the consumed_payments table has a payment from this user in this app. That table is kept
-    when a user deletes their data, so deleting and signing in again does not reopen the launch offer."""
-    return not (paid_before or int(profile.get("pro_purchases") or 0) > 0 or profile.get("pro_until"))
+def plans_for(profile: dict | None = None, paid_before: bool = False) -> list[str]:
+    """Plans every user can buy now: Rs 249 for 30 days or Rs 599 for 3 months (same for everyone).
+    The arguments are accepted for call compatibility only: there is no per-user offer any more."""
+    return ["monthly", "quarterly"]
 
 
-def launch_open(claims: int | None) -> bool:
-    """Seats left in the Founding 500 offer. None (count unavailable, e.g. migration not run) = closed,
-    so we never promise a seat we can't count."""
-    return claims is not None and claims < LAUNCH_SEATS
+def plans_payable(profile: dict | None = None, paid_before: bool = False) -> list[str]:
+    """Plans whose paid link we accept at verification."""
+    return ["monthly", "quarterly"]
 
 
-def plans_for(profile: dict, launch_claims: int | None = None, paid_before: bool = False) -> list[str]:
-    """Plans this user can buy now: a first-time buyer gets the Rs 199 first month while seats last
-    (instead of monthly); everyone can pick the 3-month plan."""
-    first = "launch" if is_first_purchase(profile, paid_before) and launch_open(launch_claims) else "monthly"
-    return [first, "quarterly"]
-
-
-def plans_payable(profile: dict, paid_before: bool = False) -> list[str]:
-    """Plans whose paid link we accept at verification. Launch needs a first purchase but not an open
-    seat: the link was only created while a seat was open."""
-    return (["launch"] if is_first_purchase(profile, paid_before) else []) + ["monthly", "quarterly"]
-
-
-def price_for(profile: dict, launch_claims: int | None = None, paid_before: bool = False) -> int:
-    """Amount in paise of this user's default (first-listed) plan."""
-    return PLANS[plans_for(profile, launch_claims, paid_before)[0]][0]
+def price_for(profile: dict | None = None, paid_before: bool = False) -> int:
+    """Amount in paise of the default (first-listed) plan."""
+    return PLANS[plans_for(profile, paid_before)[0]][0]
 
 
 DEFAULT_APP_NAME = "CAT/CLAT Adaptive Engine"
@@ -120,7 +102,7 @@ def paid_plan(key_id, key_secret, reference_id, allowed_plans, http=requests,
               exam_family: str | None = None) -> str | None:
     """The plan a paid link for this reference bought, or None. The paid amount must equal the amount of
     one of allowed_plans (and the plan note, when present, must agree), so a cheaper link can't buy a
-    longer plan and a launch link can't be used once the user is no longer a first-time buyer."""
+    longer plan."""
     r = http.get(f"{API}/payment_links", params={"reference_id": reference_id},
                  auth=(key_id, key_secret), timeout=15)
     r.raise_for_status()
@@ -163,5 +145,5 @@ def extend_pro(profile: dict, today: dt.date | None = None, days: int = PRO_DAYS
     profile["plan"] = "pro"
     profile["pro_until"] = (base + dt.timedelta(days=days)).isoformat()
     profile["pending_payment_ref"] = drop_pending_ref(profile.get("pending_payment_ref"), ref) if ref else None
-    profile["pro_purchases"] = int(profile.get("pro_purchases") or 0) + 1  # first-purchase (launch) offer now used
+    profile["pro_purchases"] = int(profile.get("pro_purchases") or 0) + 1  # number of Pro payments applied
     return profile

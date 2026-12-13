@@ -111,7 +111,7 @@ Aspirants are often students and working professionals who don't want their prep
 ## 7. Unit economics
 > ⚠️ **All numbers below are planning assumptions for a pre-launch product, not measured data.** They exist to show the model is viable and to say what must be true.
 
-**Pricing:** Free: 10 questions/day from the verified bank. **Pro = ₹249/month or ₹599 for 3 months** (Founding 500: first month ₹199 for the first 500 paying users per app): unlimited verified practice + fresh questions added every day, unlimited adaptive mocks, full analytics history and the faculty test builder.
+**Pricing:** Free: 10 questions/day from the verified bank. **Pro = ₹249/month (30 days) or ₹599 for 3 months (90 days, save ₹148)**: unlimited verified practice + fresh questions added every day, unlimited adaptive mocks, full analytics history and the faculty test builder.
 
 | Assumption | Value | Basis |
 |---|---|---|
