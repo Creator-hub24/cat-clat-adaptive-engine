@@ -461,6 +461,10 @@ def report_question(q: dict, reason: str):
 
 # ---------------------------------------------------------------- UI
 st.set_page_config(page_title=FAMILY["name"], page_icon=FAMILY["icon"], layout="wide")
+# Hide the top-right toolbar actions (Fork / GitHub) on desktop and mobile. The header itself is
+# left alone so the top-left sidebar toggle (>>) keeps working when the sidebar is collapsed.
+st.markdown("<style>[data-testid='stToolbarActions'] { display: none !important; }</style>",
+            unsafe_allow_html=True)
 if families.theme_css(FAMILY):  # mgmt_law: none, so its look is unchanged
     st.markdown(families.theme_css(FAMILY), unsafe_allow_html=True)  # static CSS from families.py only
 
@@ -665,8 +669,8 @@ with tab_practice:
         st.markdown(f"**{meta}**")
         lo, hi = engine.target_seconds(q["topic"], q["difficulty"], q["question_text"])
         src = q.get("source", "")
-        st.caption(f"{badge} · Source: {src}" + (f" · model: {q['model']}" if q.get("model") else "")
-                   + f" · Target time: {lo}-{hi}s")
+        # The internal LLM model name is deliberately not shown to students.
+        st.caption(f"{badge} · Source: {src} · Target time: {lo}-{hi}s")
         # model text rendered as markdown only (tables ok); raw HTML is never enabled
         st.markdown(q["question_text"].replace("\n", "  \n") if "|" not in q["question_text"] else q["question_text"])
         labels = [f"{k}) {md_escape(v)}" for k, v in q["options"].items()]
